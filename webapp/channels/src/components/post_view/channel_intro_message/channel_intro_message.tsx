@@ -372,7 +372,7 @@ function createOffTopicIntroMessage(
             id='channelIntro'
             className={'channel-intro ' + centeredIntro}
         >
-            <ChannelIntroPublicSvg/>
+            <img src="/images/Logo-compact.png" alt="2CHATS" style={{width: "100px", marginBottom: "16px"}} />
             <h2 className='channel-intro__title'>
                 {channel.display_name}
             </h2>
@@ -489,7 +489,7 @@ function createDefaultIntroMessage(
             id='channelIntro'
             className={'channel-intro ' + centeredIntro}
         >
-            <ChannelIntroTownSquareSvg/>
+            <img src="/images/Logo-compact.png" alt="2CHATS" style={{width: "100px", marginBottom: "16px"}} />
             <h2 className='channel-intro__title'>
                 {channel.display_name}
             </h2>
@@ -680,7 +680,7 @@ function createStandardIntroMessage(
             id='channelIntro'
             className={'channel-intro ' + centeredIntro}
         >
-            {isPrivate ? <ChannelIntroPrivateSvg/> : <ChannelIntroPublicSvg/>}
+            {isPrivate ? <img src="/images/Logo-compact.png" alt="2CHATS" style={{width: "100px", marginBottom: "16px"}} /> : <img src="/images/Logo-compact.png" alt="2CHATS" style={{width: "100px", marginBottom: "16px"}} />}
             <h2 className='channel-intro__title'>
                 {channel.display_name}
             </h2>
