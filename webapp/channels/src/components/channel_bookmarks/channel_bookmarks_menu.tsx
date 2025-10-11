@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -11,8 +11,8 @@ import {
     LinkVariantIcon,
     PaperclipIcon,
     PlusIcon,
-} from '@mattermost/compass-icons/components';
-import type {ChannelBookmarkCreate} from '@mattermost/types/channel_bookmarks';
+} from '@2chats/compass-icons/components';
+import type {ChannelBookmarkCreate} from '@2chats/types/channel_bookmarks';
 
 import {createBookmark} from 'actions/channel_bookmarks';
 import {openModal} from 'actions/views/modals';

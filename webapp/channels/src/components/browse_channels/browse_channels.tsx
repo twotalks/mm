@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
-import type {Channel, ChannelMembership, ChannelSearchOpts, ChannelsWithTotalCount} from '@mattermost/types/channels';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import {GenericModal} from '@2chats/components';
+import type {Channel, ChannelMembership, ChannelSearchOpts, ChannelsWithTotalCount} from '@2chats/types/channels';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import Permissions from 'mattermost-redux/constants/permissions';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import Permissions from '2chats-redux/constants/permissions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import LoadingScreen from 'components/loading_screen';
 import NewChannelModal from 'components/new_channel_modal/new_channel_modal';

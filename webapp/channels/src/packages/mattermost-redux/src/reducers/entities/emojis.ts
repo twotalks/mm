@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {CustomEmoji} from '@mattermost/types/emojis';
-import type {Post} from '@mattermost/types/posts';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {CustomEmoji} from '@2chats/types/emojis';
+import type {Post} from '@2chats/types/posts';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {EmojiTypes, PostTypes, UserTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {EmojiTypes, PostTypes, UserTypes} from '2chats-redux/action_types';
 
 export function customEmoji(state: IDMappedObjects<CustomEmoji> = {}, action: MMReduxAction): IDMappedObjects<CustomEmoji> {
     switch (action.type) {

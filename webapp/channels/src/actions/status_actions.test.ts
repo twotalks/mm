@@ -1,25 +1,25 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import cloneDeep from 'lodash/cloneDeep';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {addUserIdsForStatusFetchingPoll} from 'mattermost-redux/actions/status_profile_polling';
-import {getStatusesByIds} from 'mattermost-redux/actions/users';
-import {Preferences} from 'mattermost-redux/constants';
+import {addUserIdsForStatusFetchingPoll} from '2chats-redux/actions/status_profile_polling';
+import {getStatusesByIds} from '2chats-redux/actions/users';
+import {Preferences} from '2chats-redux/constants';
 
 import * as Actions from 'actions/status_actions';
 
 import mockStore from 'tests/test_store';
 
-jest.mock('mattermost-redux/actions/users', () => ({
+jest.mock('2chats-redux/actions/users', () => ({
     getStatusesByIds: jest.fn(() => {
         return {type: ''};
     }),
 }));
 
-jest.mock('mattermost-redux/actions/status_profile_polling', () => ({
+jest.mock('2chats-redux/actions/status_profile_polling', () => ({
     addUserIdsForStatusFetchingPoll: jest.fn(() => {
         return {type: ''};
     }),

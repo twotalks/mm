@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
+import {savePreferences} from '2chats-redux/actions/preferences';
 
 import RenderEmoticonsAsEmoji from './render_emoticons_as_emoji';
 

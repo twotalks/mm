@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {NameMappedPropertyFields, PropertyValue} from '@mattermost/types/properties';
+import type {NameMappedPropertyFields, PropertyValue} from '@2chats/types/properties';
 
 export function getSyntheticPropertyFields(groupId: string): NameMappedPropertyFields {
     return {

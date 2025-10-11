@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import {PostPriority} from '@mattermost/types/posts';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import {PostPriority} from '@2chats/types/posts';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {Posts} from 'mattermost-redux/constants';
+import {Posts} from '2chats-redux/constants';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import {renderWithContext, screen, userEvent} from 'tests/react_testing_utils';
 import {getHistory} from 'utils/browser_history';
 import {Locations} from 'utils/constants';
@@ -143,7 +143,7 @@ describe('PostComponent', () => {
             expect(screen.queryByText(/Follow|Following/)).not.toBeInTheDocument();
         });
 
-        // This probably shouldn't appear in the search results https://mattermost.atlassian.net/browse/MM-53078
+        // This probably shouldn't appear in the search results https://2chats.atlassian.net/browse/MM-53078
         test('should only show thread footer for a root post in the center channel and search results', () => {
             const rootPost = TestHelper.getPostMock({
                 id: 'rootPost',

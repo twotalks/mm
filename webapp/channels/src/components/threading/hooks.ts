@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useMemo, useCallback} from 'react';
 import {useSelector, shallowEqual} from 'react-redux';
 import {useParams, useHistory} from 'react-router-dom';
 
-import type {Team} from '@mattermost/types/teams';
-import type {UserThread} from '@mattermost/types/threads';
+import type {Team} from '@2chats/types/teams';
+import type {UserThread} from '@2chats/types/threads';
 
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 /**
  * GlobalThreads-specific hook for nav/routing, selection, and common data needed for actions.

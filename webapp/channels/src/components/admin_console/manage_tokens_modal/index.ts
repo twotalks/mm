@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getUserAccessTokensForUser} from 'mattermost-redux/actions/users';
+import {getUserAccessTokensForUser} from '2chats-redux/actions/users';
 
 import type {GlobalState} from 'types/store';
 

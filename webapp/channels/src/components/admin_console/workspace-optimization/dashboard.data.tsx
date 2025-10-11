@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useMemo, useState} from 'react';
@@ -12,11 +12,11 @@ import {
     TuneIcon,
     LockOutlineIcon,
     AccountMultipleOutlineIcon,
-} from '@mattermost/compass-icons/components';
-import type {AdminConfig} from '@mattermost/types/config';
-import type {GlobalState} from '@mattermost/types/store';
+} from '@2chats/compass-icons/components';
+import type {AdminConfig} from '@2chats/types/config';
+import type {GlobalState} from '@2chats/types/store';
 
-import {getLicense, getServerVersion} from 'mattermost-redux/selectors/entities/general';
+import {getLicense, getServerVersion} from '2chats-redux/selectors/entities/general';
 
 import useOpenSalesLink from 'components/common/hooks/useOpenSalesLink';
 
@@ -109,7 +109,7 @@ const getAccessData = async (
     }),
     description: formatMessage({
         id: 'admin.reporting.workspace_optimization.access.description',
-        defaultMessage: 'Web server configuration may be affecting access to your Mattermost workspace.',
+        defaultMessage: 'Web server configuration may be affecting access to your 2CHATS workspace.',
     }),
     hide: options.isCloud,
     descriptionOk: formatMessage({
@@ -195,7 +195,7 @@ const getEaseOfManagementData = async (
     }),
     description: formatMessage({
         id: 'admin.reporting.workspace_optimization.ease_of_management.description',
-        defaultMessage: 'Make it easier to manage your Mattermost workspace.',
+        defaultMessage: 'Make it easier to manage your 2CHATS workspace.',
     }),
     descriptionOk: formatMessage({
         id: 'admin.reporting.workspace_optimization.ease_of_management.descriptionOk',

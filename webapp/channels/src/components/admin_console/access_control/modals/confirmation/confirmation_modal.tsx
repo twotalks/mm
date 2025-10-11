@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
 import './confirmation_modal.scss';
-import GenericModal from '@mattermost/components/src/generic_modal/generic_modal';
+import GenericModal from '@2chats/components/src/generic_modal/generic_modal';
 
 type Props = {
     active: boolean;

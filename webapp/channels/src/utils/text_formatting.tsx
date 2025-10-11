@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import emojiRegex from 'emoji-regex';
 import type {Renderer} from 'marked';
 
-import type {SystemEmoji} from '@mattermost/types/emojis';
-import {isRecordOf} from '@mattermost/types/utilities';
+import type {SystemEmoji} from '@2chats/types/emojis';
+import {isRecordOf} from '@2chats/types/utilities';
 
-import type {HighlightWithoutNotificationKey} from 'mattermost-redux/selectors/entities/users';
+import type {HighlightWithoutNotificationKey} from '2chats-redux/selectors/entities/users';
 
 import {formatWithRenderer} from 'utils/markdown';
 
@@ -141,7 +141,7 @@ export interface TextFormattingOptionsBase {
     markdown: boolean;
 
     /**
-     * The origin of this Mattermost instance.
+     * The origin of this 2CHATS instance.
      *
      * If provided, links to channels and posts will be replaced with internal
      * links that can be handled by a special click handler.
@@ -1115,7 +1115,7 @@ export function handleUnicodeEmoji(text: string, emojiMap: EmojiMap, searchPatte
             return Emoticons.renderEmoji(emoji.short_names[0], emojiMatch);
         }
 
-        // wrap unsupported unicode emoji in span to style as needed
+        // wrap  unicode emoji in span to style as needed
         return `<span class="emoticon emoticon--unicode">${emojiMatch}</span>`;
     });
 

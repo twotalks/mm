@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
@@ -7,8 +7,8 @@ import {useDispatch, useSelector} from 'react-redux';
 
 import {
     CogOutlineIcon,
-} from '@mattermost/compass-icons/components';
-import type {Channel} from '@mattermost/types/channels';
+} from '@2chats/compass-icons/components';
+import type {Channel} from '@2chats/types/channels';
 
 import {openModal} from 'actions/views/modals';
 import {canAccessChannelSettings} from 'selectors/views/channel_settings';

@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {AlertOutlineIcon} from '@mattermost/compass-icons/components';
-import type {ClientLicense} from '@mattermost/types/config';
-import type {PreferenceType} from '@mattermost/types/preferences';
+import {AlertOutlineIcon} from '@2chats/compass-icons/components';
+import type {ClientLicense} from '@2chats/types/config';
+import type {PreferenceType} from '@2chats/types/preferences';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {getServerLimits} from 'mattermost-redux/selectors/entities/limits';
-import {get as getPreference} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {getServerLimits} from '2chats-redux/selectors/entities/limits';
+import {get as getPreference} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import AnnouncementBar from 'components/announcement_bar/default_announcement_bar';
 
@@ -25,7 +25,7 @@ type Props = {
     userIsAdmin: boolean;
 };
 
-const learnMoreExternalLink = 'https://mattermost.com/pl/error-code-error-safety-limits-exceeded';
+const learnMoreExternalLink = 'https://2chats.com/pl/error-code-error-safety-limits-exceeded';
 
 function UsersLimitsAnnouncementBar(props: Props) {
     const dispatch = useDispatch();

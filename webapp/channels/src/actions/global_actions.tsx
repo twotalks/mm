@@ -1,31 +1,31 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {Post} from '@mattermost/types/posts';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {Post} from '@2chats/types/posts';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {ChannelTypes} from 'mattermost-redux/action_types';
-import {fetchAppBindings} from 'mattermost-redux/actions/apps';
+import {ChannelTypes} from '2chats-redux/action_types';
+import {fetchAppBindings} from '2chats-redux/actions/apps';
 import {
     fetchChannelsAndMembers,
     getChannelByNameAndTeamName,
     getChannelStats,
     selectChannel,
-} from 'mattermost-redux/actions/channels';
-import {fetchTeamScheduledPosts} from 'mattermost-redux/actions/scheduled_posts';
-import {logout, loadMe} from 'mattermost-redux/actions/users';
-import {Preferences} from 'mattermost-redux/constants';
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
-import {getCurrentChannelStats, getCurrentChannelId, getMyChannelMember, getRedirectChannelNameForTeam, getChannelsNameMapInTeam, getAllDirectChannels, getChannelMessageCount} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, isPerformanceDebuggingEnabled} from 'mattermost-redux/selectors/entities/general';
-import {getBool, getIsOnboardingFlowEnabled, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId, getMyTeams, getTeam, getMyTeamMember, getTeamMemberships, getActiveTeamsList} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUser, getCurrentUserId, isFirstAdmin} from 'mattermost-redux/selectors/entities/users';
-import {calculateUnreadCount} from 'mattermost-redux/utils/channel_utils';
+} from '2chats-redux/actions/channels';
+import {fetchTeamScheduledPosts} from '2chats-redux/actions/scheduled_posts';
+import {logout, loadMe} from '2chats-redux/actions/users';
+import {Preferences} from '2chats-redux/constants';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
+import {getCurrentChannelStats, getCurrentChannelId, getMyChannelMember, getRedirectChannelNameForTeam, getChannelsNameMapInTeam, getAllDirectChannels, getChannelMessageCount} from '2chats-redux/selectors/entities/channels';
+import {getConfig, isPerformanceDebuggingEnabled} from '2chats-redux/selectors/entities/general';
+import {getBool, getIsOnboardingFlowEnabled, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId, getMyTeams, getTeam, getMyTeamMember, getTeamMemberships, getActiveTeamsList} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUser, getCurrentUserId, isFirstAdmin} from '2chats-redux/selectors/entities/users';
+import {calculateUnreadCount} from '2chats-redux/utils/channel_utils';
 
 import {handleNewPost} from 'actions/post_actions';
 import {loadProfilesForSidebar} from 'actions/user_actions';

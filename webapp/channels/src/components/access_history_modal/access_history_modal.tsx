@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
-import type {Audit} from '@mattermost/types/audits';
+import {GenericModal} from '@2chats/components';
+import type {Audit} from '@2chats/types/audits';
 
 import AuditTable from 'components/audit_table';
 import LoadingScreen from 'components/loading_screen';

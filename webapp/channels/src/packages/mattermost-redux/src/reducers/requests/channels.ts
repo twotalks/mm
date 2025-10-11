@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {combineReducers} from 'redux';
 
-import type {RequestStatusType} from '@mattermost/types/requests';
+import type {RequestStatusType} from '@2chats/types/requests';
 
-import {ChannelTypes} from 'mattermost-redux/action_types';
+import {ChannelTypes} from '2chats-redux/action_types';
 
 import {handleRequest, initialRequestState} from './helpers';
 

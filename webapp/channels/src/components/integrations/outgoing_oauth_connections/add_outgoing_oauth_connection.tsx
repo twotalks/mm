@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState} from 'react';
@@ -6,10 +6,10 @@ import {defineMessage} from 'react-intl';
 import {useDispatch} from 'react-redux';
 import {useHistory} from 'react-router-dom';
 
-import type {OutgoingOAuthConnection} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
+import type {OutgoingOAuthConnection} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
 
-import {addOutgoingOAuthConnection} from 'mattermost-redux/actions/integrations';
+import {addOutgoingOAuthConnection} from '2chats-redux/actions/integrations';
 
 import AbstractOutgoingOAuthConnection from './abstract_outgoing_oauth_connection';
 

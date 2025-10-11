@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act} from '@testing-library/react';
 import React from 'react';
 
-import type {Post} from '@mattermost/types/posts';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {Post} from '@2chats/types/posts';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import {DataSpillageReport} from 'components/post_view/data_spillage_report/data_spillage_report';
 
@@ -19,14 +19,14 @@ import type {GlobalState} from 'types/store';
 jest.mock('components/common/hooks/useUser');
 jest.mock('components/common/hooks/useChannel');
 jest.mock('components/common/hooks/usePost');
-jest.mock('mattermost-redux/actions/posts');
+jest.mock('2chats-redux/actions/posts');
 jest.mock('components/common/hooks/useContentFlaggingFields');
 
 const mockedUseUser = require('components/common/hooks/useUser').useUser as jest.MockedFunction<any>;
 const mockUseChannel = require('components/common/hooks/useChannel').useChannel as jest.MockedFunction<any>;
 const mockedUsePost = require('components/common/hooks/usePost').usePost as jest.MockedFunction<any>;
 
-const mockGetPost = require('mattermost-redux/actions/posts').getPost as jest.MockedFunction<any>;
+const mockGetPost = require('2chats-redux/actions/posts').getPost as jest.MockedFunction<any>;
 const useContentFlaggingFields = require('components/common/hooks/useContentFlaggingFields').useContentFlaggingFields as jest.MockedFunction<any>;
 const usePostContentFlaggingValues = require('components/common/hooks/useContentFlaggingFields').usePostContentFlaggingValues as jest.MockedFunction<any>;
 

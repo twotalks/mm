@@ -1,22 +1,22 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment-timezone';
 
-import type {ActivityEntry, Post} from '@mattermost/types/posts';
-import type {GlobalState} from '@mattermost/types/store';
-import type {UserProfile} from '@mattermost/types/users';
-import {isStringArray, isArrayOf} from '@mattermost/types/utilities';
+import type {ActivityEntry, Post} from '@2chats/types/posts';
+import type {GlobalState} from '@2chats/types/store';
+import type {UserProfile} from '@2chats/types/users';
+import {isStringArray, isArrayOf} from '@2chats/types/utilities';
 
-import {Posts} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {makeGetPostsForIds} from 'mattermost-redux/selectors/entities/posts';
-import type {UserActivityPost} from 'mattermost-redux/selectors/entities/posts';
-import {shouldShowJoinLeaveMessages} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
-import {createIdsSelector, memoizeResult} from 'mattermost-redux/utils/helpers';
-import {isUserActivityPost, shouldFilterJoinLeavePost, isFromWebhook, ensureString} from 'mattermost-redux/utils/post_utils';
-import {getUserCurrentTimezone} from 'mattermost-redux/utils/timezone_utils';
+import {Posts} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {makeGetPostsForIds} from '2chats-redux/selectors/entities/posts';
+import type {UserActivityPost} from '2chats-redux/selectors/entities/posts';
+import {shouldShowJoinLeaveMessages} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
+import {createIdsSelector, memoizeResult} from '2chats-redux/utils/helpers';
+import {isUserActivityPost, shouldFilterJoinLeavePost, isFromWebhook, ensureString} from '2chats-redux/utils/post_utils';
+import {getUserCurrentTimezone} from '2chats-redux/utils/timezone_utils';
 
 export const COMBINED_USER_ACTIVITY = 'user-activity-';
 export const CREATE_COMMENT = 'create-comment';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -10,9 +10,9 @@
 // Stage: @prod
 // Group: @channels @channel @channel_settings @permissions
 
-import {Team} from '@mattermost/types/teams';
-import {Channel} from '@mattermost/types/channels';
-import {UserProfile} from '@mattermost/types/users';
+import {Team} from '@2chats/types/teams';
+import {Channel} from '@2chats/types/channels';
+import {UserProfile} from '@2chats/types/users';
 
 describe('Channel Settings Menu Permissions', () => {
     let testTeam: Team;

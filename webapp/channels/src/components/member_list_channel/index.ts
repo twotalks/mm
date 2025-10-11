@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getChannelStats, getChannelMembers} from 'mattermost-redux/actions/channels';
-import {searchProfiles} from 'mattermost-redux/actions/users';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getMembersInCurrentChannel, getCurrentChannelStats, getCurrentChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getMembersInCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import {searchProfilesInCurrentChannel, getProfilesInCurrentChannel} from 'mattermost-redux/selectors/entities/users';
-import {sortByUsername} from 'mattermost-redux/utils/user_utils';
+import {getChannelStats, getChannelMembers} from '2chats-redux/actions/channels';
+import {searchProfiles} from '2chats-redux/actions/users';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getMembersInCurrentChannel, getCurrentChannelStats, getCurrentChannel} from '2chats-redux/selectors/entities/channels';
+import {getMembersInCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import {searchProfilesInCurrentChannel, getProfilesInCurrentChannel} from '2chats-redux/selectors/entities/users';
+import {sortByUsername} from '2chats-redux/utils/user_utils';
 
 import {loadStatusesForProfilesList} from 'actions/status_actions';
 import {

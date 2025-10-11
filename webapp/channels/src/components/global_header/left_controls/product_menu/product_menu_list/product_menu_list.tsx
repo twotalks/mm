@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
@@ -12,11 +12,11 @@ import {
     InformationOutlineIcon,
     ViewGridPlusOutlineIcon,
     WebhookIncomingIcon,
-} from '@mattermost/compass-icons/components';
-import type {UserProfile} from '@mattermost/types/users';
+} from '@2chats/compass-icons/components';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Permissions} from 'mattermost-redux/constants';
-import {isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+import {Permissions} from '2chats-redux/constants';
+import {isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import AboutBuildModal from 'components/about_build_modal';
 import {VisitSystemConsoleTour} from 'components/onboarding_tasks';
@@ -28,7 +28,7 @@ import Menu from 'components/widgets/menu/menu';
 import RestrictedIndicator from 'components/widgets/menu/menu_items/restricted_indicator';
 
 import {FREEMIUM_TO_ENTERPRISE_TRIAL_LENGTH_DAYS} from 'utils/cloud_utils';
-import {LicenseSkus, ModalIdentifiers, MattermostFeatures} from 'utils/constants';
+import {LicenseSkus, ModalIdentifiers, 2CHATSFeatures} from 'utils/constants';
 import {makeUrlSafe} from 'utils/url';
 import * as UserAgent from 'utils/user_agent';
 
@@ -157,7 +157,7 @@ const ProductMenuList = (props: Props): JSX.Element | null => {
                     sibling={(isAdmin && (isStarterFree || isFreeTrial)) && (
                         <RestrictedIndicator
                             blocked={isStarterFree}
-                            feature={MattermostFeatures.CUSTOM_USER_GROUPS}
+                            feature={2CHATSFeatures.CUSTOM_USER_GROUPS}
                             minimumPlanRequiredForFeature={LicenseSkus.Professional}
                             tooltipMessage={formatMessage({
                                 id: 'navbar_dropdown.userGroups.tooltip.cloudFreeTrial',

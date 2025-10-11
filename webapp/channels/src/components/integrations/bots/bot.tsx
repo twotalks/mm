@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,11 +6,11 @@ import type {ChangeEvent, SyntheticEvent, ReactNode} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {Bot as BotType} from '@mattermost/types/bots';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile, UserAccessToken} from '@mattermost/types/users';
+import type {Bot as BotType} from '@2chats/types/bots';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile, UserAccessToken} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import ConfirmModal from 'components/confirm_modal';
 import Markdown from 'components/markdown';

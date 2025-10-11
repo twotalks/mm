@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppForm, AppField, AppFormValue, AppSelectOption, AppFormValues} from '@mattermost/types/apps';
-import type {DialogElement} from '@mattermost/types/integrations';
+import type {AppForm, AppField, AppFormValue, AppSelectOption, AppFormValues} from '@2chats/types/apps';
+import type {DialogElement} from '@2chats/types/integrations';
 
-import {AppFieldTypes} from 'mattermost-redux/constants/apps';
+import {AppFieldTypes} from '2chats-redux/constants/apps';
 
 import {stringToMoment} from 'utils/date_utils';
 import {escapeHtml} from 'utils/text_formatting';

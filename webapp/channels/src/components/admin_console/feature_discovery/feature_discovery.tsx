@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {MessageDescriptor} from 'react-intl';
 import {FormattedMessage} from 'react-intl';
 
-import type {AnalyticsState} from '@mattermost/types/admin';
-import type {CloudCustomer} from '@mattermost/types/cloud';
-import type {ClientLicense} from '@mattermost/types/config';
+import type {AnalyticsState} from '@2chats/types/admin';
+import type {CloudCustomer} from '@2chats/types/cloud';
+import type {ClientLicense} from '@2chats/types/config';
 
 import {EmbargoedEntityTrialError} from 'components/admin_console/license_settings/trial_banner/trial_banner';
 import AlertBanner from 'components/alert_banner';
@@ -17,7 +17,7 @@ import LoadingSpinner from 'components/widgets/loading/loading_spinner';
 
 import type {LicenseSkus} from 'utils/constants';
 import {AboutLinks, LicenseLinks} from 'utils/constants';
-import {goToMattermostContactSalesForm} from 'utils/contact_support_sales';
+import {goTo2CHATSContactSalesForm} from 'utils/contact_support_sales';
 
 import type {ModalData} from 'types/actions';
 
@@ -79,7 +79,7 @@ export default class FeatureDiscovery extends React.PureComponent<Props, State> 
         const lastName = customer?.contact_last_name || '';
         const companyName = customer?.name || '';
         const utmMedium = isCloud ? 'in-product-cloud' : 'in-product';
-        goToMattermostContactSalesForm(firstName, lastName, companyName, customerEmail, 'mattermost', utmMedium);
+        goTo2CHATSContactSalesForm(firstName, lastName, companyName, customerEmail, '2chats', utmMedium);
     };
 
     renderPostTrialCta = () => {
@@ -165,7 +165,7 @@ export default class FeatureDiscovery extends React.PureComponent<Props, State> 
 
                     <FormattedMessage
                         id='admin.feature_discovery.trial-request.accept-terms'
-                        defaultMessage='By clicking <highlight>Start trial</highlight>, I agree to the <linkEvaluation>Mattermost Software and Services License Agreement</linkEvaluation>, <linkPrivacy>Privacy Policy</linkPrivacy> and receiving product emails.'
+                        defaultMessage='By clicking <highlight>Start trial</highlight>, I agree to the <linkEvaluation>2CHATS Software and Services License Agreement</linkEvaluation>, <linkPrivacy>Privacy Policy</linkPrivacy> and receiving product emails.'
                         values={{
                             highlight: (msg: React.ReactNode) => (
                                 <strong>{msg}</strong>

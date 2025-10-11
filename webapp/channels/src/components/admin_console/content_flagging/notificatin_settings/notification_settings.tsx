@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {ContentFlaggingNotificationSettings} from '@mattermost/types/config';
-import type {ContentFlaggingEvent, NotificationTarget} from '@mattermost/types/content_flagging';
+import type {ContentFlaggingNotificationSettings} from '@2chats/types/config';
+import type {ContentFlaggingEvent, NotificationTarget} from '@2chats/types/content_flagging';
 
 import CheckboxSetting from 'components/admin_console/checkbox_setting';
 import type {SystemConsoleCustomSettingsComponentProps} from 'components/admin_console/schema_admin_settings';

@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment-timezone';
 import React from 'react';
 import {Provider} from 'react-redux';
 
-import type {GlobalState} from '@mattermost/types/store';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {GlobalState} from '@2chats/types/store';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 import {renderWithContext, screen} from 'tests/react_testing_utils';
 import mockStore from 'tests/test_store';
@@ -37,7 +37,7 @@ describe('components/admin_console/license_settings/enterprise_edition/enterpris
         ExpiresAt: '1620335443650',
         SkuShortName: 'Enterprise',
         Name: 'LicenseName',
-        Company: 'Mattermost Inc.',
+        Company: '2CHATS Inc.',
         Users: '1000',
     };
 
@@ -240,7 +240,7 @@ describe('components/admin_console/license_settings/enterprise_edition/enterpris
 
         // Check for the title section
         expect(screen.getByText('Enterprise Edition')).toBeInTheDocument();
-        expect(screen.getByText('Mattermost Entry')).toBeInTheDocument();
+        expect(screen.getByText('2CHATS Entry')).toBeInTheDocument();
 
         // Check for the subtitle with limits link
         expect(screen.getByText(/Entry offers Enterprise Advanced capabilities/)).toBeInTheDocument();

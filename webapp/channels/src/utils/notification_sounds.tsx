@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {defineMessage} from 'react-intl';
 
-import type {ChannelNotifyProps} from '@mattermost/types/channels';
-import type {UserNotifyProps} from '@mattermost/types/users';
+import type {ChannelNotifyProps} from '@2chats/types/channels';
+import type {UserNotifyProps} from '@2chats/types/users';
 
 import type {SelectOption} from 'components/widgets/modals/components/react_select_item';
 

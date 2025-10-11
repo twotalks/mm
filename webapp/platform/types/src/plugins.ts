@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // Equivalent to MessageDescriptor from react-intl
@@ -116,31 +116,31 @@ export type ClientPluginManifest = {
     };
 }
 
-export type MarketplaceLabel = { // TODO remove this in favour of the definition in types/marketplace after the mattermost-redux migration
+export type MarketplaceLabel = { // TODO remove this in favour of the definition in types/marketplace after the 2chats-redux migration
     name: string;
     description?: string;
     url?: string;
     color?: string;
 }
 
-export enum HostingType { // TODO remove this in favour of the definition in types/marketplace after the mattermost-redux migration
+export enum HostingType { // TODO remove this in favour of the definition in types/marketplace after the 2chats-redux migration
     OnPrem = 'on-prem',
     Cloud = 'cloud',
 }
 
-export enum AuthorType { // TODO remove this in favour of the definition in types/marketplace after the mattermost-redux migration
-    Mattermost = 'mattermost',
+export enum AuthorType { // TODO remove this in favour of the definition in types/marketplace after the 2chats-redux migration
+    2CHATS = '2chats',
     Partner = 'partner',
     Community = 'community',
 }
 
-export enum ReleaseStage { // TODO remove this in favour of the definition in types/marketplace after the mattermost-redux migration
+export enum ReleaseStage { // TODO remove this in favour of the definition in types/marketplace after the 2chats-redux migration
     Production = 'production',
     Beta = 'beta',
     Experimental = 'experimental',
 }
 
-export type MarketplacePlugin = { // TODO remove this in favour of the definition in types/marketplace after the mattermost-redux migration
+export type MarketplacePlugin = { // TODO remove this in favour of the definition in types/marketplace after the 2chats-redux migration
     homepage_url?: string;
     icon_data?: string;
     download_url?: string;

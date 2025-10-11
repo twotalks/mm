@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,14 +6,14 @@ import type {StylesConfig} from 'react-select';
 import ReactSelect from 'react-select';
 import AsyncSelect from 'react-select/async';
 
-import type {AppField, AppSelectOption} from '@mattermost/types/apps';
-import type {UserAutocomplete} from '@mattermost/types/autocomplete';
-import type {Channel} from '@mattermost/types/channels';
-import type {UserProfile} from '@mattermost/types/users';
+import type {AppField, AppSelectOption} from '@2chats/types/apps';
+import type {UserAutocomplete} from '@2chats/types/autocomplete';
+import type {Channel} from '@2chats/types/channels';
+import type {UserProfile} from '@2chats/types/users';
 
-import {AppFieldTypes} from 'mattermost-redux/constants/apps';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {AppFieldTypes} from '2chats-redux/constants/apps';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import {imageURLForUser} from 'utils/utils';
 

@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import type {ClientError} from '@mattermost/client';
-import {GenericModal} from '@mattermost/components';
-import type {RemoteCluster, RemoteClusterAcceptInvite} from '@mattermost/types/remote_clusters';
-import type {PartialExcept} from '@mattermost/types/utilities';
+import type {ClientError} from '@2chats/client';
+import {GenericModal} from '@2chats/components';
+import type {RemoteCluster, RemoteClusterAcceptInvite} from '@2chats/types/remote_clusters';
+import type {PartialExcept} from '@2chats/types/utilities';
 
 import LoadingScreen from 'components/loading_screen';
 import Input from 'components/widgets/inputs/input/input';

@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {RouteComponentProps} from 'react-router-dom';
 import {bindActionCreators} from 'redux';
 
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
 
 import * as GlobalActions from 'actions/global_actions';
 
-import testConfigureStore from 'packages/mattermost-redux/test/test_store';
+import testConfigureStore from 'packages/2chats-redux/test/test_store';
 import {act, renderWithContext, waitFor} from 'tests/react_testing_utils';
 import {StoragePrefixes} from 'utils/constants';
 import * as Utils from 'utils/utils';
@@ -33,7 +33,7 @@ jest.mock('actions/global_actions', () => ({
     redirectUserToDefaultTeam: jest.fn(),
 }));
 
-jest.mock('mattermost-redux/actions/general', () => ({
+jest.mock('2chats-redux/actions/general', () => ({
     getFirstAdminSetupComplete: jest.fn(() => Promise.resolve({
         type: 'FIRST_ADMIN_COMPLETE_SETUP_RECEIVED',
         data: true,

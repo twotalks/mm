@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Location} from 'history';
 import {connect} from 'react-redux';
 import {withRouter, matchPath} from 'react-router-dom';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {getCurrentChannel, getUnreadStatus} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {getCurrentChannel, getUnreadStatus} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import UnreadsStatusHandler from './unreads_status_handler';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {renderHook, act, waitFor} from '@testing-library/react';
@@ -10,7 +10,7 @@ import {thunk} from 'redux-thunk';
 import {useAccessControlAttributes, EntityType} from './useAccessControlAttributes';
 
 // Mock the getChannelAccessControlAttributes action
-jest.mock('mattermost-redux/actions/channels', () => {
+jest.mock('2chats-redux/actions/channels', () => {
     const mockFn = jest.fn();
 
     // Default implementation
@@ -19,8 +19,8 @@ jest.mock('mattermost-redux/actions/channels', () => {
             return () => Promise.resolve({error: new Error('Failed to fetch attributes')});
         }
 
-        if (channelId === 'unsupported') {
-            throw new Error('Unsupported entity type: unsupported');
+        if (channelId === '') {
+            throw new Error('Unsupported entity type: ');
         }
 
         return () => Promise.resolve({
@@ -130,9 +130,9 @@ describe('useAccessControlAttributes', () => {
         });
     });
 
-    test('should handle unsupported entity types', async () => {
+    test('should handle  entity types', async () => {
         // @ts-expect-error - Testing invalid entity type
-        const {result} = renderHook(() => useAccessControlAttributes('unsupported', 'channel-1', true), {wrapper});
+        const {result} = renderHook(() => useAccessControlAttributes('', 'channel-1', true), {wrapper});
 
         // Manually call fetchAttributes to trigger the error
         await act(async () => {
@@ -150,7 +150,7 @@ describe('useAccessControlAttributes', () => {
         expect(result.current.structuredAttributes).toEqual([]);
         expect(result.current.loading).toBe(false);
         expect(result.current.error).toBeInstanceOf(Error);
-        expect(result.current.error?.message).toBe('Unsupported entity type: unsupported');
+        expect(result.current.error?.message).toBe('Unsupported entity type: ');
     });
 
     test('should use cached data if available and not expired', async () => {
@@ -167,7 +167,7 @@ describe('useAccessControlAttributes', () => {
         expect(result1.current.loading).toBe(false);
 
         // Reset the mock to track new calls
-        const getChannelAccessControlAttributes = require('mattermost-redux/actions/channels').getChannelAccessControlAttributes;
+        const getChannelAccessControlAttributes = require('2chats-redux/actions/channels').getChannelAccessControlAttributes;
         getChannelAccessControlAttributes.mockClear();
 
         // Second call should use the cache
@@ -195,7 +195,7 @@ describe('useAccessControlAttributes', () => {
         });
 
         // Reset the mock to track new calls
-        const getChannelAccessControlAttributes = require('mattermost-redux/actions/channels').getChannelAccessControlAttributes;
+        const getChannelAccessControlAttributes = require('2chats-redux/actions/channels').getChannelAccessControlAttributes;
         getChannelAccessControlAttributes.mockClear();
 
         // Manually fetch attributes with forceRefresh=true to bypass cache

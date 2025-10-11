@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {Route, Switch, Redirect} from 'react-router-dom';
 
-import type {Command} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {Command} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import AddCommand from 'components/integrations/add_command';
 import ConfirmIntegration from 'components/integrations/confirm_integration';

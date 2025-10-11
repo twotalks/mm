@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {PropertyField, PropertyValue, SelectPropertyField} from '@mattermost/types/properties';
+import type {PropertyField, PropertyValue, SelectPropertyField} from '@2chats/types/properties';
 
 import {renderWithContext, screen} from 'tests/react_testing_utils';
 

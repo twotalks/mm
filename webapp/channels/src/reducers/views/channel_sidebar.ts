@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
 
-import {ChannelCategoryTypes, UserTypes} from 'mattermost-redux/action_types';
-import {removeItem} from 'mattermost-redux/utils/array_utils';
+import {ChannelCategoryTypes, UserTypes} from '2chats-redux/action_types';
+import {removeItem} from '2chats-redux/utils/array_utils';
 
 import {ActionTypes} from 'utils/constants';
 

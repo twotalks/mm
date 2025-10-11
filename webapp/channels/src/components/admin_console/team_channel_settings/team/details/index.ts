@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
@@ -11,10 +11,10 @@ import {
     linkGroupSyncable,
     unlinkGroupSyncable,
     patchGroupSyncable,
-} from 'mattermost-redux/actions/groups';
-import {getTeam as fetchTeam, membersMinusGroupMembers, patchTeam, removeUserFromTeam, updateTeamMemberSchemeRoles, addUserToTeam, deleteTeam, unarchiveTeam} from 'mattermost-redux/actions/teams';
-import {getAllGroups, getGroupsAssociatedToTeam} from 'mattermost-redux/selectors/entities/groups';
-import {getTeam} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/actions/groups';
+import {getTeam as fetchTeam, membersMinusGroupMembers, patchTeam, removeUserFromTeam, updateTeamMemberSchemeRoles, addUserToTeam, deleteTeam, unarchiveTeam} from '2chats-redux/actions/teams';
+import {getAllGroups, getGroupsAssociatedToTeam} from '2chats-redux/selectors/entities/groups';
+import {getTeam} from '2chats-redux/selectors/entities/teams';
 
 import {setNavigationBlocked} from 'actions/admin_actions';
 

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import ReactDOM from 'react-dom';
 
-import {logError, LogErrorBarMode} from 'mattermost-redux/actions/errors';
+import {logError, LogErrorBarMode} from '2chats-redux/actions/errors';
 
 import store from 'stores/redux_store';
 
@@ -17,8 +17,8 @@ import {setCSRFFromCookie} from 'utils/utils';
 import './sass/styles.scss';
 import 'katex/dist/katex.min.css';
 
-import '@mattermost/compass-icons/css/compass-icons.css';
-import '@mattermost/components/dist/index.esm.css';
+import '@2chats/compass-icons/css/compass-icons.css';
+import '@2chats/components/dist/index.esm.css';
 
 declare global {
     interface Window {

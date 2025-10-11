@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useEffect, useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {getPostEditHistory} from 'mattermost-redux/actions/posts';
+import {getPostEditHistory} from '2chats-redux/actions/posts';
 
 import Scrollbars from 'components/common/scrollbars';
 import AlertIcon from 'components/common/svg_images_components/alert_svg';

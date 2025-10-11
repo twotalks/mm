@@ -1,23 +1,23 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {History} from 'history';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {UserProfile} from '@mattermost/types/users';
+import type {ServerError} from '@2chats/types/errors';
+import type {UserProfile} from '@2chats/types/users';
 
-import {GeneralTypes} from 'mattermost-redux/action_types';
-import {logError} from 'mattermost-redux/actions/errors';
-import {getClientConfig, getLicenseConfig, getFirstAdminSetupComplete} from 'mattermost-redux/actions/general';
-import {getServerLimits} from 'mattermost-redux/actions/limits';
-import {getMyPreferences} from 'mattermost-redux/actions/preferences';
-import {getMyTeamMembers, getMyTeams, getMyTeamUnreads} from 'mattermost-redux/actions/teams';
-import {getMe, getProfiles} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {General} from 'mattermost-redux/constants';
-import {isCollapsedThreadsEnabled, getIsOnboardingFlowEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getActiveTeamsList} from 'mattermost-redux/selectors/entities/teams';
-import {checkIsFirstAdmin, getCurrentUser, isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+import {GeneralTypes} from '2chats-redux/action_types';
+import {logError} from '2chats-redux/actions/errors';
+import {getClientConfig, getLicenseConfig, getFirstAdminSetupComplete} from '2chats-redux/actions/general';
+import {getServerLimits} from '2chats-redux/actions/limits';
+import {getMyPreferences} from '2chats-redux/actions/preferences';
+import {getMyTeamMembers, getMyTeams, getMyTeamUnreads} from '2chats-redux/actions/teams';
+import {getMe, getProfiles} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {General} from '2chats-redux/constants';
+import {isCollapsedThreadsEnabled, getIsOnboardingFlowEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getActiveTeamsList} from '2chats-redux/selectors/entities/teams';
+import {checkIsFirstAdmin, getCurrentUser, isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import {redirectUserToDefaultTeam, emitUserLoggedOutEvent} from 'actions/global_actions';
 

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import remove from 'lodash/remove';
 import type {AnyAction} from 'redux';
 import {combineReducers} from 'redux';
 
-import type {ClientPluginManifest} from '@mattermost/types/plugins';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {ClientPluginManifest} from '@2chats/types/plugins';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import {UserTypes} from 'mattermost-redux/action_types';
+import {UserTypes} from '2chats-redux/action_types';
 
 import {ActionTypes} from 'utils/constants';
 import {extractPluginConfiguration} from 'utils/plugins/plugin_setting_extraction';

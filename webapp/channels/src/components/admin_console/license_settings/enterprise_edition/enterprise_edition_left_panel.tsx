@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,9 +6,9 @@ import React, {useEffect, useState} from 'react';
 import type {RefObject} from 'react';
 import {FormattedDate, FormattedMessage, FormattedNumber, FormattedTime, defineMessage, defineMessages, useIntl} from 'react-intl';
 
-import type {ClientLicense} from '@mattermost/types/config';
+import type {ClientLicense} from '@2chats/types/config';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import useGetFeatureFlagValue from 'components/common/hooks/useGetFeatureFlagValue';
 import useOpenPricingModal from 'components/common/hooks/useOpenPricingModal';
@@ -42,8 +42,8 @@ export interface EnterpriseEditionProps {
 }
 
 export const messages = defineMessages({
-    keyRemove: {id: 'admin.license.keyRemove', defaultMessage: 'Remove license and downgrade to Mattermost Free'},
-    keyRemoveEntry: {id: 'admin.license.keyRemoveEntry', defaultMessage: 'Remove license and downgrade to Mattermost Entry'},
+    keyRemove: {id: 'admin.license.keyRemove', defaultMessage: 'Remove license and downgrade to 2CHATS Free'},
+    keyRemoveEntry: {id: 'admin.license.keyRemoveEntry', defaultMessage: 'Remove license and downgrade to 2CHATS Entry'},
 });
 
 const EnterpriseEditionLeftPanel = ({
@@ -63,7 +63,7 @@ const EnterpriseEditionLeftPanel = ({
     const [unsanitizedLicense, setUnsanitizedLicense] = useState(license);
     const {openPricingModal, isAirGapped} = useOpenPricingModal();
     const [openContactSales] = useOpenSalesLink();
-    const enableMattermostEntry = useGetFeatureFlagValue('EnableMattermostEntry');
+    const enable2CHATSEntry = useGetFeatureFlagValue('Enable2CHATSEntry');
 
     useEffect(() => {
         async function fetchUnSanitizedLicense() {
@@ -110,7 +110,7 @@ const EnterpriseEditionLeftPanel = ({
                             />
                         </div>
                         <div className='title'>
-                            {`Mattermost ${getSkuDisplayName(unsanitizedLicense.SkuShortName, unsanitizedLicense.IsGovSku === 'true')}`}
+                            {`2CHATS ${getSkuDisplayName(unsanitizedLicense.SkuShortName, unsanitizedLicense.IsGovSku === 'true')}`}
                         </div>
                     </div>
                     {viewPlansButton}
@@ -200,7 +200,7 @@ const EnterpriseEditionLeftPanel = ({
                         />
                     </div>
                     <div className='title'>
-                        {`Mattermost ${skuName}`}
+                        {`2CHATS ${skuName}`}
                         {isTrialLicense && (
                             <Tag
                                 text={formatMessage({
@@ -219,7 +219,7 @@ const EnterpriseEditionLeftPanel = ({
             <div className='subtitle'>
                 <FormattedMessage
                     id='admin.license.enterpriseEdition.subtitle'
-                    defaultMessage='This is an Enterprise Edition for the Mattermost {skuName} plan'
+                    defaultMessage='This is an Enterprise Edition for the 2CHATS {skuName} plan'
                     values={{skuName}}
                 />
             </div>
@@ -249,7 +249,7 @@ const EnterpriseEditionLeftPanel = ({
                         statsActiveUsers,
                         expirationDays,
                         isLicenseSetByEnvVar,
-                        enableMattermostEntry,
+                        enable2CHATSEntry,
                     )
                 }
             </div>
@@ -257,7 +257,7 @@ const EnterpriseEditionLeftPanel = ({
                 {/* This notice should not be translated */}
                 {upgradedFromTE ? <>
                     <p>
-                        {'When using Mattermost Enterprise Edition, the software is offered under a commercial license. See '}
+                        {'When using 2CHATS Enterprise Edition, the software is offered under a commercial license. See '}
                         <a
                             role='button'
                             onClick={openEELicenseModal}
@@ -348,11 +348,11 @@ const renderLicenseContent = (
     statsActiveUsers: number,
     expirationDays: number,
     isLicenseSetByEnvVar: boolean,
-    enableMattermostEntry: string | undefined,
+    enable2CHATSEntry: string | undefined,
 ) => {
     // Note: DO NOT LOCALISE THESE STRINGS. Legally we can not since the license is in English.
 
-    const sku = license.SkuShortName ? <>{`Mattermost ${toTitleCase(skuName)}${isTrialLicense ? ' License Trial' : ''}`}</> : null;
+    const sku = license.SkuShortName ? <>{`2CHATS ${toTitleCase(skuName)}${isTrialLicense ? ' License Trial' : ''}`}</> : null;
 
     const users = <FormattedNumber value={parseInt(license.Users, 10)}/>;
     const activeUsers = <FormattedNumber value={statsActiveUsers}/>;
@@ -389,7 +389,7 @@ const renderLicenseContent = (
             {licenseValues.map(renderLicenseValues(statsActiveUsers, parseInt(license.Users, 10), expirationDays))}
             <hr/>
             {renderAddNewLicenseButton(fileInputRef, handleChange, isLicenseSetByEnvVar)}
-            {renderRemoveButton(handleRemove, isDisabled, removing, enableMattermostEntry)}
+            {renderRemoveButton(handleRemove, isDisabled, removing, enable2CHATSEntry)}
         </div>
     );
 };
@@ -434,9 +434,9 @@ const renderRemoveButton = (
     handleRemove: (e: React.MouseEvent<HTMLButtonElement>) => Promise<void>,
     isDisabled: boolean,
     removing: boolean,
-    enableMattermostEntry: string | undefined,
+    enable2CHATSEntry: string | undefined,
 ) => {
-    const isEntryEnabled = enableMattermostEntry === 'true';
+    const isEntryEnabled = enable2CHATSEntry === 'true';
 
     let removeButtonText;
     if (removing) {

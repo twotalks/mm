@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEqual from 'lodash/isEqual';
 import type {AnyAction} from 'redux';
 import {combineReducers} from 'redux';
 
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile, UsersState} from '@mattermost/types/users';
-import type {IDMappedObjects, RelationOneToManyUnique, RelationOneToOne} from '@mattermost/types/utilities';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile, UsersState} from '@2chats/types/users';
+import type {IDMappedObjects, RelationOneToManyUnique, RelationOneToOne} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {UserTypes, ChannelTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {UserTypes, ChannelTypes} from '2chats-redux/action_types';
 
 function profilesToSet(state: RelationOneToManyUnique<Team, UserProfile>, action: AnyAction) {
     const id = action.id;

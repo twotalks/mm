@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessages, injectIntl} from 'react-intl';
 import type {IntlShape, MessageDescriptor} from 'react-intl';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Posts} from 'mattermost-redux/constants';
-import type {MessageData} from 'mattermost-redux/utils/post_list';
-import {secureGetFromRecord} from 'mattermost-redux/utils/post_utils';
+import {Posts} from '2chats-redux/constants';
+import type {MessageData} from '2chats-redux/utils/post_list';
+import {secureGetFromRecord} from '2chats-redux/utils/post_utils';
 
 import Markdown from 'components/markdown';
 

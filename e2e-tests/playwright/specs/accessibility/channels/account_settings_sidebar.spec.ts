@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {expect, test} from '@mattermost/playwright-lib';
+import {expect, test} from '@2chats/playwright-lib';
 
 test('Settings sidebar should be keyboard accessible', async ({axe, pw}) => {
     const {user} = await pw.initSetup();

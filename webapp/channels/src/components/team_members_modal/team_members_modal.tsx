@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
-import type {Team} from '@mattermost/types/teams';
+import {GenericModal} from '@2chats/components';
+import type {Team} from '@2chats/types/teams';
 
-import Permissions from 'mattermost-redux/constants/permissions';
+import Permissions from '2chats-redux/constants/permissions';
 
 import InvitationModal from 'components/invitation_modal';
 import MemberListTeam from 'components/member_list_team';

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl, defineMessages} from 'react-intl';
 
-import type {LdapDiagnosticResult, TestLdapFiltersResponse} from '@mattermost/types/admin';
-import type {LdapSettings} from '@mattermost/types/config';
+import type {LdapDiagnosticResult, TestLdapFiltersResponse} from '@2chats/types/admin';
+import type {LdapSettings} from '@2chats/types/config';
 
 import type {GeneralSettingProps, LDAPDefinitionSettingButton} from './ldap_wizard';
 

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {General} from 'mattermost-redux/constants';
-import * as Selectors from 'mattermost-redux/selectors/entities/general';
+import {General} from '2chats-redux/constants';
+import * as Selectors from '2chats-redux/selectors/entities/general';
 
 describe('Selectors.General', () => {
     it('canUploadFilesOnMobile', () => {

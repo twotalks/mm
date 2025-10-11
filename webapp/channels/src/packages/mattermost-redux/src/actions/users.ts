@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
@@ -6,28 +6,28 @@
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {UserAutocomplete} from '@mattermost/types/autocomplete';
-import type {Channel} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
-import type {UserProfile, UserStatus, GetFilteredUsersStatsOpts, UsersStats, UserCustomStatus, UserAccessToken} from '@mattermost/types/users';
+import type {UserAutocomplete} from '@2chats/types/autocomplete';
+import type {Channel} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
+import type {UserProfile, UserStatus, GetFilteredUsersStatsOpts, UsersStats, UserCustomStatus, UserAccessToken} from '@2chats/types/users';
 
-import {UserTypes, AdminTypes} from 'mattermost-redux/action_types';
-import {logError} from 'mattermost-redux/actions/errors';
-import {setServerVersion, getClientConfig, getLicenseConfig} from 'mattermost-redux/actions/general';
-import {bindClientFunc, forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {getServerLimits} from 'mattermost-redux/actions/limits';
-import {getMyPreferences} from 'mattermost-redux/actions/preferences';
-import {loadRolesIfNeeded} from 'mattermost-redux/actions/roles';
-import {getMyTeams, getMyTeamMembers, getMyTeamUnreads} from 'mattermost-redux/actions/teams';
-import {Client4} from 'mattermost-redux/client';
-import {General} from 'mattermost-redux/constants';
-import {getIsUserStatusesConfigEnabled} from 'mattermost-redux/selectors/entities/common';
-import {getServerVersion} from 'mattermost-redux/selectors/entities/general';
-import {isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId, getUser as selectUser, getUsers, getUsersByUsername} from 'mattermost-redux/selectors/entities/users';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
-import {DelayedDataLoader} from 'mattermost-redux/utils/data_loader';
-import {isMinimumServerVersion} from 'mattermost-redux/utils/helpers';
+import {UserTypes, AdminTypes} from '2chats-redux/action_types';
+import {logError} from '2chats-redux/actions/errors';
+import {setServerVersion, getClientConfig, getLicenseConfig} from '2chats-redux/actions/general';
+import {bindClientFunc, forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {getServerLimits} from '2chats-redux/actions/limits';
+import {getMyPreferences} from '2chats-redux/actions/preferences';
+import {loadRolesIfNeeded} from '2chats-redux/actions/roles';
+import {getMyTeams, getMyTeamMembers, getMyTeamUnreads} from '2chats-redux/actions/teams';
+import {Client4} from '2chats-redux/client';
+import {General} from '2chats-redux/constants';
+import {getIsUserStatusesConfigEnabled} from '2chats-redux/selectors/entities/common';
+import {getServerVersion} from '2chats-redux/selectors/entities/general';
+import {isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId, getUser as selectUser, getUsers, getUsersByUsername} from '2chats-redux/selectors/entities/users';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
+import {DelayedDataLoader} from '2chats-redux/utils/data_loader';
+import {isMinimumServerVersion} from '2chats-redux/utils/helpers';
 
 // Delay requests for missing profiles for up to 100ms to allow for simulataneous requests to be batched
 const missingProfilesWait = 100;

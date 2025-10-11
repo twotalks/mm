@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {CloseIcon} from '@mattermost/compass-icons/components';
-import type {Channel} from '@mattermost/types/channels';
+import {CloseIcon} from '@2chats/compass-icons/components';
+import type {Channel} from '@2chats/types/channels';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {getRedirectChannelNameForCurrentTeam} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {getRedirectChannelNameForCurrentTeam} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import {leaveDirectChannel} from 'actions/views/channel';
 

@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import React from 'react';
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
-import * as teams from 'mattermost-redux/selectors/entities/teams';
+import * as teams from '2chats-redux/selectors/entities/teams';
 
 import * as channelActions from 'actions/views/channel';
 
@@ -26,7 +26,7 @@ jest.mock('utils/browser_history', () => ({
 }));
 
 // Mock the roles selector which is a dependency for other selectors
-jest.mock('mattermost-redux/selectors/entities/roles', () => ({
+jest.mock('2chats-redux/selectors/entities/roles', () => ({
     haveITeamPermission: jest.fn().mockReturnValue(true),
     haveIChannelPermission: jest.fn().mockReturnValue(true),
     getRoles: jest.fn().mockReturnValue({}),

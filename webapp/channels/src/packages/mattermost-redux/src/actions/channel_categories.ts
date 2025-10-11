@@ -1,30 +1,30 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {OrderedChannelCategories, ChannelCategory} from '@mattermost/types/channel_categories';
-import {CategorySorting} from '@mattermost/types/channel_categories';
-import type {Channel} from '@mattermost/types/channels';
+import type {OrderedChannelCategories, ChannelCategory} from '@2chats/types/channel_categories';
+import {CategorySorting} from '@2chats/types/channel_categories';
+import type {Channel} from '@2chats/types/channels';
 
-import {ChannelCategoryTypes, ChannelTypes} from 'mattermost-redux/action_types';
-import {logError} from 'mattermost-redux/actions/errors';
-import {forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {Client4} from 'mattermost-redux/client';
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
+import {ChannelCategoryTypes, ChannelTypes} from '2chats-redux/action_types';
+import {logError} from '2chats-redux/actions/errors';
+import {forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {Client4} from '2chats-redux/client';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
 import {
     getAllCategoriesByIds,
     getCategory,
     getCategoryIdsForTeam,
     getCategoryInTeamByType,
     getCategoryInTeamWithChannel,
-} from 'mattermost-redux/selectors/entities/channel_categories';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/channel_categories';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 import type {
     ActionFuncAsync,
     ThunkActionFunc,
-} from 'mattermost-redux/types/actions';
-import {insertMultipleWithoutDuplicates, insertWithoutDuplicates, removeItem} from 'mattermost-redux/utils/array_utils';
+} from '2chats-redux/types/actions';
+import {insertMultipleWithoutDuplicates, insertWithoutDuplicates, removeItem} from '2chats-redux/utils/array_utils';
 
 import {General} from '../constants';
 

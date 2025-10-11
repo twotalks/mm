@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -335,7 +335,7 @@ describe('Integrations page', () => {
 
         // # Edit the request url field
         cy.findByLabelText('Request URL').should('exist').and('be.visible').scrollIntoView().
-            clear().type('mattermost.com');
+            clear().type('2chats.com');
 
         // # Hit save to save edited custom slash command
         cy.findByText('Update').should('exist').scrollIntoView().click();

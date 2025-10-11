@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect, useState} from 'react';
@@ -7,17 +7,17 @@ import {useDispatch, useSelector} from 'react-redux';
 import {useLocation} from 'react-router-dom';
 import styled, {css} from 'styled-components';
 
-import {CloseIcon, PlaylistCheckIcon} from '@mattermost/compass-icons/components';
+import {CloseIcon, PlaylistCheckIcon} from '@2chats/compass-icons/components';
 
-import {getPrevTrialLicense} from 'mattermost-redux/actions/admin';
-import {getMyPreferences, savePreferences} from 'mattermost-redux/actions/preferences';
-import {getCloudSubscription} from 'mattermost-redux/selectors/entities/cloud';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
+import {getPrevTrialLicense} from '2chats-redux/actions/admin';
+import {getMyPreferences, savePreferences} from '2chats-redux/actions/preferences';
+import {getCloudSubscription} from '2chats-redux/selectors/entities/cloud';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
 import {
     getBool,
     getMyPreferences as getMyPreferencesSelector,
-} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {getShowTaskListBool} from 'selectors/onboarding';
 
@@ -272,8 +272,8 @@ const OnBoardingTaskList = (): JSX.Element | null => {
                         <>
                             <h1>
                                 <FormattedMessage
-                                    id='next_steps_view.welcomeToMattermost'
-                                    defaultMessage='Welcome to Mattermost'
+                                    id='next_steps_view.welcomeTo2CHATS'
+                                    defaultMessage='Welcome to 2CHATS'
                                 />
                             </h1>
                             <p>

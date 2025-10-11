@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import {Preferences} from 'mattermost-redux/constants';
-import {getFeatureFlagValue} from 'mattermost-redux/selectors/entities/general';
-import {getTheme, getBool} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentRelativeTeamUrl} from 'mattermost-redux/selectors/entities/teams';
+import {Preferences} from '2chats-redux/constants';
+import {getFeatureFlagValue} from '2chats-redux/selectors/entities/general';
+import {getTheme, getBool} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentRelativeTeamUrl} from '2chats-redux/selectors/entities/teams';
 
 import {getIsRhsExpanded, getIsRhsOpen} from 'selectors/rhs';
 

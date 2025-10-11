@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import Client4 from './client4';
 import {cleanUrlForLogging} from './errors';
 
 describe('cleanUrlForLogging', () => {
-    const baseUrl = 'https://mattermost.example.com/subpath';
+    const baseUrl = 'https://2chats.example.com/subpath';
 
     const client = new Client4();
     client.setUrl(baseUrl);

@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {channelBannerEnabled} from '@mattermost/types/channels';
-import type {GlobalState} from '@mattermost/types/store';
+import {channelBannerEnabled} from '@2chats/types/channels';
+import type {GlobalState} from '@2chats/types/store';
 
-import {General} from 'mattermost-redux/constants';
-import {getChannel, getChannelBanner} from 'mattermost-redux/selectors/entities/channels';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {General} from '2chats-redux/constants';
+import {getChannel, getChannelBanner} from '2chats-redux/selectors/entities/channels';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 
 export const selectChannelBannerEnabled = (state: GlobalState): boolean => {
     const license = getLicense(state);

@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {fireEvent, screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import React from 'react';
 
-import {GenericModal} from '@mattermost/components';
-import type {Channel} from '@mattermost/types/channels';
-import type {TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import {GenericModal} from '@2chats/components';
+import type {Channel} from '@2chats/types/channels';
+import type {TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
 import ChannelInviteModal from 'components/channel_invite_modal/channel_invite_modal';
 import type {Value} from 'components/multiselect/multiselect';
@@ -57,7 +57,7 @@ jest.mock('utils/utils', () => {
 });
 
 // Mock Client4 for ABAC tests
-jest.mock('mattermost-redux/client', () => ({
+jest.mock('2chats-redux/client', () => ({
     Client4: {
         getProfilesNotInChannel: jest.fn(),
         getProfilePictureUrl: jest.fn(() => 'mock-url'),
@@ -146,7 +146,7 @@ describe('components/channel_invite_modal', () => {
 
     beforeEach(() => {
         // Reset Client4 mocks before each test
-        const {Client4} = require('mattermost-redux/client');
+        const {Client4} = require('2chats-redux/client');
         Client4.getProfilesNotInChannel.mockClear();
         Client4.getProfilePictureUrl.mockClear();
         Client4.getUsersRoute.mockClear();
@@ -616,7 +616,7 @@ describe('components/channel_invite_modal', () => {
 
     test('should not include DM users when ABAC is enabled', async () => {
         // Mock Client4 to return user-1 for ABAC channels
-        const {Client4} = require('mattermost-redux/client');
+        const {Client4} = require('2chats-redux/client');
         Client4.getProfilesNotInChannel.mockResolvedValue([users[0]]);
 
         const channelWithPolicy = {...channel, policy_enforced: true};
@@ -789,7 +789,7 @@ describe('components/channel_invite_modal', () => {
 
     test('should filter out groups when ABAC is enforced', async () => {
         // Mock Client4 to return user-1 for ABAC channels
-        const {Client4} = require('mattermost-redux/client');
+        const {Client4} = require('2chats-redux/client');
         Client4.getProfilesNotInChannel.mockResolvedValue([users[0]]);
 
         const mockGroups = [
@@ -848,7 +848,7 @@ describe('components/channel_invite_modal', () => {
 
     test('should force fresh API call when ABAC is enforced', async () => {
         // For ABAC channels, we use Client4 directly, not the Redux action
-        const {Client4} = require('mattermost-redux/client');
+        const {Client4} = require('2chats-redux/client');
         Client4.getProfilesNotInChannel.mockResolvedValue([]);
 
         const props = {
@@ -878,7 +878,7 @@ describe('components/channel_invite_modal', () => {
 
     test('should ignore contaminated Redux data when ABAC is enforced', async () => {
         // Mock Client4 to return only user-1 for ABAC channels (ignoring contaminated Redux data)
-        const {Client4} = require('mattermost-redux/client');
+        const {Client4} = require('2chats-redux/client');
         Client4.getProfilesNotInChannel.mockResolvedValue([users[0]]);
 
         const props = {

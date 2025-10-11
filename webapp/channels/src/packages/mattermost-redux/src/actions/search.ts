@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {FileSearchResults, FileSearchResultItem} from '@mattermost/types/files';
-import type {PostList, PostSearchResults} from '@mattermost/types/posts';
-import type {SearchParameter} from '@mattermost/types/search';
+import type {FileSearchResults, FileSearchResultItem} from '@2chats/types/files';
+import type {PostList, PostSearchResults} from '@2chats/types/posts';
+import type {SearchParameter} from '@2chats/types/search';
 
-import {SearchTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import type {ActionResult, ActionFuncAsync, ThunkActionFunc} from 'mattermost-redux/types/actions';
+import {SearchTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import type {ActionResult, ActionFuncAsync, ThunkActionFunc} from '2chats-redux/types/actions';
 
 import {getChannelAndMyMember, getChannelMembers} from './channels';
 import {logError} from './errors';

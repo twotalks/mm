@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {JSX} from 'react';
@@ -7,7 +7,7 @@ import {useSelector} from 'react-redux';
 import type {SingleValueProps} from 'react-select';
 import type {MultiValueProps} from 'react-select/dist/declarations/src/components/MultiValue';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
 import CloseCircleSolidIcon from 'components/widgets/icons/close_circle_solid_icon';
 import Avatar from 'components/widgets/users/avatar/avatar';

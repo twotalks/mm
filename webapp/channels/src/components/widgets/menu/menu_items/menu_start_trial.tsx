@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,7 +6,7 @@ import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 
 import ExternalLink from 'components/external_link';
 
@@ -77,12 +77,12 @@ const MenuStartTrial = (props: Props): JSX.Element | null => {
                     formatMessage(
                         {
                             id: 'navbar_dropdown.versionText',
-                            defaultMessage: 'This is the free <link>unsupported</link> edition of Mattermost.',
+                            defaultMessage: 'This is the free <link></link> edition of 2CHATS.',
                         },
                         {
                             link: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    location='menu_start_trial.unsupported-link'
+                                    location='menu_start_trial.-link'
                                     href={LicenseLinks.UNSUPPORTED}
                                 >
                                     {msg}

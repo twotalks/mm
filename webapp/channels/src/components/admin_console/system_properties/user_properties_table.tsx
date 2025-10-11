@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {createColumnHelper, getCoreRowModel, getSortedRowModel, useReactTable, type ColumnDef} from '@tanstack/react-table';
@@ -7,9 +7,9 @@ import React, {useEffect, useMemo, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import styled from 'styled-components';
 
-import {PlusIcon} from '@mattermost/compass-icons/components';
-import {supportsOptions, type UserPropertyField} from '@mattermost/types/properties';
-import {collectionToArray} from '@mattermost/types/utilities';
+import {PlusIcon} from '@2chats/compass-icons/components';
+import {supportsOptions, type UserPropertyField} from '@2chats/types/properties';
+import {collectionToArray} from '@2chats/types/utilities';
 
 import LoadingScreen from 'components/loading_screen';
 

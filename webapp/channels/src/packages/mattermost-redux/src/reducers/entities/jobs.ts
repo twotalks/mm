@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {JobType, Job, JobsByType} from '@mattermost/types/jobs';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {JobType, Job, JobsByType} from '@2chats/types/jobs';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {JobTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {JobTypes} from '2chats-redux/action_types';
 
 function jobs(state: IDMappedObjects<Job> = {}, action: MMReduxAction): IDMappedObjects<Job> {
     switch (action.type) {

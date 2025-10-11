@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import emojiRegex from 'emoji-regex';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import {getEmojiMap} from 'selectors/emojis';
 import store from 'stores/redux_store';
@@ -278,7 +278,7 @@ describe('handleUnicodeEmoji', () => {
             output: '<span data-emoticon="+1">👍</span>',
         },
         {
-            description: 'should not replace unsupported emojis with an image',
+            description: 'should not replace  emojis with an image',
             text: '😮‍💨', // Note, this test will fail as soon as this emoji gets a corresponding image
             output: '<span class="emoticon emoticon--unicode">😮‍💨</span>',
         },
@@ -316,7 +316,7 @@ describe('handleUnicodeEmoji', () => {
         });
     }
 
-    test('without emojiMap, should work as unsupported emoji', () => {
+    test('without emojiMap, should work as  emoji', () => {
         const output = handleUnicodeEmoji('👍', undefined as unknown as EmojiMap, UNICODE_EMOJI_REGEX);
         expect(output).toBe('<span class="emoticon emoticon--unicode">👍</span>');
     });
@@ -325,25 +325,25 @@ describe('handleUnicodeEmoji', () => {
 describe('linkOnlyMarkdown', () => {
     const options = {markdown: false, renderer: new LinkOnlyRenderer()};
     test('link without a title', () => {
-        const text = 'Do you like https://www.mattermost.com?';
+        const text = 'Do you like https://www.2chats.com?';
         const output = formatText(text, options, emptyEmojiMap);
         expect(output).toBe(
-            'Do you like <a class="theme markdown__link" href="https://www.mattermost.com" target="_blank">' +
-            'https://www.mattermost.com</a>?');
+            'Do you like <a class="theme markdown__link" href="https://www.2chats.com" target="_blank">' +
+            'https://www.2chats.com</a>?');
     });
     test('link with a title', () => {
-        const text = 'Do you like [Mattermost](https://www.mattermost.com)?';
+        const text = 'Do you like [2CHATS](https://www.2chats.com)?';
         const output = formatText(text, options, emptyEmojiMap);
         expect(output).toBe(
-            'Do you like <a class="theme markdown__link" href="https://www.mattermost.com" target="_blank">' +
-            'Mattermost</a>?');
+            'Do you like <a class="theme markdown__link" href="https://www.2chats.com" target="_blank">' +
+            '2CHATS</a>?');
     });
     test('link with header signs to skip', () => {
-        const text = '#### Do you like [Mattermost](https://www.mattermost.com)?';
+        const text = '#### Do you like [2CHATS](https://www.2chats.com)?';
         const output = formatText(text, options, emptyEmojiMap);
         expect(output).toBe(
-            'Do you like <a class="theme markdown__link" href="https://www.mattermost.com" target="_blank">' +
-            'Mattermost</a>?');
+            'Do you like <a class="theme markdown__link" href="https://www.2chats.com" target="_blank">' +
+            '2CHATS</a>?');
     });
 });
 
@@ -353,11 +353,11 @@ describe('highlightCurrentMentions', () => {
         {key: '메터모스트'}, // Korean word
         {key: 'マッターモスト'}, // Japanese word
         {key: 'маттермост'}, // Russian word
-        {key: 'Mattermost'}, // Latin word
+        {key: '2CHATS'}, // Latin word
     ];
 
     it('should find and match Korean, Japanese, latin and Russian words', () => {
-        const text = '메터모스트, notinkeys, マッターモスト, маттермост!, Mattermost, notinkeys';
+        const text = '메터모스트, notinkeys, マッターモスト, маттермост!, 2CHATS, notinkeys';
         const highlightedText = highlightCurrentMentions(text, tokens, mentionKeys);
 
         const expectedOutput = '$MM_SELFMENTION0$, notinkeys, $MM_SELFMENTION1$, $MM_SELFMENTION2$!, $MM_SELFMENTION3$, notinkeys';

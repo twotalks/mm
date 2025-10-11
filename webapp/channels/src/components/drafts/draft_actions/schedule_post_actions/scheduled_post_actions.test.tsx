@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen} from '@testing-library/react';
 import React from 'react';
 
-import type {Channel, ChannelType} from '@mattermost/types/channels';
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
+import type {Channel, ChannelType} from '@2chats/types/channels';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
 
-import * as commonSelectors from 'mattermost-redux/selectors/entities/common';
-import * as usersSelectors from 'mattermost-redux/selectors/entities/users';
+import * as commonSelectors from '2chats-redux/selectors/entities/common';
+import * as usersSelectors from '2chats-redux/selectors/entities/users';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 

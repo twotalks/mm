@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -74,9 +74,9 @@ const DesktopAuthToken: React.FC<Props> = ({href, onLogin}: Props) => {
 
     const forwardToDesktopApp = () => {
         const url = new URL(window.location.href);
-        let protocol = 'mattermost';
+        let protocol = '2chats';
         if (url.searchParams.get('isDesktopDev')) {
-            protocol = 'mattermost-dev';
+            protocol = '2chats-dev';
         }
 
         window.location.href = url.toString().replace(url.protocol, `${protocol}:`);
@@ -137,8 +137,8 @@ const DesktopAuthToken: React.FC<Props> = ({href, onLogin}: Props) => {
         );
         subMessage = (
             <FormattedMessage
-                id='desktop_auth_token.complete.openMattermost'
-                defaultMessage='Click on <b>Open Mattermost</b> in the browser prompt to <a>launch the desktop app</a>'
+                id='desktop_auth_token.complete.open2CHATS'
+                defaultMessage='Click on <b>Open 2CHATS</b> in the browser prompt to <a>launch the desktop app</a>'
                 values={{
                     a: (chunks: React.ReactNode) => {
                         return (
@@ -155,7 +155,7 @@ const DesktopAuthToken: React.FC<Props> = ({href, onLogin}: Props) => {
         bottomMessage = (
             <FormattedMessage
                 id='desktop_auth_token.complete.havingTrouble'
-                defaultMessage='Having trouble logging in? <a>Open Mattermost in your browser</a>'
+                defaultMessage='Having trouble logging in? <a>Open 2CHATS in your browser</a>'
                 values={{
                     a: (chunks: React.ReactNode) => {
                         return (

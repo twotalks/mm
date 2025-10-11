@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {Group} from '@mattermost/types/groups';
-import type {Scheme} from '@mattermost/types/schemes';
+import type {Channel} from '@2chats/types/channels';
+import type {Group} from '@2chats/types/groups';
+import type {Scheme} from '@2chats/types/schemes';
 
 import {TestHelper} from 'utils/test_helper';
 

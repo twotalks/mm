@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {injectIntl} from 'react-intl';
 import type {WrappedComponentProps} from 'react-intl';
 
-import type {AppForm, AppCallRequest} from '@mattermost/types/apps';
-import type {DialogElement, DialogSubmission, SubmitDialogResponse} from '@mattermost/types/integrations';
+import type {AppForm, AppCallRequest} from '@2chats/types/apps';
+import type {DialogElement, DialogSubmission, SubmitDialogResponse} from '@2chats/types/integrations';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import {makeAsyncComponent} from 'components/async_load';
 

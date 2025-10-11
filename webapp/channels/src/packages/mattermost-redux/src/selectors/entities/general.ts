@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ClientConfig, FeatureFlags, ClientLicense} from '@mattermost/types/config';
-import type {UserPropertyField} from '@mattermost/types/properties';
-import type {GlobalState} from '@mattermost/types/store';
+import type {ClientConfig, FeatureFlags, ClientLicense} from '@2chats/types/config';
+import type {UserPropertyField} from '@2chats/types/properties';
+import type {GlobalState} from '@2chats/types/store';
 
-import {General} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {isMinimumServerVersion} from 'mattermost-redux/utils/helpers';
+import {General} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {isMinimumServerVersion} from '2chats-redux/utils/helpers';
 
 import type {CWSAvailabilityState} from '../../reducers/entities/general';
 

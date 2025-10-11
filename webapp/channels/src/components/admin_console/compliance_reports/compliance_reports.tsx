@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedDate, FormattedMessage, FormattedTime, defineMessage} from 'react-intl';
 
-import type {Compliance} from '@mattermost/types/compliance';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Compliance} from '@2chats/types/compliance';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Client4} from 'mattermost-redux/client';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {Client4} from '2chats-redux/client';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import LoadingScreen from 'components/loading_screen';
 import LocalizedPlaceholderInput from 'components/localized_placeholder_input';

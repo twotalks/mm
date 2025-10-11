@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {canAddReactions} from 'mattermost-redux/selectors/entities/reactions';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {canAddReactions} from '2chats-redux/selectors/entities/reactions';
 
 import {toggleReaction} from 'actions/post_actions';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
@@ -9,13 +9,13 @@ import type {IntlShape} from 'react-intl';
 import ReactSelect from 'react-select';
 import type {OnChangeValue, ActionMeta, StylesConfig} from 'react-select';
 
-import type {UserPropertyField, PropertyFieldOption} from '@mattermost/types/properties';
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserPropertyField, PropertyFieldOption} from '@2chats/types/properties';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {LogErrorOptions} from 'mattermost-redux/actions/errors';
-import {LogErrorBarMode} from 'mattermost-redux/actions/errors';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {isEmail} from 'mattermost-redux/utils/helpers';
+import type {LogErrorOptions} from '2chats-redux/actions/errors';
+import {LogErrorBarMode} from '2chats-redux/actions/errors';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {isEmail} from '2chats-redux/utils/helpers';
 
 import SettingItem from 'components/setting_item';
 import SettingItemMax from 'components/setting_item_max';

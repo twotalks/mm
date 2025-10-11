@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
 import {useIntl, FormattedMessage} from 'react-intl';
 
-import type {Group} from '@mattermost/types/groups';
+import type {Group} from '@2chats/types/groups';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import * as Menu from 'components/menu';
 import UpdateUserGroupModal from 'components/update_user_group_modal';

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {UserPropertyValueType} from '@mattermost/types/properties';
+import type {UserPropertyValueType} from '@2chats/types/properties';
 
-import {getCustomProfileAttributeValues} from 'mattermost-redux/actions/users';
-import {getCustomProfileAttributes} from 'mattermost-redux/selectors/entities/general';
-import {getUser} from 'mattermost-redux/selectors/entities/users';
+import {getCustomProfileAttributeValues} from '2chats-redux/actions/users';
+import {getCustomProfileAttributes} from '2chats-redux/selectors/entities/general';
+import {getUser} from '2chats-redux/selectors/entities/users';
 
 import type {GlobalState} from 'types/store';
 

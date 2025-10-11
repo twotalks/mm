@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {regenOAuthAppSecret, deleteOAuthApp} from 'mattermost-redux/actions/integrations';
-import {Permissions} from 'mattermost-redux/constants';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getAppsOAuthAppIDs, getOAuthApps} from 'mattermost-redux/selectors/entities/integrations';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {regenOAuthAppSecret, deleteOAuthApp} from '2chats-redux/actions/integrations';
+import {Permissions} from '2chats-redux/constants';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getAppsOAuthAppIDs, getOAuthApps} from '2chats-redux/selectors/entities/integrations';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import {loadOAuthAppsAndProfiles} from 'actions/integration_actions';
 

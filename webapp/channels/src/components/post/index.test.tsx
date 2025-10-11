@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 import React from 'react';
 
-import {CollapsedThreads} from '@mattermost/types/config';
+import {CollapsedThreads} from '@2chats/types/config';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import {renderWithContext, screen, waitFor} from 'tests/react_testing_utils';
 import {Locations} from 'utils/constants';

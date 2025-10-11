@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -11,13 +11,13 @@ import {useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import {Link} from 'react-router-dom';
 
-import {MagnifyIcon} from '@mattermost/compass-icons/components';
-import {FooterPagination, GenericModal} from '@mattermost/components';
+import {MagnifyIcon} from '@2chats/compass-icons/components';
+import {FooterPagination, GenericModal} from '@2chats/components';
 
-import {getPluginStatuses} from 'mattermost-redux/actions/admin';
-import {setFirstAdminVisitMarketplaceStatus} from 'mattermost-redux/actions/general';
-import {getFirstAdminVisitMarketplaceStatus, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {streamlinedMarketplaceEnabled} from 'mattermost-redux/selectors/entities/preferences';
+import {getPluginStatuses} from '2chats-redux/actions/admin';
+import {setFirstAdminVisitMarketplaceStatus} from '2chats-redux/actions/general';
+import {getFirstAdminVisitMarketplaceStatus, getLicense} from '2chats-redux/selectors/entities/general';
+import {streamlinedMarketplaceEnabled} from '2chats-redux/selectors/entities/preferences';
 
 import {fetchListing, filterListing} from 'actions/marketplace';
 import {closeModal} from 'actions/views/modals';

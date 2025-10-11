@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {UserAutocomplete} from '@mattermost/types/autocomplete';
-import type {Channel} from '@mattermost/types/channels';
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import type {UserAutocomplete} from '@2chats/types/autocomplete';
+import type {Channel} from '@2chats/types/channels';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
-import {getChannelAndMyMember, getChannelMembersByIds} from 'mattermost-redux/actions/channels';
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {getTeamMembersByIds} from 'mattermost-redux/actions/teams';
-import * as UserActions from 'mattermost-redux/actions/users';
-import {Preferences as PreferencesRedux, General} from 'mattermost-redux/constants';
+import {getChannelAndMyMember, getChannelMembersByIds} from '2chats-redux/actions/channels';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {getTeamMembersByIds} from '2chats-redux/actions/teams';
+import * as UserActions from '2chats-redux/actions/users';
+import {Preferences as PreferencesRedux, General} from '2chats-redux/constants';
 import {
     getChannel,
     getChannelMembersInChannels,
@@ -17,13 +17,13 @@ import {
     getCurrentChannelId,
     getMyChannelMember,
     getMyChannels,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getIsUserStatusesConfigEnabled} from 'mattermost-redux/selectors/entities/common';
-import {getBool, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId, getTeamMember} from 'mattermost-redux/selectors/entities/teams';
-import * as Selectors from 'mattermost-redux/selectors/entities/users';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {calculateUnreadCount} from 'mattermost-redux/utils/channel_utils';
+} from '2chats-redux/selectors/entities/channels';
+import {getIsUserStatusesConfigEnabled} from '2chats-redux/selectors/entities/common';
+import {getBool, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId, getTeamMember} from '2chats-redux/selectors/entities/teams';
+import * as Selectors from '2chats-redux/selectors/entities/users';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {calculateUnreadCount} from '2chats-redux/utils/channel_utils';
 
 import {loadCustomEmojisForCustomStatusesByUserIds} from 'actions/emoji_actions';
 import {loadStatusesForProfilesList, loadStatusesForProfilesMap} from 'actions/status_actions';

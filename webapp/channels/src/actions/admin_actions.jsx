@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import * as AdminActions from 'mattermost-redux/actions/admin';
-import {bindClientFunc} from 'mattermost-redux/actions/helpers';
-import {createJob} from 'mattermost-redux/actions/jobs';
-import * as TeamActions from 'mattermost-redux/actions/teams';
-import * as UserActions from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
+import * as AdminActions from '2chats-redux/actions/admin';
+import {bindClientFunc} from '2chats-redux/actions/helpers';
+import {createJob} from '2chats-redux/actions/jobs';
+import * as TeamActions from '2chats-redux/actions/teams';
+import * as UserActions from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
 
 import {emitUserLoggedOutEvent} from 'actions/global_actions';
 import {getOnNavigationConfirmed} from 'selectors/views/admin';

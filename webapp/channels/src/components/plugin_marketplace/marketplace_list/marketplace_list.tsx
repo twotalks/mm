@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useMemo} from 'react';
 import {useIntl} from 'react-intl';
 
-import type {MarketplaceApp, MarketplacePlugin} from '@mattermost/types/marketplace';
+import type {MarketplaceApp, MarketplacePlugin} from '@2chats/types/marketplace';
 
-import {isPlugin, getName} from 'mattermost-redux/utils/marketplace';
+import {isPlugin, getName} from '2chats-redux/utils/marketplace';
 
 import PluginIcon from 'components/widgets/icons/plugin_icon';
 

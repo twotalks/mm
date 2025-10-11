@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import truncate from 'lodash/truncate';
 import React from 'react';
 import type {KeyboardEvent, MouseEvent, CSSProperties} from 'react';
 
-import type {PostActionOption} from '@mattermost/types/integration_actions';
+import type {PostActionOption} from '@2chats/types/integration_actions';
 import type {
     MessageAttachment as MessageAttachmentType,
-} from '@mattermost/types/message_attachments';
-import type {PostImage} from '@mattermost/types/posts';
+} from '@2chats/types/message_attachments';
+import type {PostImage} from '@2chats/types/posts';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {secureGetFromRecord} from 'mattermost-redux/utils/post_utils';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {secureGetFromRecord} from '2chats-redux/utils/post_utils';
 
 import ExternalImage from 'components/external_image';
 import ExternalLink from 'components/external_link';

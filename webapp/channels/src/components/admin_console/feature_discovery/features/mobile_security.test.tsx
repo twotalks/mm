@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -48,7 +48,7 @@ describe('components/admin_console/feature_discovery/features/MobileSecurityFeat
         expect(screen.getByTestId('minimum-sku')).toHaveTextContent(LicenseSkus.Enterprise);
 
         // Verify title
-        expect(screen.getByTestId('title')).toHaveTextContent('Enhance mobile app security with Mattermost Enterprise');
+        expect(screen.getByTestId('title')).toHaveTextContent('Enhance mobile app security with 2CHATS Enterprise');
 
         // Verify copy text
         expect(screen.getByTestId('copy')).toHaveTextContent(
@@ -57,7 +57,7 @@ describe('components/admin_console/feature_discovery/features/MobileSecurityFeat
 
         // Verify learn more URL
         expect(screen.getByTestId('learn-more-url')).toHaveTextContent(
-            'https://docs.mattermost.com/configure/environment-configuration-settings.html#mobile-security',
+            'https://docs.2chats.com/configure/environment-configuration-settings.html#mobile-security',
         );
 
         // Verify SVG is rendered

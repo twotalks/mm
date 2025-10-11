@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import {FileGenericOutlineIcon, BookOutlineIcon} from '@mattermost/compass-icons/components';
-import type {ChannelBookmark} from '@mattermost/types/channel_bookmarks';
-import type {FileInfo} from '@mattermost/types/files';
+import {FileGenericOutlineIcon, BookOutlineIcon} from '@2chats/compass-icons/components';
+import type {ChannelBookmark} from '@2chats/types/channel_bookmarks';
+import type {FileInfo} from '@2chats/types/files';
 
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
+import {getConfig} from '2chats-redux/selectors/entities/general';
 
 import RenderEmoji from 'components/emoji/render_emoji';
 import FileThumbnail from 'components/file_attachment/file_thumbnail';

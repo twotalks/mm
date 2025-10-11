@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {AuthorType, ReleaseStage} from '@mattermost/types/marketplace';
-import type {MarketplaceApp, MarketplacePlugin} from '@mattermost/types/marketplace';
+import {AuthorType, ReleaseStage} from '@2chats/types/marketplace';
+import type {MarketplaceApp, MarketplacePlugin} from '@2chats/types/marketplace';
 
 import {
     getPlugins,
@@ -19,15 +19,15 @@ import type {GlobalState} from 'types/store';
 
 describe('marketplace', () => {
     const samplePlugin: MarketplacePlugin = {
-        homepage_url: 'https://github.com/mattermost/mattermost-plugin-nps',
-        download_url: 'https://github.com/mattermost/mattermost-plugin-nps/releases/download/v1.0.3/com.mattermost.nps-1.0.3.tar.gz',
-        author_type: AuthorType.Mattermost,
+        homepage_url: 'https://github.com/2chats/2chats-plugin-nps',
+        download_url: 'https://github.com/2chats/2chats-plugin-nps/releases/download/v1.0.3/com.2chats.nps-1.0.3.tar.gz',
+        author_type: AuthorType.2CHATS,
         release_stage: ReleaseStage.Production,
         enterprise: false,
         manifest: {
-            id: 'com.mattermost.nps',
+            id: 'com.2chats.nps',
             name: 'User Satisfaction Surveys',
-            description: 'This plugin sends quarterly user satisfaction surveys to gather feedback and help improve Mattermost',
+            description: 'This plugin sends quarterly user satisfaction surveys to gather feedback and help improve 2CHATS',
             version: '1.0.3',
             min_server_version: '5.14.0',
         },
@@ -35,13 +35,13 @@ describe('marketplace', () => {
     };
 
     const sampleInstalledPlugin: MarketplacePlugin = {
-        homepage_url: 'https://github.com/mattermost/mattermost-test',
-        download_url: 'https://github.com/mattermost/mattermost-test/releases/download/v1.0.3/com.mattermost.nps-1.0.3.tar.gz',
-        author_type: AuthorType.Mattermost,
+        homepage_url: 'https://github.com/2chats/2chats-test',
+        download_url: 'https://github.com/2chats/2chats-test/releases/download/v1.0.3/com.2chats.nps-1.0.3.tar.gz',
+        author_type: AuthorType.2CHATS,
         release_stage: ReleaseStage.Production,
         enterprise: false,
         manifest: {
-            id: 'com.mattermost.test',
+            id: 'com.2chats.test',
             name: 'Test',
             description: 'This plugin is to test',
             version: '1.0.3',
@@ -52,7 +52,7 @@ describe('marketplace', () => {
 
     const sampleApp: MarketplaceApp = {
         installed: false,
-        author_type: AuthorType.Mattermost,
+        author_type: AuthorType.2CHATS,
         release_stage: ReleaseStage.Production,
         enterprise: false,
         manifest: {
@@ -63,7 +63,7 @@ describe('marketplace', () => {
 
     const sampleInstalledApp: MarketplaceApp = {
         installed: true,
-        author_type: AuthorType.Mattermost,
+        author_type: AuthorType.2CHATS,
         release_stage: ReleaseStage.Production,
         enterprise: false,
         manifest: {
@@ -77,8 +77,8 @@ describe('marketplace', () => {
             marketplace: {
                 plugins: [samplePlugin, sampleInstalledPlugin],
                 apps: [sampleApp, sampleInstalledApp],
-                installing: {'com.mattermost.nps': true},
-                errors: {'com.mattermost.test': 'An error occurred'},
+                installing: {'com.2chats.nps': true},
+                errors: {'com.2chats.test': 'An error occurred'},
                 filter: 'existing',
             },
         },
@@ -98,11 +98,11 @@ describe('marketplace', () => {
 
     describe('getPlugin', () => {
         it('should return samplePlugin', () => {
-            expect(getPlugin(state, 'com.mattermost.nps')).toEqual(samplePlugin);
+            expect(getPlugin(state, 'com.2chats.nps')).toEqual(samplePlugin);
         });
 
         it('should return sampleInstalledPlugin', () => {
-            expect(getPlugin(state, 'com.mattermost.test')).toEqual(sampleInstalledPlugin);
+            expect(getPlugin(state, 'com.2chats.test')).toEqual(sampleInstalledPlugin);
         });
 
         it('should return undefined for unknown plugin', () => {
@@ -130,11 +130,11 @@ describe('marketplace', () => {
 
     describe('getInstalling', () => {
         it('should return true for samplePlugin', () => {
-            expect(getInstalling(state, 'com.mattermost.nps')).toBe(true);
+            expect(getInstalling(state, 'com.2chats.nps')).toBe(true);
         });
 
         it('should return false for sampleInstalledPlugin', () => {
-            expect(getInstalling(state, 'com.mattermost.test')).toBe(false);
+            expect(getInstalling(state, 'com.2chats.test')).toBe(false);
         });
 
         it('should return false for unknown plugin', () => {
@@ -144,11 +144,11 @@ describe('marketplace', () => {
 
     describe('getError', () => {
         it('should return undefined for samplePlugin', () => {
-            expect(getError(state, 'com.mattermost.nps')).toBeUndefined();
+            expect(getError(state, 'com.2chats.nps')).toBeUndefined();
         });
 
         it('should return error value for sampleInstalledPlugin', () => {
-            expect(getError(state, 'com.mattermost.test')).toBe('An error occurred');
+            expect(getError(state, 'com.2chats.test')).toBe('An error occurred');
         });
 
         it('should return undefined for unknown plugin', () => {

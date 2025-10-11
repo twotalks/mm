@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {Channel} from '@mattermost/types/channels';
+import {Channel} from '@2chats/types/channels';
 
 // ***************************************************************
 // - [#] indicates a test step (e.g. # Go to a page)

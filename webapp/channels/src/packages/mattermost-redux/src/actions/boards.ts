@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {PreferenceType} from '@mattermost/types/preferences';
+import type {PreferenceType} from '@2chats/types/preferences';
 
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {savePreferences} from './preferences';
 

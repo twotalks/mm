@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useRef} from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {getChannelMember} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeam, getTeamMember} from 'mattermost-redux/selectors/entities/teams';
-import {isGuest, isSystemAdmin} from 'mattermost-redux/utils/user_utils';
+import {getChannelMember} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeam, getTeamMember} from '2chats-redux/selectors/entities/teams';
+import {isGuest, isSystemAdmin} from '2chats-redux/utils/user_utils';
 
 import {getRhsState} from 'selectors/rhs';
 

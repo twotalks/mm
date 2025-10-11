@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {
     addMessageIntoHistory,
-} from 'mattermost-redux/actions/posts';
-import {Posts} from 'mattermost-redux/constants';
+} from '2chats-redux/actions/posts';
+import {Posts} from '2chats-redux/constants';
 
 import {executeCommand} from 'actions/command';
 import * as HookActions from 'actions/hooks';
@@ -21,8 +21,8 @@ import {TestHelper} from 'utils/test_helper';
 
 /* eslint-disable global-require */
 
-jest.mock('mattermost-redux/client', () => {
-    const original = jest.requireActual('mattermost-redux/client');
+jest.mock('2chats-redux/client', () => {
+    const original = jest.requireActual('2chats-redux/client');
 
     return {
         ...original,
@@ -34,7 +34,7 @@ jest.mock('mattermost-redux/client', () => {
     };
 });
 
-jest.mock('mattermost-redux/actions/posts', () => ({
+jest.mock('2chats-redux/actions/posts', () => ({
     removeReaction: (...args) => ({type: 'MOCK_REMOVE_REACTION', args}),
     addMessageIntoHistory: (...args) => ({type: 'MOCK_ADD_MESSAGE_INTO_HISTORY', args}),
     moveHistoryIndexBack: (...args) => ({type: 'MOCK_MOVE_MESSAGE_HISTORY_BACK', args}),

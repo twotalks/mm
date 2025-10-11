@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {IntlShape, MessageDescriptor} from 'react-intl';
@@ -30,13 +30,13 @@ describe('AdminConsolePluginsIndex.getPluginEntries', () => {
     it('should return map with the text extracted from plugins', () => {
         const entries = getPluginEntries({[samplePlugin1.id]: samplePlugin1}, intl);
         expect(entries).toMatchSnapshot();
-        expect(entries).toHaveProperty('plugin_mattermost-autolink');
+        expect(entries).toHaveProperty('plugin_2chats-autolink');
     });
 
     it('should return map with the text extracted from plugins', () => {
         const entries = getPluginEntries({[samplePlugin1.id]: samplePlugin1, [samplePlugin2.id]: samplePlugin2}, intl);
         expect(entries).toMatchSnapshot();
-        expect(entries).toHaveProperty('plugin_mattermost-autolink');
+        expect(entries).toHaveProperty('plugin_2chats-autolink');
         expect(entries).toHaveProperty('plugin_Some-random-plugin');
     });
 

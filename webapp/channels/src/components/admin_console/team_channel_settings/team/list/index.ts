@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getTeams as fetchTeams, searchTeams} from 'mattermost-redux/actions/teams';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getTeams} from 'mattermost-redux/selectors/entities/teams';
+import {getTeams as fetchTeams, searchTeams} from '2chats-redux/actions/teams';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getTeams} from '2chats-redux/selectors/entities/teams';
 
 import type {GlobalState} from 'types/store';
 

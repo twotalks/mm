@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage} from 'react-intl';
 import type {Store} from 'redux';
 
-import {DockWindowIcon} from '@mattermost/compass-icons/components';
-import type {AutocompleteSuggestion, CommandArgs} from '@mattermost/types/integrations';
+import {DockWindowIcon} from '@2chats/compass-icons/components';
+import type {AutocompleteSuggestion, CommandArgs} from '@2chats/types/integrations';
 
-import {Client4} from 'mattermost-redux/client';
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
+import {Client4} from '2chats-redux/client';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
 
 import globalStore from 'stores/redux_store';
 

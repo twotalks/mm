@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {FileInfo} from '@mattermost/types/files';
+import type {FileInfo} from '@2chats/types/files';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import {Files, General} from '../constants';
 

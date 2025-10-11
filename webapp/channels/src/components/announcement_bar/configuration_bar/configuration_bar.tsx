@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -7,10 +7,10 @@ import {FormattedMessage, injectIntl} from 'react-intl';
 import type {IntlShape} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {ClientConfig, WarnMetricStatus} from '@mattermost/types/config';
-import type {PreferenceType} from '@mattermost/types/preferences';
+import type {ClientConfig, WarnMetricStatus} from '@2chats/types/config';
+import type {PreferenceType} from '@2chats/types/preferences';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import PurchaseLink from 'components/announcement_bar/purchase_link/purchase_link';
 import ExternalLink from 'components/external_link';
@@ -144,7 +144,7 @@ const ConfigurationAnnouncementBar = (props: Props) => {
                     defaultMessage: 'This is the last day of your free trial.'},
                 ) : formatMessage({
                     id: 'announcement_bar.error.trial_license_expiring_last_day',
-                    defaultMessage: 'This is the last day of your free trial. Purchase a license now to continue using Mattermost Professional and Enterprise features.',
+                    defaultMessage: 'This is the last day of your free trial. Purchase a license now to continue using 2CHATS Professional and Enterprise features.',
                 });
                 message = (
                     <>
@@ -271,7 +271,7 @@ const ConfigurationAnnouncementBar = (props: Props) => {
         if (props.config?.EnableSignUpWithGitLab === 'true') {
             siteURLMessage = formatMessage({
                 id: 'announcement_bar.error.site_url_gitlab.full',
-                defaultMessage: 'Please configure your <linkSite>site URL</linkSite> either on the <linkConsole>System Console</linkConsole> or, if you\'re using GitLab Mattermost, in gitlab.rb.',
+                defaultMessage: 'Please configure your <linkSite>site URL</linkSite> either on the <linkConsole>System Console</linkConsole> or, if you\'re using GitLab 2CHATS, in gitlab.rb.',
             }, values);
         } else {
             siteURLMessage = formatMessage({

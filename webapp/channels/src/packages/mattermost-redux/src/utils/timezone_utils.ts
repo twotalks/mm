@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Timezone} from 'timezones.json';
 
-import type {UserTimezone} from '@mattermost/types/users';
+import type {UserTimezone} from '@2chats/types/users';
 
 export function getUserCurrentTimezone(userTimezone?: UserTimezone): string {
     if (!userTimezone) {

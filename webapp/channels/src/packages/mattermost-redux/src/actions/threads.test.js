@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
@@ -7,15 +7,15 @@ import {
     getThread as fetchThread,
     getThreadsForCurrentTeam,
     getThreadCounts as fetchThreadCounts,
-} from 'mattermost-redux/actions/threads';
-import {Client4} from 'mattermost-redux/client';
+} from '2chats-redux/actions/threads';
+import {Client4} from '2chats-redux/client';
 import {
     getThread,
     getThreadsInCurrentTeam,
     getThreadCountsInCurrentTeam,
-} from 'mattermost-redux/selectors/entities/threads';
-import TestHelper from 'mattermost-redux/test/test_helper';
-import configureStore from 'mattermost-redux/test/test_store';
+} from '2chats-redux/selectors/entities/threads';
+import TestHelper from '2chats-redux/test/test_helper';
+import configureStore from '2chats-redux/test/test_store';
 
 const ID_PAD = 'a0b1c2z9n7';
 

@@ -1,15 +1,15 @@
 {
-  "name": "@mattermost/eslint-plugin",
+  "name": "@2chats/eslint-plugin",
   "version": "1.1.0",
-  "description": "ESLint configuration and custom rules used by Mattermost",
+  "description": "ESLint configuration and custom rules used by 2CHATS",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mattermost/mattermost.git",
+    "url": "git+https://github.com/2chats/2chats.git",
     "directory": "webapp/platform/eslint-plugin"
   },
-  "author": "Mattermost, Inc.",
+  "author": "2CHATS, Inc.",
   "license": "Apache 2.0",
-  "homepage": "https://github.com/mattermost/mattermost/tree/master/webapp/platform/eslint-plugin#readme",
+  "homepage": "https://github.com/2chats/2chats/tree/master/webapp/platform/eslint-plugin#readme",
   "main": "index.js",
   "dependencies": {
     "@typescript-eslint/eslint-plugin": "^7.1.0",

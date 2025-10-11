@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppCall, AppExpand, AppFormValues} from '@mattermost/types/apps';
-import type {MarketplaceApp, MarketplacePlugin} from '@mattermost/types/marketplace';
+import type {AppCall, AppExpand, AppFormValues} from '@2chats/types/apps';
+import type {MarketplaceApp, MarketplacePlugin} from '@2chats/types/marketplace';
 
-import {Client4} from 'mattermost-redux/client';
-import {AppBindingLocations, AppCallResponseTypes} from 'mattermost-redux/constants/apps';
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
-import {getCurrentChannelId} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+import {Client4} from '2chats-redux/client';
+import {AppBindingLocations, AppCallResponseTypes} from '2chats-redux/constants/apps';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
+import {getCurrentChannelId} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import {getFilter, getPlugin} from 'selectors/views/marketplace';
 

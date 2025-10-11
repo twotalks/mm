@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel, ChannelSearchOpts, ChannelWithTeamData} from '@mattermost/types/channels';
-import type {DataRetentionCustomPolicy} from '@mattermost/types/data_retention';
+import type {Channel, ChannelSearchOpts, ChannelWithTeamData} from '@2chats/types/channels';
+import type {DataRetentionCustomPolicy} from '@2chats/types/data_retention';
 
-import {getDataRetentionCustomPolicyChannels, searchDataRetentionCustomPolicyChannels as searchChannels} from 'mattermost-redux/actions/admin';
-import {getDataRetentionCustomPolicy} from 'mattermost-redux/selectors/entities/admin';
-import {filterChannelList, getChannelsInPolicy, searchChannelsInPolicy} from 'mattermost-redux/selectors/entities/channels';
-import {filterChannelsMatchingTerm, channelListToMap} from 'mattermost-redux/utils/channel_utils';
+import {getDataRetentionCustomPolicyChannels, searchDataRetentionCustomPolicyChannels as searchChannels} from '2chats-redux/actions/admin';
+import {getDataRetentionCustomPolicy} from '2chats-redux/selectors/entities/admin';
+import {filterChannelList, getChannelsInPolicy, searchChannelsInPolicy} from '2chats-redux/selectors/entities/channels';
+import {filterChannelsMatchingTerm, channelListToMap} from '2chats-redux/utils/channel_utils';
 
 import {setChannelListSearch, setChannelListFilters} from 'actions/views/search';
 

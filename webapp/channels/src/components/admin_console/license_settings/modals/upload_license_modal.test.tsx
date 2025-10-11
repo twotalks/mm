@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import * as reactRedux from 'react-redux';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
 import * as i18Selectors from 'selectors/i18n';
 
@@ -28,7 +28,7 @@ describe('components/admin_console/license_settings/modals/upload_license_modal'
         ExpiresAt: '1620335443650',
         SkuShortName: 'Enterprise',
         Name: 'LicenseName',
-        Company: 'Mattermost Inc.',
+        Company: '2CHATS Inc.',
         Users: '100',
     };
 
@@ -99,7 +99,7 @@ describe('components/admin_console/license_settings/modals/upload_license_modal'
 
     test('should display upload btn Enabled when file is loaded', () => {
         const realUseState = React.useState;
-        const initialStateForFileObj = {name: 'testing.mattermost-license', size: 10240000} as File;
+        const initialStateForFileObj = {name: 'testing.2chats-license', size: 10240000} as File;
 
         jest.spyOn(React, 'useState').mockImplementationOnce(() => realUseState(initialStateForFileObj as any));
         const wrapper = mountWithIntl(
@@ -123,7 +123,7 @@ describe('components/admin_console/license_settings/modals/upload_license_modal'
 
     test('should display the file name when is selected', () => {
         const realUseState = React.useState;
-        const initialStateForFileObj = {name: 'testing.mattermost-license', size: (5 * 1024)} as File;
+        const initialStateForFileObj = {name: 'testing.2chats-license', size: (5 * 1024)} as File;
 
         jest.spyOn(React, 'useState').mockImplementationOnce(() => realUseState(initialStateForFileObj as any));
         const wrapper = mountWithIntl(
@@ -134,7 +134,7 @@ describe('components/admin_console/license_settings/modals/upload_license_modal'
         const fileTextName = wrapper.find('UploadLicenseModal').find('.file-name-section span.file-name');
         const fileTextSize = wrapper.find('UploadLicenseModal').find('.file-name-section span.file-size');
 
-        expect(fileTextName.text()).toEqual('testing.mattermost-license');
+        expect(fileTextName.text()).toEqual('testing.2chats-license');
         expect(fileTextSize.text()).toEqual('5KB');
     });
 

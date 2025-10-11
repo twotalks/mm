@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React, {useState} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {UserCustomStatus} from '@mattermost/types/users';
-import {CustomStatusDuration} from '@mattermost/types/users';
+import type {UserCustomStatus} from '@2chats/types/users';
+import {CustomStatusDuration} from '@2chats/types/users';
 
 import RenderEmoji from 'components/emoji/render_emoji';
 import WithTooltip from 'components/with_tooltip';

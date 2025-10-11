@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React, {memo, useRef} from 'react';
 import {useIntl} from 'react-intl';
 
-import {CloseIcon, MenuDownIcon, MenuRightIcon} from '@mattermost/compass-icons/components';
+import {CloseIcon, MenuDownIcon, MenuRightIcon} from '@2chats/compass-icons/components';
 import type {
     OpenGraphMetadata,
     OpenGraphMetadataImage,
     Post,
     PostImage,
-} from '@mattermost/types/posts';
+} from '@2chats/types/posts';
 
 import AutoHeightSwitcher from 'components/common/auto_height_switcher';
 import ExternalImage from 'components/external_image';

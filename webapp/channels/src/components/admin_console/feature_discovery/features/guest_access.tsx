@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const GuestAccessFeatureDiscovery: React.FC = () => {
             minimumSKURequiredForFeature={LicenseSkus.Professional}
             title={defineMessage({
                 id: 'admin.guest_access_feature_discovery.title',
-                defaultMessage: 'Enable guest accounts with Mattermost Professional',
+                defaultMessage: 'Enable guest accounts with 2CHATS Professional',
             })}
             copy={defineMessage({
                 id: 'admin.guest_access_feature_discovery.copy',
                 defaultMessage: 'Collaborate with users outside of your organization while tightly controlling their access channels and team members.',
             })}
-            learnMoreURL='https://docs.mattermost.com/deployment/guest-accounts.html'
+            learnMoreURL='https://docs.2chats.com/deployment/guest-accounts.html'
             featureDiscoveryImage={<GuestAccessSVG/>}
         />
     );

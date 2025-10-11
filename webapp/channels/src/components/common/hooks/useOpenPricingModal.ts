@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useCallback} from 'react';
@@ -13,7 +13,7 @@ export type UseOpenPricingModalReturn = {
 
 export default function useOpenPricingModal(): UseOpenPricingModalReturn {
     const cwsAvailability = useCWSAvailabilityCheck();
-    const [externalLink] = useExternalLink('https://mattermost.com/pricing');
+    const [externalLink] = useExternalLink('https://2chats.com/pricing');
 
     const isAirGapped = cwsAvailability === CSWAvailabilityCheckTypes.Unavailable;
     const canAccessExternalPricing = cwsAvailability === CSWAvailabilityCheckTypes.Available ||

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
@@ -6,16 +6,16 @@ import type {ConnectedProps} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getConfig, getEnvironmentConfig, patchConfig} from 'mattermost-redux/actions/admin';
-import {loadRolesIfNeeded, editRole} from 'mattermost-redux/actions/roles';
-import {selectTeam} from 'mattermost-redux/actions/teams';
-import {General} from 'mattermost-redux/constants';
-import * as Selectors from 'mattermost-redux/selectors/entities/admin';
-import {getConfig as getGeneralConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getTheme} from 'mattermost-redux/selectors/entities/preferences';
-import {getRoles} from 'mattermost-redux/selectors/entities/roles';
-import {getTeam} from 'mattermost-redux/selectors/entities/teams';
-import {isCurrentUserSystemAdmin, currentUserHasAnAdminRole, getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {getConfig, getEnvironmentConfig, patchConfig} from '2chats-redux/actions/admin';
+import {loadRolesIfNeeded, editRole} from '2chats-redux/actions/roles';
+import {selectTeam} from '2chats-redux/actions/teams';
+import {General} from '2chats-redux/constants';
+import * as Selectors from '2chats-redux/selectors/entities/admin';
+import {getConfig as getGeneralConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getTheme} from '2chats-redux/selectors/entities/preferences';
+import {getRoles} from '2chats-redux/selectors/entities/roles';
+import {getTeam} from '2chats-redux/selectors/entities/teams';
+import {isCurrentUserSystemAdmin, currentUserHasAnAdminRole, getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {setNavigationBlocked, deferNavigation, cancelNavigation, confirmNavigation} from 'actions/admin_actions.jsx';
 import {setAdminConsoleUsersManagementTableProperties} from 'actions/views/admin';

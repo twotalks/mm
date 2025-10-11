@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
@@ -8,11 +8,11 @@ import type {IntlShape} from 'react-intl';
 import {FormattedDate, FormattedMessage, FormattedTime, injectIntl} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {OAuthApp} from '@mattermost/types/integrations';
-import type {UserProfile} from '@mattermost/types/users';
+import type {OAuthApp} from '@2chats/types/integrations';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {PasswordConfig} from 'mattermost-redux/selectors/entities/general';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {PasswordConfig} from '2chats-redux/selectors/entities/general';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import AccessHistoryModal from 'components/access_history_modal';
 import ActivityLogModal from 'components/activity_log_modal';

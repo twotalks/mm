@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {isValidElementType} from 'react-is';
 import type {Reducer} from 'redux';
 
-import reducerRegistry from 'mattermost-redux/store/reducer_registry';
+import reducerRegistry from '2chats-redux/store/reducer_registry';
 
 import {
     registerAdminConsolePlugin,
@@ -653,10 +653,10 @@ export default class PluginRegistry {
         if (!this.warnedAboutRegisterPostDropdownMenuComponent) {
             // eslint-disable-next-line no-console
             console.warn(
-                `${this.id}: This plugin is using registerPostDropdownMenuComponent which is deprecated in Mattermost ` +
+                `${this.id}: This plugin is using registerPostDropdownMenuComponent which is deprecated in 2CHATS ` +
                 'v11.0. That API will be removed in a future release, and plugins that use it may not work correctly. ' +
                 'Please update the plugin to use registerPostDropdownMenuAction instead. See ' +
-                'https://forum.mattermost.com/t/deprecating-a-post-dropdown-menu-component-plugin-api-v11/25001 for ' +
+                'https://forum.2chats.com/t/deprecating-a-post-dropdown-menu-component-plugin-api-v11/25001 for ' +
                 'more information.',
             );
             this.warnedAboutRegisterPostDropdownMenuComponent = true;

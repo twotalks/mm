@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect, useMemo} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
-import type {Session} from '@mattermost/types/sessions';
+import {GenericModal} from '@2chats/components';
+import type {Session} from '@2chats/types/sessions';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import ActivityLog from 'components/activity_log_modal/components/activity_log';
 
@@ -117,7 +117,7 @@ const ActivityLogModal = ({
                 <p className='session-help-text'>
                     <FormattedMessage
                         id='activity_log.sessionsDescription'
-                        defaultMessage="Sessions are created when you log in through a new browser on a device. Sessions let you use Mattermost without having to log in again for a time period specified by the system administrator. To end the session sooner, use the 'Log Out' button."
+                        defaultMessage="Sessions are created when you log in through a new browser on a device. Sessions let you use 2CHATS without having to log in again for a time period specified by the system administrator. To end the session sooner, use the 'Log Out' button."
                     />
                 </p>
                 {content}

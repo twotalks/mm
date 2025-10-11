@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
@@ -256,7 +256,7 @@ describe('components/timestamp/Timestamp', () => {
         expect(wrapper.text()).toBe('7:15 AM');
     });
 
-    test('should render time with unsupported timezone', () => {
+    test('should render time with  timezone', () => {
         const wrapper = mountWithIntl(
             <Timestamp
                 value={new Date('Fri Jan 12 2018 20:15:13 GMT+0000 (+00)').getTime()}
@@ -268,7 +268,7 @@ describe('components/timestamp/Timestamp', () => {
         expect(wrapper.text()).toBe('10:15 AM');
     });
 
-    test('should render date with unsupported timezone', () => {
+    test('should render date with  timezone', () => {
         const wrapper = mountWithIntl(
             <Timestamp
                 value={new Date('Fri Jan 12 2018 20:15:13 GMT+0000 (+00)').getTime()}
@@ -292,7 +292,7 @@ describe('components/timestamp/Timestamp', () => {
         expect(wrapper.text()).toBe('January 13, 2018 at 15:15');
     });
 
-    test('should render time with unsupported timezone enabled, in military time', () => {
+    test('should render time with  timezone enabled, in military time', () => {
         const wrapper = mountWithIntl(
             <Timestamp
                 value={new Date('Fri Jan 12 2018 20:15:13 GMT-0800 (+00)').getTime()}

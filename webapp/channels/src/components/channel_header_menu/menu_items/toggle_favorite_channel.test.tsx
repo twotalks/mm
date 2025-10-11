@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useDispatch} from 'react-redux';
 
-import * as channelActions from 'mattermost-redux/actions/channels';
+import * as channelActions from '2chats-redux/actions/channels';
 
 import {WithTestMenuContext} from 'components/menu/menu_context_test';
 

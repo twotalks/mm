@@ -1,5 +1,5 @@
 {
-  "name": "@mattermost/webapp",
+  "name": "@2chats/webapp",
   "private": true,
   "engines": {
     "node": ">=18.10.0",
@@ -20,7 +20,7 @@
     "gen-lang-imports": "node scripts/gen_lang_imports.mjs"
   },
   "dependencies": {
-    "@mattermost/compass-icons": "0.1.49",
+    "@2chats/compass-icons": "0.1.49",
     "typescript": "5.6.3"
   },
   "devDependencies": {
@@ -83,7 +83,7 @@
     "platform/client",
     "platform/components",
     "platform/eslint-plugin",
-    "platform/mattermost-redux",
+    "platform/2chats-redux",
     "platform/types"
   ]
 }

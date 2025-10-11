@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {FocusEventHandler, KeyboardEventHandler} from 'react';
@@ -9,8 +9,8 @@ import {components} from 'react-select';
 import type {CreatableProps} from 'react-select/creatable';
 import CreatableSelect from 'react-select/creatable';
 
-import {SyncIcon} from '@mattermost/compass-icons/components';
-import {supportsOptions, type PropertyFieldOption, type UserPropertyField} from '@mattermost/types/properties';
+import {SyncIcon} from '@2chats/compass-icons/components';
+import {supportsOptions, type PropertyFieldOption, type UserPropertyField} from '@2chats/types/properties';
 
 import Constants from 'utils/constants';
 import {isKeyPressed} from 'utils/keyboard';

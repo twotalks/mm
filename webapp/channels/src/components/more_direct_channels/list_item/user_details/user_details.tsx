@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Client4} from 'mattermost-redux/client';
-import {getRemoteDisplayName} from 'mattermost-redux/selectors/entities/shared_channels';
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+import {Client4} from '2chats-redux/client';
+import {getRemoteDisplayName} from '2chats-redux/selectors/entities/shared_channels';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 import CustomStatusEmoji from 'components/custom_status/custom_status_emoji';
 import ProfilePicture from 'components/profile_picture';

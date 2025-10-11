@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -93,7 +93,7 @@ describe('components/MarketplaceItemApp', () => {
         test('should render with icon', () => {
             const props: MarketplaceItemAppProps = {
                 ...baseProps,
-                iconURL: 'http://localhost:8065/plugins/com.mattermost.apps/apps/com.mattermost.servicenow/static/now-mobile-icon.png',
+                iconURL: 'http://localhost:8065/plugins/com.2chats.apps/apps/com.2chats.servicenow/static/now-mobile-icon.png',
             };
 
             const wrapper = shallow<MarketplaceItemApp>(

@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import mockStore from 'tests/test_store';
 
 import {loadConfigAndMe} from './index';
 
-jest.mock('mattermost-redux/actions/general', () => {
-    const original = jest.requireActual('mattermost-redux/actions/general');
+jest.mock('2chats-redux/actions/general', () => {
+    const original = jest.requireActual('2chats-redux/actions/general');
     return {
         ...original,
         getClientConfig: () => ({type: 'MOCK_GET_CLIENT_CONFIG'}),
@@ -14,24 +14,24 @@ jest.mock('mattermost-redux/actions/general', () => {
     };
 });
 
-jest.mock('mattermost-redux/actions/users', () => {
-    const original = jest.requireActual('mattermost-redux/actions/users');
+jest.mock('2chats-redux/actions/users', () => {
+    const original = jest.requireActual('2chats-redux/actions/users');
     return {
         ...original,
         getMe: () => ({type: 'MOCK_LOAD_ME'}),
     };
 });
 
-jest.mock('mattermost-redux/actions/preferences', () => {
-    const original = jest.requireActual('mattermost-redux/actions/preferences');
+jest.mock('2chats-redux/actions/preferences', () => {
+    const original = jest.requireActual('2chats-redux/actions/preferences');
     return {
         ...original,
         getMyPreferences: () => ({type: 'MOCK_LOAD_PREFERENCES'}),
     };
 });
 
-jest.mock('mattermost-redux/actions/teams', () => {
-    const original = jest.requireActual('mattermost-redux/actions/teams');
+jest.mock('2chats-redux/actions/teams', () => {
+    const original = jest.requireActual('2chats-redux/actions/teams');
     return {
         ...original,
         getMyTeamMembers: () => ({type: 'MOCK_GET_MY_TEAM_MEMBERS'}),
@@ -40,16 +40,16 @@ jest.mock('mattermost-redux/actions/teams', () => {
     };
 });
 
-jest.mock('mattermost-redux/selectors/entities/preferences', () => {
-    const original = jest.requireActual('mattermost-redux/selectors/entities/preferences');
+jest.mock('2chats-redux/selectors/entities/preferences', () => {
+    const original = jest.requireActual('2chats-redux/selectors/entities/preferences');
     return {
         ...original,
         isCollapsedThreadsEnabled: () => false,
     };
 });
 
-jest.mock('mattermost-redux/actions/limits', () => ({
-    ...jest.requireActual('mattermost-redux/actions/limits'),
+jest.mock('2chats-redux/actions/limits', () => ({
+    ...jest.requireActual('2chats-redux/actions/limits'),
     getServerLimits: () => ({type: 'MOCK_GET_SERVER_LIMITS'}),
 }));
 

@@ -1,24 +1,24 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import uniq from 'lodash/uniq';
 import {batchActions} from 'redux-batched-actions';
 
-import type {Post} from '@mattermost/types/posts';
-import type {UserThread, UserThreadList} from '@mattermost/types/threads';
+import type {Post} from '@2chats/types/posts';
+import type {UserThread, UserThreadList} from '@2chats/types/threads';
 
-import {ThreadTypes, PostTypes, UserTypes} from 'mattermost-redux/action_types';
-import {getMissingFilesByPosts} from 'mattermost-redux/actions/files';
-import {getMissingProfilesByIds} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import ThreadConstants from 'mattermost-redux/constants/threads';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {makeGetPostsForThread} from 'mattermost-redux/selectors/entities/posts';
-import {isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getThread as getThreadSelector, getThreadsInChannel} from 'mattermost-redux/selectors/entities/threads';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import type {DispatchFunc, GetStateFunc, ActionFunc, ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {ThreadTypes, PostTypes, UserTypes} from '2chats-redux/action_types';
+import {getMissingFilesByPosts} from '2chats-redux/actions/files';
+import {getMissingProfilesByIds} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import ThreadConstants from '2chats-redux/constants/threads';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {makeGetPostsForThread} from '2chats-redux/selectors/entities/posts';
+import {isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getThread as getThreadSelector, getThreadsInChannel} from '2chats-redux/selectors/entities/threads';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import type {DispatchFunc, GetStateFunc, ActionFunc, ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {logError} from './errors';
 import {forceLogoutIfNecessary} from './helpers';
@@ -393,7 +393,7 @@ export function setThreadFollow(userId: string, teamId: string, threadId: string
             return {error};
         }
 
-        // As a short term fix for https://mattermost.atlassian.net/browse/MM-62113, we will fetch
+        // As a short term fix for https://2chats.atlassian.net/browse/MM-62113, we will fetch
         // the users team unreads after following or unfollowing a thread. This will ensure that the unreads are
         // updated correctly in the case where the user is following or unfollowing a thread that has unread messages.
         dispatch(getMyTeamUnreads(isCollapsedThreadsEnabled(getState())));

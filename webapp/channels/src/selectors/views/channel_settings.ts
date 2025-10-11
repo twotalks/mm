@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {Permissions} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {selectChannelBannerEnabled} from 'mattermost-redux/selectors/entities/channel_banner';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
+import {Permissions} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {selectChannelBannerEnabled} from '2chats-redux/selectors/entities/channel_banner';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
 
 import Constants from 'utils/constants';
 

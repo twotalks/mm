@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React, {useEffect, useMemo, useState} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {SchemaMigration} from '@mattermost/types/admin';
+import type {SchemaMigration} from '@2chats/types/admin';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import './migrations_table.scss';
 

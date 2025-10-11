@@ -1,5 +1,5 @@
 {
-  "name": "mattermost-webapp",
+  "name": "2chats-webapp",
   "browser": {
     "./client/web_client.jsx": "./client/browser_web_client.jsx"
   },
@@ -10,9 +10,9 @@
     "@giphy/js-fetch-api": "5.1.0",
     "@giphy/react-components": "8.1.0",
     "@guyplusplus/turndown-plugin-gfm": "1.0.7",
-    "@mattermost/client": "10.12.0",
-    "@mattermost/desktop-api": "5.10.0-2",
-    "@mattermost/types": "10.12.0",
+    "@2chats/client": "10.12.0",
+    "@2chats/desktop-api": "5.10.0-2",
+    "@2chats/types": "10.12.0",
     "@mui/base": "5.0.0-alpha.127",
     "@mui/material": "5.11.16",
     "@mui/styled-engine-sc": "5.11.11",
@@ -50,7 +50,7 @@
     "lodash": "4.17.21",
     "luxon": "3.6.1",
     "mark.js": "8.11.1",
-    "marked": "github:mattermost/marked#08f3638e37e17738fafcaf749683ce6fee1d8edc",
+    "marked": "github:2chats/marked#08f3638e37e17738fafcaf749683ce6fee1d8edc",
     "memoize-one": "6.0.0",
     "moment-timezone": "0.5.38",
     "monaco-editor": "0.52.2",
@@ -61,7 +61,7 @@
     "prop-types": "15.8.1",
     "react": "18.2.0",
     "react-beautiful-dnd": "13.1.1",
-    "react-bootstrap": "github:mattermost/react-bootstrap#05559f4c61c5a314783c390d2d82906ee8c7e558",
+    "react-bootstrap": "github:2chats/react-bootstrap#05559f4c61c5a314783c390d2d82906ee8c7e558",
     "react-color": "2.19.3",
     "react-day-picker": "8.3.6",
     "react-dom": "18.2.0",
@@ -97,9 +97,9 @@
   "devDependencies": {
     "@cfaester/enzyme-adapter-react-18": "0.8.0",
     "@deanwhillier/jest-matchmedia-mock": "1.2.0",
-    "@mattermost/calls-common": "0.27.0",
-    "@mattermost/eslint-plugin": "*",
-    "@mattermost/mmjstool": "github:mattermost/mattermost-utilities#7b63833d208d482ba4a1c12230bb3e68dd9c5e5e",
+    "@2chats/calls-common": "0.27.0",
+    "@2chats/eslint-plugin": "*",
+    "@2chats/mmjstool": "github:2chats/2chats-utilities#7b63833d208d482ba4a1c12230bb3e68dd9c5e5e",
     "@stylistic/stylelint-plugin": "3.1.2",
     "@testing-library/dom": "10.4.1",
     "@testing-library/jest-dom": "6.8.0",
@@ -169,7 +169,7 @@
     "yargs": "17.7.2"
   },
   "overrides": {
-    "@mattermost/desktop-api": {
+    "@2chats/desktop-api": {
       "typescript": "$typescript"
     }
   },

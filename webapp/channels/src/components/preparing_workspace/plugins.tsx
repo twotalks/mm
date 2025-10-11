@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -161,7 +161,7 @@ const Plugins = (props: Props) => {
                                         a: (chunks: React.ReactNode | React.ReactNodeArray) => (
                                             <strong>
                                                 <ExternalLink
-                                                    href='https://mattermost.com/marketplace/'
+                                                    href='https://2chats.com/marketplace/'
                                                     location='preparing_workspace_plugins'
                                                     onClick={props.handleVisitMarketPlaceClick}
                                                 >

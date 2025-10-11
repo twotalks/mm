@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import type {Team, TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Team, TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {isAdmin, isSystemAdmin, isGuest} from 'mattermost-redux/utils/user_utils';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {isAdmin, isSystemAdmin, isGuest} from '2chats-redux/utils/user_utils';
 
 import Menu from 'components/widgets/menu/menu';
 import MenuWrapper from 'components/widgets/menu/menu_wrapper';

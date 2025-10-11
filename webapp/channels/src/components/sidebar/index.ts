@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {fetchMyCategories} from 'mattermost-redux/actions/channel_categories';
-import Permissions from 'mattermost-redux/constants/permissions';
-import {isCustomGroupsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {haveICurrentChannelPermission, haveISystemPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {fetchMyCategories} from '2chats-redux/actions/channel_categories';
+import Permissions from '2chats-redux/constants/permissions';
+import {isCustomGroupsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {haveICurrentChannelPermission, haveISystemPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import {clearChannelSelection} from 'actions/views/channel_sidebar';
 import {closeModal, openModal} from 'actions/views/modals';

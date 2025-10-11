@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {setLocalizeFunction, localizeMessage} from 'mattermost-redux/utils/i18n_utils';
+import {setLocalizeFunction, localizeMessage} from '2chats-redux/utils/i18n_utils';
 
 describe('i18n utils', () => {
     afterEach(() => {

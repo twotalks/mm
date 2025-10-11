@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useEffect, useRef} from 'react';
@@ -7,10 +7,10 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import {CSSTransition} from 'react-transition-group';
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
-import {getTeams} from 'mattermost-redux/actions/teams';
-import {getActiveTeamsList} from 'mattermost-redux/selectors/entities/teams';
+import {getTeams} from '2chats-redux/actions/teams';
+import {getActiveTeamsList} from '2chats-redux/selectors/entities/teams';
 
 import OrganizationSVG from 'components/common/svg_images_components/organization-building_svg';
 import QuickInput from 'components/quick_input';

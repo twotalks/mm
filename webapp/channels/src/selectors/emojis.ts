@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {RecentEmojiData} from '@mattermost/types/emojis';
+import type {RecentEmojiData} from '@2chats/types/emojis';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getCustomEmojisByName} from 'mattermost-redux/selectors/entities/emojis';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {get} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getCustomEmojisByName} from '2chats-redux/selectors/entities/emojis';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {get} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {Preferences} from 'utils/constants';
 import {EmojiIndicesByAlias, Emojis} from 'utils/emoji';

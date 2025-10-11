@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import * as Actions from 'mattermost-redux/actions/integrations';
-import {Permissions} from 'mattermost-redux/constants';
-import {getAllChannels} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getOutgoingHooks} from 'mattermost-redux/selectors/entities/integrations';
-import {haveITeamPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getUsers} from 'mattermost-redux/selectors/entities/users';
+import * as Actions from '2chats-redux/actions/integrations';
+import {Permissions} from '2chats-redux/constants';
+import {getAllChannels} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getOutgoingHooks} from '2chats-redux/selectors/entities/integrations';
+import {haveITeamPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getUsers} from '2chats-redux/selectors/entities/users';
 
 import {loadOutgoingHooksAndProfilesForTeam} from 'actions/integration_actions';
 

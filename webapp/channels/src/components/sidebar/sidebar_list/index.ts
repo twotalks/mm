@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {moveCategory} from 'mattermost-redux/actions/channel_categories';
-import {getCurrentChannelId, getUnreadChannelIds} from 'mattermost-redux/selectors/entities/channels';
-import {shouldShowUnreadsCategory, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getThreadCountsInCurrentTeam} from 'mattermost-redux/selectors/entities/threads';
+import {moveCategory} from '2chats-redux/actions/channel_categories';
+import {getCurrentChannelId, getUnreadChannelIds} from '2chats-redux/selectors/entities/channels';
+import {shouldShowUnreadsCategory, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import {getThreadCountsInCurrentTeam} from '2chats-redux/selectors/entities/threads';
 
 import {switchToChannelById} from 'actions/views/channel';
 import {

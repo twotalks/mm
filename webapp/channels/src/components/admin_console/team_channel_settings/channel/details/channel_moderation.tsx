@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,9 +7,9 @@ import React from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';
 
-import type {ChannelModeration as ChannelPermissions} from '@mattermost/types/channels';
+import type {ChannelModeration as ChannelPermissions} from '@2chats/types/channels';
 
-import {Permissions, Roles} from 'mattermost-redux/constants';
+import {Permissions, Roles} from '2chats-redux/constants';
 
 import FormattedMarkdownMessage from 'components/formatted_markdown_message';
 import AdminPanel from 'components/widgets/admin_console/admin_panel';

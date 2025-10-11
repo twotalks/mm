@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {ClientLicense, ClientConfig} from '@mattermost/types/config';
-import type {UserPropertyField} from '@mattermost/types/properties';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {ClientLicense, ClientConfig} from '@2chats/types/config';
+import type {UserPropertyField} from '@2chats/types/properties';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {GeneralTypes, UserTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {GeneralTypes, UserTypes} from '2chats-redux/action_types';
 
 function config(state: Partial<ClientConfig> = {}, action: MMReduxAction) {
     switch (action.type) {

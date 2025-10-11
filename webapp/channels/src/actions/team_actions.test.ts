@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import * as channelActions from 'mattermost-redux/actions/channels';
-import * as TeamActions from 'mattermost-redux/actions/teams';
-import * as userActions from 'mattermost-redux/actions/users';
+import * as channelActions from '2chats-redux/actions/channels';
+import * as TeamActions from '2chats-redux/actions/teams';
+import * as userActions from '2chats-redux/actions/users';
 
 import * as Actions from 'actions/team_actions';
 
@@ -11,8 +11,8 @@ import configureStore from 'tests/test_store';
 import {getHistory} from 'utils/browser_history';
 import {TestHelper} from 'utils/test_helper';
 
-jest.mock('mattermost-redux/actions/teams', () => ({
-    ...jest.requireActual('mattermost-redux/actions/teams'),
+jest.mock('2chats-redux/actions/teams', () => ({
+    ...jest.requireActual('2chats-redux/actions/teams'),
     addUsersToTeamGracefully: jest.fn(() => {
         return {
             type: 'ADD_USER',
@@ -43,7 +43,7 @@ jest.mock('mattermost-redux/actions/teams', () => ({
     }),
 }));
 
-jest.mock('mattermost-redux/actions/channels', () => ({
+jest.mock('2chats-redux/actions/channels', () => ({
     viewChannel: jest.fn(() => {
         return {
             type: 'VIEW_CHANNEL',
@@ -56,7 +56,7 @@ jest.mock('mattermost-redux/actions/channels', () => ({
     }),
 }));
 
-jest.mock('mattermost-redux/actions/users', () => ({
+jest.mock('2chats-redux/actions/users', () => ({
     getUser: jest.fn(() => {
         return {
             type: 'GET_USER',

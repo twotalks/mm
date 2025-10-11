@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Location} from 'history';
@@ -7,13 +7,13 @@ import {withRouter, matchPath} from 'react-router-dom';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
+import {createSelector} from '2chats-redux/selectors/create_selector';
 import {
     getCurrentChannel,
     getMyCurrentChannelMembership,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
-import {isChannelMuted} from 'mattermost-redux/utils/channel_utils';
+} from '2chats-redux/selectors/entities/channels';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
+import {isChannelMuted} from '2chats-redux/utils/channel_utils';
 
 import {close as closeLhs} from 'actions/views/lhs';
 import {

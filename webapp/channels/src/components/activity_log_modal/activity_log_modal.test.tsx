@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {fireEvent, screen, waitFor} from '@testing-library/react';
 import React from 'react';
 import type {MouseEvent} from 'react';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
 import ActivityLogModal from 'components/activity_log_modal/activity_log_modal';
 

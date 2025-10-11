@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ActivityEntry, Post} from '@mattermost/types/posts';
-import type {GlobalState} from '@mattermost/types/store';
+import type {ActivityEntry, Post} from '@2chats/types/posts';
+import type {GlobalState} from '@2chats/types/store';
 
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
 
 import {
     COMBINED_USER_ACTIVITY,

@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {withRouter} from 'react-router-dom';
 import type {RouteComponentProps} from 'react-router-dom';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {Team, TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel} from '@2chats/types/channels';
+import type {Team, TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getUnreadScrollPositionPreference} from 'mattermost-redux/selectors/entities/preferences';
-import {getTeamByName, getTeamMemberships} from 'mattermost-redux/selectors/entities/teams';
-import {getUser} from 'mattermost-redux/selectors/entities/users';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getUnreadScrollPositionPreference} from '2chats-redux/selectors/entities/preferences';
+import {getTeamByName, getTeamMemberships} from '2chats-redux/selectors/entities/teams';
+import {getUser} from '2chats-redux/selectors/entities/users';
 
 import {Constants} from 'utils/constants';
 

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {Modal} from 'react-bootstrap';
 import {useIntl} from 'react-intl';
 
-import type {AllowedIPRange} from '@mattermost/types/config';
+import type {AllowedIPRange} from '@2chats/types/config';
 
 import './delete_confirmation.scss';
 

@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {defineMessage} from 'react-intl';
 
-import type {PreviewModalContentData} from '@mattermost/types/cloud';
+import type {PreviewModalContentData} from '@2chats/types/cloud';
 
 export type {PreviewModalContentData};
 
@@ -15,14 +15,14 @@ export const modalContent: PreviewModalContentData[] = [
         }),
         title: defineMessage({
             id: 'cloud_preview_modal.missionops.welcome.title',
-            defaultMessage: 'Welcome to your Mattermost preview',
+            defaultMessage: 'Welcome to your 2CHATS preview',
         }),
         subtitle: defineMessage({
             id: 'cloud_preview_modal.missionops.welcome.subtitle',
-            defaultMessage: 'This hands-on, 1-hour preview of Mattermost Enterprise Advanced lets your team explore secure, mission-critical collaboration. The workspace is preloaded with data to show the platform in action. Watch the 4-minute video to get started.',
+            defaultMessage: 'This hands-on, 1-hour preview of 2CHATS Enterprise Advanced lets your team explore secure, mission-critical collaboration. The workspace is preloaded with data to show the platform in action. Watch the 4-minute video to get started.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/Mattermost_TMM_Demo_Mission+Ops_20250307.mp4',
-        videoPoster: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/Mattermost_TMM_Demo_MissionOps_Poster.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/2CHATS_TMM_Demo_Mission+Ops_20250307.mp4',
+        videoPoster: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/2CHATS_TMM_Demo_MissionOps_Poster.jpg',
         useCase: 'mission-ops',
     },
     {
@@ -38,7 +38,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.missionops.messaging.subtitle',
             defaultMessage: 'Bring conversations and context together in one secure platform. Communicate with urgency using priority levels, persistent notifications, and acknowledgments—so critical messages are seen and acted on when every second counts.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/priority-messages.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/priority-messages.jpg',
         useCase: 'mission-ops',
     },
     {
@@ -48,13 +48,13 @@ export const modalContent: PreviewModalContentData[] = [
         }),
         title: defineMessage({
             id: 'cloud_preview_modal.missionops.ai.title',
-            defaultMessage: 'Bring your own AI model with Mattermost Agents',
+            defaultMessage: 'Bring your own AI model with 2CHATS Agents',
         }),
         subtitle: defineMessage({
             id: 'cloud_preview_modal.missionops.ai.subtitle',
             defaultMessage: 'Supercharge collaboration with Agents. Instantly summarize calls, surface action items, and find answers fast—all using the model you trust.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/ai-search.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/ai-search.jpg',
         useCase: 'mission-ops',
     },
     {
@@ -70,7 +70,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.missionops.profiles.subtitle',
             defaultMessage: 'Create tailored user profiles with custom attributes like role, location, or clearance level to reflect your organization\'s structure. Help teams understand who they\'re working with and how to collaborate more effectively.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/custom-profile-attributes.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/custom-profile-attributes.jpg',
         useCase: 'mission-ops',
     },
     {
@@ -86,7 +86,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.missionops.playbooks.subtitle',
             defaultMessage: 'Move faster and make fewer mistakes with checklist-based automations that power your team’s workflows.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/playbook-properties.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/playbook-properties.jpg',
         useCase: 'mission-ops',
     },
 
@@ -103,7 +103,7 @@ export const modalContent: PreviewModalContentData[] = [
     //         id: 'cloud_preview_modal.missionops.flagging.subtitle',
     //         defaultMessage: 'Prevent accidental exposure by giving anyone the power to flag risky messages. Flagged content is instantly hidden and routed to security teams for review—helping you contain data leaks in real time.',
     //     }),
-    //     videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/flag-messages.jpg',
+    //     videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/flag-messages.jpg',
     //     useCase: 'missionops',
     // },
     {
@@ -119,7 +119,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.missionops.zero_trust.subtitle',
             defaultMessage: 'Define granular access to content using attribute-based policies, and display classification banners and labels to guide user behavior. Limit exposure based on role, clearance level, or operational context.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/zero-trust.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/missionops/modal-assets/zero-trust.jpg',
         useCase: 'mission-ops',
     },
     {
@@ -129,14 +129,14 @@ export const modalContent: PreviewModalContentData[] = [
         }),
         title: defineMessage({
             id: 'cloud_preview_modal.devsecops.welcome.title',
-            defaultMessage: 'Welcome to your Mattermost preview',
+            defaultMessage: 'Welcome to your 2CHATS preview',
         }),
         subtitle: defineMessage({
             id: 'cloud_preview_modal.devsecops.welcome.subtitle',
-            defaultMessage: 'This hands-on, 1-hour preview of Mattermost Enterprise Advanced lets your DevSecOps team explore secure, collaborative development. The workspace is preloaded with data to show the platform in action. Watch the 4-minute video to get started.',
+            defaultMessage: 'This hands-on, 1-hour preview of 2CHATS Enterprise Advanced lets your DevSecOps team explore secure, collaborative development. The workspace is preloaded with data to show the platform in action. Watch the 4-minute video to get started.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/Mattermost_TMM_Demo_DevSecOps_20260610.mp4',
-        videoPoster: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/Mattermost_TMM_Demo_DevSecOps_Poster.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/2CHATS_TMM_Demo_DevSecOps_20260610.mp4',
+        videoPoster: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/2CHATS_TMM_Demo_DevSecOps_Poster.jpg',
         useCase: 'dev-sec-ops',
     },
     {
@@ -152,7 +152,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.devsecops.messaging.subtitle',
             defaultMessage: 'Bring conversations and context together in one secure platform. Communicate with urgency using priority levels, persistent notifications, and acknowledgments—so critical messages are seen and acted on when every second counts.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/priority-messages.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/priority-messages.jpg',
         useCase: 'dev-sec-ops',
     },
     {
@@ -162,13 +162,13 @@ export const modalContent: PreviewModalContentData[] = [
         }),
         title: defineMessage({
             id: 'cloud_preview_modal.devsecops.ai.title',
-            defaultMessage: 'Bring your own AI model with Mattermost Agents',
+            defaultMessage: 'Bring your own AI model with 2CHATS Agents',
         }),
         subtitle: defineMessage({
             id: 'cloud_preview_modal.devsecops.ai.subtitle',
             defaultMessage: 'Supercharge collaboration with Agents. Instantly summarize calls, surface action items, and find answers fast—all using the model you trust.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/ai-search.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/ai-search.jpg',
         useCase: 'dev-sec-ops',
     },
     {
@@ -184,7 +184,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.devsecops.profiles.subtitle',
             defaultMessage: 'Create tailored user profiles with custom attributes like role, location, or clearance level to reflect your organization\'s structure. Help teams understand who they\'re working with and how to collaborate more effectively.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/custom-profile-attributes.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/custom-profile-attributes.jpg',
         useCase: 'dev-sec-ops',
     },
     {
@@ -200,7 +200,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.devsecops.playbooks.subtitle',
             defaultMessage: 'Move faster and make fewer mistakes with checklist-based automations that power your team’s workflows.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/playbook-properties.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/playbook-properties.jpg',
         useCase: 'dev-sec-ops',
     },
 
@@ -217,7 +217,7 @@ export const modalContent: PreviewModalContentData[] = [
     //         id: 'cloud_preview_modal.devsecops.flagging.subtitle',
     //         defaultMessage: 'Prevent accidental exposure by giving anyone the power to flag risky messages. Flagged content is instantly hidden and routed to security teams for review—helping you contain data leaks in real time.',
     //     }),
-    //     videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/flag-messages.jpg',
+    //     videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/flag-messages.jpg',
     //     useCase: 'devsecops',
     // },
     {
@@ -233,7 +233,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.devsecops.zero_trust.subtitle',
             defaultMessage: 'Define granular access to content using attribute-based policies, and display classification banners and labels to guide user behavior. Limit exposure based on role, clearance level, or operational context.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/zero-trust.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/devsecops/modal-assets/zero-trust.jpg',
         useCase: 'dev-sec-ops',
     },
     {
@@ -243,14 +243,14 @@ export const modalContent: PreviewModalContentData[] = [
         }),
         title: defineMessage({
             id: 'cloud_preview_modal.cyberdefense.welcome.title',
-            defaultMessage: 'Welcome to your Mattermost preview',
+            defaultMessage: 'Welcome to your 2CHATS preview',
         }),
         subtitle: defineMessage({
             id: 'cloud_preview_modal.cyberdefense.welcome.subtitle',
-            defaultMessage: 'This hands-on, 1-hour preview of Mattermost Enterprise Advanced lets your cyber defense team explore secure, threat-aware collaboration. The workspace is preloaded with data to show the platform in action. Watch the 4-minute video to get started.',
+            defaultMessage: 'This hands-on, 1-hour preview of 2CHATS Enterprise Advanced lets your cyber defense team explore secure, threat-aware collaboration. The workspace is preloaded with data to show the platform in action. Watch the 4-minute video to get started.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/Mattermost_TMM_Demo_Cyber_Defense_20250417.mp4',
-        videoPoster: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/Mattermost_TMM_Demo_Cyber_Defense_Poster.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/2CHATS_TMM_Demo_Cyber_Defense_20250417.mp4',
+        videoPoster: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/2CHATS_TMM_Demo_Cyber_Defense_Poster.jpg',
         useCase: 'cyber-defense',
     },
     {
@@ -266,7 +266,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.cyberdefense.messaging.subtitle',
             defaultMessage: 'Bring conversations and context together in one secure platform. Communicate with urgency using priority levels, persistent notifications, and acknowledgments—so critical messages are seen and acted on when every second counts.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/priority-messages.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/priority-messages.jpg',
         useCase: 'cyber-defense',
     },
     {
@@ -276,13 +276,13 @@ export const modalContent: PreviewModalContentData[] = [
         }),
         title: defineMessage({
             id: 'cloud_preview_modal.cyberdefense.ai.title',
-            defaultMessage: 'Bring your own AI model with Mattermost Agents',
+            defaultMessage: 'Bring your own AI model with 2CHATS Agents',
         }),
         subtitle: defineMessage({
             id: 'cloud_preview_modal.cyberdefense.ai.subtitle',
             defaultMessage: 'Supercharge collaboration with Agents. Instantly summarize calls, surface action items, and find answers fast—all using the model you trust.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/ai-search.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/ai-search.jpg',
         useCase: 'cyber-defense',
     },
     {
@@ -298,7 +298,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.cyberdefense.profiles.subtitle',
             defaultMessage: 'Create tailored user profiles with custom attributes like role, location, or clearance level to reflect your organization\'s structure. Help teams understand who they\'re working with and how to collaborate more effectively.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/custom-profile-attributes.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/custom-profile-attributes.jpg',
         useCase: 'cyber-defense',
     },
     {
@@ -314,7 +314,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.cyberdefense.playbooks.subtitle',
             defaultMessage: 'Move faster and make fewer mistakes with checklist-based automations that power your team’s workflows.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/playbook-properties.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/playbook-properties.jpg',
         useCase: 'cyber-defense',
     },
 
@@ -331,7 +331,7 @@ export const modalContent: PreviewModalContentData[] = [
     //         id: 'cloud_preview_modal.cyberdefense.flagging.subtitle',
     //         defaultMessage: 'Prevent accidental exposure by giving anyone the power to flag risky messages. Flagged content is instantly hidden and routed to security teams for review—helping you contain data leaks in real time.',
     //     }),
-    //     videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/flag-messages.jpg',
+    //     videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/flag-messages.jpg',
     //     useCase: 'cyberdefense',
     // },
     {
@@ -347,7 +347,7 @@ export const modalContent: PreviewModalContentData[] = [
             id: 'cloud_preview_modal.cyberdefense.zero_trust.subtitle',
             defaultMessage: 'Define granular access to content using attribute-based policies, and display classification banners and labels to guide user behavior. Limit exposure based on role, clearance level, or operational context.',
         }),
-        videoUrl: 'https://mattermost-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/zero-trust.jpg',
+        videoUrl: 'https://2chats-cloud-preview-assets.s3.us-east-2.amazonaws.com/cyberdefense/modal-assets/zero-trust.jpg',
         useCase: 'cyber-defense',
     },
 ];

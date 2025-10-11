@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -6,7 +6,7 @@ import set from 'lodash/set';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import {setThreadFollow, updateThreadRead, markLastPostInThreadAsUnread} from 'mattermost-redux/actions/threads';
+import {setThreadFollow, updateThreadRead, markLastPostInThreadAsUnread} from '2chats-redux/actions/threads';
 
 import {
     flagPost as savePost,
@@ -23,7 +23,7 @@ import type {GlobalState} from 'types/store';
 
 import ThreadMenu from '../thread_menu';
 
-jest.mock('mattermost-redux/actions/threads');
+jest.mock('2chats-redux/actions/threads');
 jest.mock('actions/views/threads');
 jest.mock('actions/post_actions');
 jest.mock('utils/utils');

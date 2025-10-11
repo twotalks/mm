@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {Props as AutoSizerProps} from 'react-virtualized-auto-sizer';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {Preferences} from 'mattermost-redux/constants';
+import {Preferences} from '2chats-redux/constants';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import {renderWithContext, screen, userEvent} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
 

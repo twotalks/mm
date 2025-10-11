@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, injectIntl} from 'react-intl';
 import type {IntlShape} from 'react-intl';
 
-import type {Audit} from '@mattermost/types/audits';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Audit} from '@2chats/types/audits';
+import type {UserProfile} from '@2chats/types/users';
 
 import FormatAudit from './format_audit';
 

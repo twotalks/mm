@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {makeGetPostsForThread} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {makeGetPostsForThread} from '2chats-redux/selectors/entities/posts';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import {updateThreadToastStatus} from 'actions/views/threads';
 

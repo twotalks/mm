@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect, useMemo, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import type {TeamReviewerSetting} from '@mattermost/types/config';
-import type {Team, TeamSearchOpts} from '@mattermost/types/teams';
+import type {TeamReviewerSetting} from '@2chats/types/config';
+import type {Team, TeamSearchOpts} from '@2chats/types/teams';
 
-import {searchTeams} from 'mattermost-redux/actions/teams';
+import {searchTeams} from '2chats-redux/actions/teams';
 
 import DataGrid from 'components/admin_console/data_grid/data_grid';
 import Toggle from 'components/toggle';

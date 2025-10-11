@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {MemoryRouter, Route} from 'react-router-dom';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import {renderWithContext, screen, waitFor} from 'tests/react_testing_utils';
 import {SCHEDULED_POST_URL_SUFFIX} from 'utils/constants';
@@ -19,7 +19,7 @@ jest.mock('actions/views/drafts', () => ({
     getDrafts: jest.fn(() => ({type: 'MOCK_GET_DRAFTS'})),
 }));
 
-jest.mock('mattermost-redux/actions/scheduled_posts', () => ({
+jest.mock('2chats-redux/actions/scheduled_posts', () => ({
     fetchTeamScheduledPosts: jest.fn(() => ({type: 'MOCK_FETCH_SCHEDULED_POSTS'})),
 }));
 
@@ -192,7 +192,7 @@ describe('components/drafts/drafts_link', () => {
     });
 
     it('should fetch scheduled posts when component mounts', async () => {
-        const fetchTeamScheduledPosts = require('mattermost-redux/actions/scheduled_posts').fetchTeamScheduledPosts;
+        const fetchTeamScheduledPosts = require('2chats-redux/actions/scheduled_posts').fetchTeamScheduledPosts;
 
         renderWithRouter(baseState);
 

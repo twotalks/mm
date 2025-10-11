@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import semver from 'semver';
 
-import type {DesktopAPI} from '@mattermost/desktop-api';
+import type {DesktopAPI} from '@2chats/desktop-api';
 
 import {isDesktopApp} from 'utils/user_agent';
 
@@ -177,7 +177,7 @@ export class DesktopAppAPI {
     ) => {
         if (window.desktopAPI?.sendNotification) {
             const result = await window.desktopAPI.sendNotification(title, body, channelId, teamId, url, silent, soundName);
-            return result ?? {status: 'unsupported', reason: 'desktop_app_unsupported'};
+            return result ?? {status: '', reason: 'desktop_app_'};
         }
 
         // get the desktop app to trigger the notification
@@ -196,7 +196,7 @@ export class DesktopAppAPI {
             },
             window.location.origin,
         );
-        return {status: 'unsupported', reason: 'desktop_app_unsupported'};
+        return {status: '', reason: 'desktop_app_'};
     };
 
     doBrowserHistoryPush = (path: string) => {

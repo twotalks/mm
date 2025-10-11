@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useCallback} from 'react';
@@ -6,12 +6,12 @@ import type {ReactNode} from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import {DotsVerticalIcon} from '@mattermost/compass-icons/components';
-import type {UserThread} from '@mattermost/types/threads';
+import {DotsVerticalIcon} from '@2chats/compass-icons/components';
+import type {UserThread} from '@2chats/types/threads';
 
-import {setThreadFollow} from 'mattermost-redux/actions/threads';
-import {makeGetChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getPost, makeGetPostsForThread} from 'mattermost-redux/selectors/entities/posts';
+import {setThreadFollow} from '2chats-redux/actions/threads';
+import {makeGetChannel} from '2chats-redux/selectors/entities/channels';
+import {getPost, makeGetPostsForThread} from '2chats-redux/selectors/entities/posts';
 
 import Header from 'components/widgets/header';
 import WithTooltip from 'components/with_tooltip';

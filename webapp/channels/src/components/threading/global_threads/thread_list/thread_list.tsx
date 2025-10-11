@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEmpty from 'lodash/isEmpty';
@@ -7,12 +7,12 @@ import type {PropsWithChildren} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {PlaylistCheckIcon} from '@mattermost/compass-icons/components';
-import type {UserThread} from '@mattermost/types/threads';
+import {PlaylistCheckIcon} from '@2chats/compass-icons/components';
+import type {UserThread} from '@2chats/types/threads';
 
-import {getThreadsForCurrentTeam, markAllThreadsInTeamRead} from 'mattermost-redux/actions/threads';
-import {getInt} from 'mattermost-redux/selectors/entities/preferences';
-import {getThreadCountsInCurrentTeam} from 'mattermost-redux/selectors/entities/threads';
+import {getThreadsForCurrentTeam, markAllThreadsInTeamRead} from '2chats-redux/actions/threads';
+import {getInt} from '2chats-redux/selectors/entities/preferences';
+import {getThreadCountsInCurrentTeam} from '2chats-redux/selectors/entities/threads';
 
 import {closeModal, openModal} from 'actions/views/modals';
 import {getIsMobileView} from 'selectors/views/browser';

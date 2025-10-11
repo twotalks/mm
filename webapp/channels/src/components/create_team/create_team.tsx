@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,9 +6,9 @@ import {FormattedMessage, injectIntl, type IntlShape} from 'react-intl';
 import {Route, Switch, Redirect} from 'react-router-dom';
 import type {RouteComponentProps} from 'react-router-dom';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {CloudUsage} from '@mattermost/types/cloud';
-import type {Team} from '@mattermost/types/teams';
+import type {Channel} from '@2chats/types/channels';
+import type {CloudUsage} from '@2chats/types/cloud';
+import type {Team} from '@2chats/types/teams';
 
 import AnnouncementBar from 'components/announcement_bar';
 import BackButton from 'components/common/back_button';
@@ -72,7 +72,7 @@ export class CreateTeam extends React.PureComponent<Props & RouteComponentProps,
             id: 'create_team.pageTitle',
             defaultMessage: 'Create a team - {siteName}',
         }, {
-            siteName: this.props.siteName || 'Mattermost',
+            siteName: this.props.siteName || '2CHATS',
         });
     }
 

@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {MessageDescriptor} from 'react-intl';
 import {FormattedDate, FormattedMessage, defineMessages} from 'react-intl';
 
-import type {AnalyticsRow, AnalyticsState} from '@mattermost/types/admin';
-import type {ClientLicense} from '@mattermost/types/config';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {AnalyticsRow, AnalyticsState} from '@2chats/types/admin';
+import type {ClientLicense} from '@2chats/types/config';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
 import * as AdminActions from 'actions/admin_actions';
 
@@ -219,7 +219,7 @@ export default class TeamAnalytics extends React.PureComponent<Props, State> {
                             values={{
                                 link: (msg: React.ReactNode) => (
                                     <ExternalLink
-                                        href='https://docs.mattermost.com/administration/statistics.html'
+                                        href='https://docs.2chats.com/administration/statistics.html'
                                         location='team_analytics'
                                     >
                                         {msg}

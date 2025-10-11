@@ -1,32 +1,32 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel} from '@mattermost/types/channels';
+import type {Channel} from '@2chats/types/channels';
 import type {
     MessageHistory,
     OpenGraphMetadata,
     Post,
     PostAcknowledgement,
     PostOrderBlock,
-} from '@mattermost/types/posts';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {GlobalState} from '@mattermost/types/store';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+} from '@2chats/types/posts';
+import type {Reaction} from '@2chats/types/reactions';
+import type {GlobalState} from '@2chats/types/store';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 import type {
     RelationOneToOne,
     RelationOneToMany,
-} from '@mattermost/types/utilities';
+} from '@2chats/types/utilities';
 
-import {General, Posts, Preferences} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentChannelId, getCurrentUser} from 'mattermost-redux/selectors/entities/common';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getBool, shouldShowJoinLeaveMessages} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getUsers, getCurrentUserId, getUserStatuses} from 'mattermost-redux/selectors/entities/users';
-import {createIdsSelector} from 'mattermost-redux/utils/helpers';
+import {General, Posts, Preferences} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getCurrentChannelId, getCurrentUser} from '2chats-redux/selectors/entities/common';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getBool, shouldShowJoinLeaveMessages} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getUsers, getCurrentUserId, getUserStatuses} from '2chats-redux/selectors/entities/users';
+import {createIdsSelector} from '2chats-redux/utils/helpers';
 import {
     isPostEphemeral,
     isSystemMessage,
@@ -34,8 +34,8 @@ import {
     comparePosts,
     isPostPendingOrFailed,
     isPostCommentMention,
-} from 'mattermost-redux/utils/post_utils';
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+} from '2chats-redux/utils/post_utils';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 export function getAllPosts(state: GlobalState) {
     return state.entities.posts.posts;
@@ -342,7 +342,7 @@ export const getSearchResults: (state: GlobalState) => Post[] = createSelector(
 );
 
 // Returns the matched text from the search results, if the server has provided them.
-// These matches will only be present if the server is running Mattermost 5.1 or higher
+// These matches will only be present if the server is running 2CHATS 5.1 or higher
 // with Elasticsearch enabled to search posts. Otherwise, null will be returned.
 export function getSearchMatches(state: GlobalState): {
     [x: string]: string[];

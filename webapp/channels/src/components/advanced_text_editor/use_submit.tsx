@@ -1,22 +1,22 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type React from 'react';
 import {useCallback, useMemo, useRef, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {SchedulingInfo} from '@mattermost/types/schedule_post';
+import type {ServerError} from '@2chats/types/errors';
+import type {SchedulingInfo} from '@2chats/types/schedule_post';
 
-import {FileTypes} from 'mattermost-redux/action_types';
-import {getChannelTimezones} from 'mattermost-redux/actions/channels';
-import {Permissions} from 'mattermost-redux/constants';
-import {getChannel, getAllChannelStats} from 'mattermost-redux/selectors/entities/channels';
-import {makeGetFileIdsForPost} from 'mattermost-redux/selectors/entities/files';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentUserId, getStatusForUserId} from 'mattermost-redux/selectors/entities/users';
+import {FileTypes} from '2chats-redux/action_types';
+import {getChannelTimezones} from '2chats-redux/actions/channels';
+import {Permissions} from '2chats-redux/constants';
+import {getChannel, getAllChannelStats} from '2chats-redux/selectors/entities/channels';
+import {makeGetFileIdsForPost} from '2chats-redux/selectors/entities/files';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentUserId, getStatusForUserId} from '2chats-redux/selectors/entities/users';
 
 import {unsetEditingPost, type CreatePostOptions} from 'actions/post_actions';
 import {scrollPostListToBottom} from 'actions/views/channel';

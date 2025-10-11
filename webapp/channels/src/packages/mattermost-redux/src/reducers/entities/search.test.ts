@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {
     PostTypes,
     SearchTypes,
     UserTypes,
-} from 'mattermost-redux/action_types';
-import reducer from 'mattermost-redux/reducers/entities/search';
+} from '2chats-redux/action_types';
+import reducer from '2chats-redux/reducers/entities/search';
 
 type SearchState = ReturnType<typeof reducer>;
 

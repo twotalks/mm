@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const GitLabFeatureDiscovery: React.FC = () => {
             minimumSKURequiredForFeature={LicenseSkus.Professional}
             title={defineMessage({
                 id: 'admin.gitlab_feature_discovery.title',
-                defaultMessage: 'Integrate GitLab SSO with OpenID Connect in Mattermost Professional',
+                defaultMessage: 'Integrate GitLab SSO with OpenID Connect in 2CHATS Professional',
             })}
             copy={defineMessage({
                 id: 'admin.gitlab_feature_discovery.copy',
-                defaultMessage: 'When you connect GitLab as your single sign-on provider, your team can access Mattermost without having to re-enter their GitLab credentials. Available only on Mattermost Professional and above.',
+                defaultMessage: 'When you connect GitLab as your single sign-on provider, your team can access 2CHATS without having to re-enter their GitLab credentials. Available only on 2CHATS Professional and above.',
             })}
-            learnMoreURL='https://docs.mattermost.com/administration-guide/onboard/sso-gitlab.html'
+            learnMoreURL='https://docs.2chats.com/administration-guide/onboard/sso-gitlab.html'
             featureDiscoveryImage={
                 <GroupsSVG
                     width={276}

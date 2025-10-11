@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -9,7 +9,7 @@ import configureStore from 'redux-mock-store';
 import {withExtraArgument as thunkWithExtraArgument} from 'redux-thunk';
 import type {ThunkDispatch} from 'redux-thunk';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import type {GlobalState} from 'types/store';
 

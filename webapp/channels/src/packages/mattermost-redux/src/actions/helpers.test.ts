@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {ClientError} from '@mattermost/client';
+import {ClientError} from '@2chats/client';
 
-import {UserTypes} from 'mattermost-redux/action_types';
-import {forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {Client4} from 'mattermost-redux/client';
+import {UserTypes} from '2chats-redux/action_types';
+import {forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {Client4} from '2chats-redux/client';
 
 import configureStore, {mockDispatch} from '../../test/test_store';
 

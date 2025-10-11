@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl} from 'react-intl';
 import styled from 'styled-components';
 
-import type {NotifyAdminRequest} from '@mattermost/types/cloud';
+import type {NotifyAdminRequest} from '@2chats/types/cloud';
 
 import {NotifyStatus, useGetNotifyAdmin} from 'components/common/hooks/useGetNotifyAdmin';
 import type {NotifyStatusValues} from 'components/common/hooks/useGetNotifyAdmin';

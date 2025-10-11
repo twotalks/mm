@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {MarketplaceApp, MarketplacePlugin} from '@mattermost/types/marketplace';
+import type {MarketplaceApp, MarketplacePlugin} from '@2chats/types/marketplace';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {isPlugin} from 'mattermost-redux/utils/marketplace';
-import {secureGetFromRecord} from 'mattermost-redux/utils/post_utils';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {isPlugin} from '2chats-redux/utils/marketplace';
+import {secureGetFromRecord} from '2chats-redux/utils/post_utils';
 
 import type {GlobalState} from 'types/store';
 

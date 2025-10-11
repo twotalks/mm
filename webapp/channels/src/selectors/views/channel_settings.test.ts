@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {Permissions} from 'mattermost-redux/constants';
+import {Permissions} from '2chats-redux/constants';
 
 import type {GlobalState} from 'types/store';
 
@@ -68,8 +68,8 @@ describe('Selectors.Views.ChannelSettings', () => {
     // Mock the dependencies directly
     beforeEach(() => {
         // Create a spy on the original function
-        jest.spyOn(require('mattermost-redux/selectors/entities/roles'), 'haveIChannelPermission').mockImplementation(() => false);
-        jest.spyOn(require('mattermost-redux/selectors/entities/channel_banner'), 'selectChannelBannerEnabled').mockImplementation(() => true);
+        jest.spyOn(require('2chats-redux/selectors/entities/roles'), 'haveIChannelPermission').mockImplementation(() => false);
+        jest.spyOn(require('2chats-redux/selectors/entities/channel_banner'), 'selectChannelBannerEnabled').mockImplementation(() => true);
     });
 
     afterEach(() => {
@@ -78,7 +78,7 @@ describe('Selectors.Views.ChannelSettings', () => {
 
     // Helper to set permission check results for specific tests
     const setPermissionCheckResults = (permissionResults: Record<string, boolean>) => {
-        const mockFunction = require('mattermost-redux/selectors/entities/roles').haveIChannelPermission as jest.Mock;
+        const mockFunction = require('2chats-redux/selectors/entities/roles').haveIChannelPermission as jest.Mock;
         mockFunction.mockImplementation(
             (_state: GlobalState, _teamId: string, _channelId: string, permission: string) => {
                 return permissionResults[permission] || false;
@@ -134,7 +134,7 @@ describe('Selectors.Views.ChannelSettings', () => {
     it('should return false when user has no permissions', () => {
         // For this test, we need to ensure all permissions return false
         // We need to mock the implementation to check the permission parameter
-        const mockFunction = require('mattermost-redux/selectors/entities/roles').haveIChannelPermission as jest.Mock;
+        const mockFunction = require('2chats-redux/selectors/entities/roles').haveIChannelPermission as jest.Mock;
         mockFunction.mockImplementation(() => false);
 
         // Skip using the selector and just test the mock directly

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -10,9 +10,9 @@
 // Stage: @prod
 // Group: @channels @collapsed_reply_threads
 
-import {Channel} from '@mattermost/types/channels';
-import {Team} from '@mattermost/types/teams';
-import {UserProfile} from '@mattermost/types/users';
+import {Channel} from '@2chats/types/channels';
+import {Team} from '@2chats/types/teams';
+import {UserProfile} from '@2chats/types/users';
 import {PostMessageResp} from 'tests/support/task_commands';
 
 describe('Collapsed Reply Threads', () => {

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {Badge} from '@mui/base';
@@ -7,11 +7,11 @@ import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 import {useHistory, useLocation} from 'react-router-dom';
 
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
-import {makeGetScheduledPostsByTeam} from 'mattermost-redux/selectors/entities/scheduled_posts';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {makeGetScheduledPostsByTeam} from '2chats-redux/selectors/entities/scheduled_posts';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import {type Draft} from 'selectors/drafts';
 

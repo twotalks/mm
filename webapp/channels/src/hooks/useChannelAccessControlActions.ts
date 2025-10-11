@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useMemo} from 'react';
 import {useDispatch} from 'react-redux';
 
-import type {AccessControlVisualAST, AccessControlTestResult, AccessControlPolicy} from '@mattermost/types/access_control';
-import type {ChannelMembership} from '@mattermost/types/channels';
-import type {JobTypeBase} from '@mattermost/types/jobs';
-import type {UserPropertyField} from '@mattermost/types/properties';
+import type {AccessControlVisualAST, AccessControlTestResult, AccessControlPolicy} from '@2chats/types/access_control';
+import type {ChannelMembership} from '@2chats/types/channels';
+import type {JobTypeBase} from '@2chats/types/jobs';
+import type {UserPropertyField} from '@2chats/types/properties';
 
 import {
     getAccessControlFields,
@@ -19,10 +19,10 @@ import {
     deleteAccessControlPolicy,
     validateExpressionAgainstRequester,
     createAccessControlSyncJob,
-} from 'mattermost-redux/actions/access_control';
-import {getChannelMembers} from 'mattermost-redux/actions/channels';
-import {createJob} from 'mattermost-redux/actions/jobs';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+} from '2chats-redux/actions/access_control';
+import {getChannelMembers} from '2chats-redux/actions/channels';
+import {createJob} from '2chats-redux/actions/jobs';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 export interface ChannelAccessControlActions {
     getAccessControlFields: (after: string, limit: number) => Promise<ActionResult<UserPropertyField[]>>;

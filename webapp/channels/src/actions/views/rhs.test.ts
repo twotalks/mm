@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import cloneDeep from 'lodash/cloneDeep';
@@ -7,13 +7,13 @@ import type {Dispatch} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 import type {MockStoreEnhanced} from 'redux-mock-store';
 
-import type {Post} from '@mattermost/types/posts';
-import type {UserProfile} from '@mattermost/types/users';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {Post} from '@2chats/types/posts';
+import type {UserProfile} from '@2chats/types/users';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import {SearchTypes} from 'mattermost-redux/action_types';
-import * as SearchActions from 'mattermost-redux/actions/search';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
+import {SearchTypes} from '2chats-redux/action_types';
+import * as SearchActions from '2chats-redux/actions/search';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
 
 import {
     updateRhsState,
@@ -63,19 +63,19 @@ const previousSelectedPost = {
     root_id: 'root123',
 } as Post;
 
-const UserSelectors = require('mattermost-redux/selectors/entities/users');
-UserSelectors.getCurrentUserMentionKeys = jest.fn(() => [{key: '@here'}, {key: '@mattermost'}, {key: '@channel'}, {key: '@all'}]);
+const UserSelectors = require('2chats-redux/selectors/entities/users');
+UserSelectors.getCurrentUserMentionKeys = jest.fn(() => [{key: '@here'}, {key: '@2chats'}, {key: '@channel'}, {key: '@all'}]);
 
 // Mock Date.now() to return a constant value.
 const POST_CREATED_TIME = Date.now();
 global.Date.now = jest.fn(() => POST_CREATED_TIME);
 
-jest.mock('mattermost-redux/actions/posts', () => ({
+jest.mock('2chats-redux/actions/posts', () => ({
     getPostThread: (...args: any) => ({type: 'MOCK_GET_POST_THREAD', args}),
     getMentionsAndStatusesForPosts: (...args: any) => ({type: 'MOCK_GET_MENTIONS_AND_STATUSES_FOR_POSTS', args}),
 }));
 
-jest.mock('mattermost-redux/actions/search', () => ({
+jest.mock('2chats-redux/actions/search', () => ({
     searchPostsWithParams: (...args: any) => ({type: 'MOCK_SEARCH_POSTS', args}),
     searchFilesWithParams: (...args: any) => ({type: 'MOCK_SEARCH_FILES', args}),
     clearSearch: (...args: any) => ({type: 'MOCK_CLEAR_SEARCH', args}),
@@ -476,11 +476,11 @@ describe('rhs view actions', () => {
 
             const compareStore = mockStore(initialState);
 
-            compareStore.dispatch(performSearch('@mattermost ', '', true));
+            compareStore.dispatch(performSearch('@2chats ', '', true));
             compareStore.dispatch(batchActions([
                 {
                     type: ActionTypes.UPDATE_RHS_SEARCH_TERMS,
-                    terms: '@mattermost ',
+                    terms: '@2chats ',
                 },
                 {
                     type: ActionTypes.UPDATE_RHS_STATE,
@@ -742,11 +742,11 @@ describe('rhs view actions', () => {
             store.dispatch(openAtPrevious({isMentionSearch: true}));
             const compareStore = mockStore(initialState);
 
-            compareStore.dispatch(performSearch('@mattermost ', '', true));
+            compareStore.dispatch(performSearch('@2chats ', '', true));
             compareStore.dispatch(batchActions([
                 {
                     type: ActionTypes.UPDATE_RHS_SEARCH_TERMS,
-                    terms: '@mattermost ',
+                    terms: '@2chats ',
                 },
                 {
                     type: ActionTypes.UPDATE_RHS_STATE,

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,19 +7,19 @@ import React from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import ChevronDownIcon from '@mattermost/compass-icons/components/chevron-down';
-import type {UserProfile} from '@mattermost/types/users';
+import ChevronDownIcon from '@2chats/compass-icons/components/chevron-down';
+import type {UserProfile} from '@2chats/types/users';
 
 import {
     getCurrentChannel,
     isCurrentChannelDefault,
     isCurrentChannelFavorite,
     isCurrentChannelMuted,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+} from '2chats-redux/selectors/entities/channels';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 import {
     getCurrentUser,
-} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/users';
 
 import {getChannelHeaderMenuPluginComponents} from 'selectors/plugins';
 

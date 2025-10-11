@@ -1,29 +1,29 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {randomUUID} from 'crypto';
 import nock from 'nock';
 
-import {Client4} from '@mattermost/client';
-import type {Bot} from '@mattermost/types/bots';
-import type {Channel, ChannelNotifyProps, ChannelMembership} from '@mattermost/types/channels';
-import type {SystemEmoji, CustomEmoji} from '@mattermost/types/emojis';
-import type {FileInfo} from '@mattermost/types/files';
-import type {Group} from '@mattermost/types/groups';
-import type {Command, DialogElement, OAuthApp} from '@mattermost/types/integrations';
-import type {Post, PostMetadata} from '@mattermost/types/posts';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {Role} from '@mattermost/types/roles';
-import type {Scheme} from '@mattermost/types/schemes';
-import type {Team, TeamMembership} from '@mattermost/types/teams';
-import type {UserThread} from '@mattermost/types/threads';
-import type {UserProfile, UserNotifyProps} from '@mattermost/types/users';
+import {Client4} from '@2chats/client';
+import type {Bot} from '@2chats/types/bots';
+import type {Channel, ChannelNotifyProps, ChannelMembership} from '@2chats/types/channels';
+import type {SystemEmoji, CustomEmoji} from '@2chats/types/emojis';
+import type {FileInfo} from '@2chats/types/files';
+import type {Group} from '@2chats/types/groups';
+import type {Command, DialogElement, OAuthApp} from '@2chats/types/integrations';
+import type {Post, PostMetadata} from '@2chats/types/posts';
+import type {Reaction} from '@2chats/types/reactions';
+import type {Role} from '@2chats/types/roles';
+import type {Scheme} from '@2chats/types/schemes';
+import type {Team, TeamMembership} from '@2chats/types/teams';
+import type {UserThread} from '@2chats/types/threads';
+import type {UserProfile, UserNotifyProps} from '@2chats/types/users';
 
 export const DEFAULT_SERVER = 'http://localhost:8065';
 const PASSWORD = 'password1';
 
-import General from 'mattermost-redux/constants/general';
-import {generateId} from 'mattermost-redux/utils/helpers';
+import General from '2chats-redux/constants/general';
+import {generateId} from '2chats-redux/utils/helpers';
 
 const {DEFAULT_LOCALE} = General;
 
@@ -341,7 +341,7 @@ class TestHelper {
             download_signature_url: 'http://github.myplugin.tar.gz.asc',
             manifest:
                 {
-                    id: 'com.mattermost.fake-plugin',
+                    id: 'com.2chats.fake-plugin',
                     name: 'Fake Plugin',
                     description: 'This plugin is for Redux testing purposes',
                     version: '0.1.0',

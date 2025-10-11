@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,8 +6,8 @@ import type {ReactNode} from 'react';
 import {IntlProvider as BaseIntlProvider} from 'react-intl';
 import type {IntlConfig} from 'react-intl';
 
-import {Client4} from 'mattermost-redux/client';
-import {setLocalizeFunction} from 'mattermost-redux/utils/i18n_utils';
+import {Client4} from '2chats-redux/client';
+import {setLocalizeFunction} from '2chats-redux/utils/i18n_utils';
 
 import * as I18n from 'i18n/i18n';
 import {localizeMessage} from 'utils/utils';
@@ -23,7 +23,7 @@ type Props = {
 
 export default class IntlProvider extends React.PureComponent<Props> {
     componentDidMount() {
-        // Pass localization function back to mattermost-redux
+        // Pass localization function back to 2chats-redux
         setLocalizeFunction(localizeMessage);
 
         this.handleLocaleChange(this.props.locale);

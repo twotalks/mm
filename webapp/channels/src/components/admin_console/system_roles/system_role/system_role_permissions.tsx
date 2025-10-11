@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage, FormattedMessage} from 'react-intl';
 
-import type {Role} from '@mattermost/types/roles';
+import type {Role} from '@2chats/types/roles';
 
-import {memoizeResult} from 'mattermost-redux/utils/helpers';
+import {memoizeResult} from '2chats-redux/utils/helpers';
 
 import ExternalLink from 'components/external_link';
 import AdminPanel from 'components/widgets/admin_console/admin_panel';
@@ -214,7 +214,7 @@ export default class SystemRolePermissions extends React.PureComponent<Props, St
                             values={{
                                 a: (chunks) => (
                                     <ExternalLink
-                                        href='https://docs.mattermost.com/welcome/manage-custom-groups.html'
+                                        href='https://docs.2chats.com/welcome/manage-custom-groups.html'
                                         location='adminConsoleSystemRoles'
                                     >
                                         {chunks}

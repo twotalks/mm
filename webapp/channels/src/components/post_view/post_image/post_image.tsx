@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
@@ -7,7 +7,7 @@ import type {KeyboardEvent, MouseEvent} from 'react';
 import type {
     Post,
     PostImage as PostImageMetadata,
-} from '@mattermost/types/posts';
+} from '@2chats/types/posts';
 
 import ExternalImage from 'components/external_image';
 import FilePreviewModal from 'components/file_preview_modal';

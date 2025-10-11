@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow, mount} from 'enzyme';
@@ -11,8 +11,8 @@ import SuggestionList from 'components/suggestion/suggestion_list';
 
 import * as Utils from 'utils/utils';
 
-jest.mock('mattermost-redux/client', () => {
-    const actual = jest.requireActual('mattermost-redux/client');
+jest.mock('2chats-redux/client', () => {
+    const actual = jest.requireActual('2chats-redux/client');
 
     return {
         ...actual,

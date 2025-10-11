@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {logError} from 'mattermost-redux/actions/errors';
-import * as PostActions from 'mattermost-redux/actions/posts';
-import {Permissions} from 'mattermost-redux/constants';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getAssociatedGroupsForReferenceByMention} from 'mattermost-redux/selectors/entities/groups';
-import {isCustomGroupsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {haveIChannelPermission, haveICurrentChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {logError} from '2chats-redux/actions/errors';
+import * as PostActions from '2chats-redux/actions/posts';
+import {Permissions} from '2chats-redux/constants';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {getAssociatedGroupsForReferenceByMention} from '2chats-redux/selectors/entities/groups';
+import {isCustomGroupsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {haveIChannelPermission, haveICurrentChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {getPermalinkURL} from 'selectors/urls';
 

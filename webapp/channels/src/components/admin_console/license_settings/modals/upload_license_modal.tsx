@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import marked from 'marked';
@@ -6,12 +6,12 @@ import React, {useRef} from 'react';
 import {defineMessage, FormattedDate, FormattedMessage} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import {GenericModal} from '@mattermost/components';
-import type {ClientLicense} from '@mattermost/types/config';
+import {GenericModal} from '@2chats/components';
+import type {ClientLicense} from '@2chats/types/config';
 
-import {uploadLicense} from 'mattermost-redux/actions/admin';
-import {getLicenseConfig} from 'mattermost-redux/actions/general';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {uploadLicense} from '2chats-redux/actions/admin';
+import {getLicenseConfig} from '2chats-redux/actions/general';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 
 import {closeModal} from 'actions/views/modals';
 import {getCurrentLocale} from 'selectors/i18n';
@@ -124,7 +124,7 @@ const UploadLicenseModal = (props: Props): JSX.Element | null => {
                 <div className='subtitle'>
                     <FormattedMessage
                         id='admin.license.upload-modal.subtitle'
-                        defaultMessage='Upload a license key for Mattermost Enterprise Edition to upgrade this server. '
+                        defaultMessage='Upload a license key for 2CHATS Enterprise Edition to upgrade this server. '
                     />
                 </div>
                 <div className='file-upload'>

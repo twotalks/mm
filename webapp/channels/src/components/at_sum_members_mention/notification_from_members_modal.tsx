@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect} from 'react';
@@ -7,17 +7,17 @@ import {useDispatch, useSelector} from 'react-redux';
 import {useHistory} from 'react-router-dom';
 import styled from 'styled-components';
 
-import {GenericModal} from '@mattermost/components';
-import type {ChannelMembership} from '@mattermost/types/channels';
-import type {UserProfile} from '@mattermost/types/users';
+import {GenericModal} from '@2chats/components';
+import type {ChannelMembership} from '@2chats/types/channels';
+import type {UserProfile} from '@2chats/types/users';
 
-import {fetchRemoteClusterInfo} from 'mattermost-redux/actions/shared_channels';
-import {getMissingProfilesByIds} from 'mattermost-redux/actions/users';
-import {getCurrentChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getTeammateNameDisplaySetting} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentRelativeTeamUrl} from 'mattermost-redux/selectors/entities/teams';
-import {getUsers, getUserStatuses} from 'mattermost-redux/selectors/entities/users';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {fetchRemoteClusterInfo} from '2chats-redux/actions/shared_channels';
+import {getMissingProfilesByIds} from '2chats-redux/actions/users';
+import {getCurrentChannel} from '2chats-redux/selectors/entities/channels';
+import {getTeammateNameDisplaySetting} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentRelativeTeamUrl} from '2chats-redux/selectors/entities/teams';
+import {getUsers, getUserStatuses} from '2chats-redux/selectors/entities/users';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import {openDirectChannelToUserId} from 'actions/channel_actions';
 import {closeModal} from 'actions/views/modals';

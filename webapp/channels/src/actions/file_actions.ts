@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {FileInfo} from '@mattermost/types/files';
+import type {ServerError} from '@2chats/types/errors';
+import type {FileInfo} from '@2chats/types/files';
 
-import {FileTypes} from 'mattermost-redux/action_types';
-import {getLogErrorAction} from 'mattermost-redux/actions/errors';
-import {forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {Client4} from 'mattermost-redux/client';
+import {FileTypes} from '2chats-redux/action_types';
+import {getLogErrorAction} from '2chats-redux/actions/errors';
+import {forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {Client4} from '2chats-redux/client';
 
 import type {FilePreviewInfo} from 'components/file_preview/file_preview';
 

@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage} from 'react-intl';
 
-import type {Emoji} from '@mattermost/types/emojis';
+import type {Emoji} from '@2chats/types/emojis';
 
-import {autocompleteCustomEmojis} from 'mattermost-redux/actions/emojis';
-import {getEmojiImageUrl, isSystemEmoji} from 'mattermost-redux/utils/emoji_utils';
+import {autocompleteCustomEmojis} from '2chats-redux/actions/emojis';
+import {getEmojiImageUrl, isSystemEmoji} from '2chats-redux/utils/emoji_utils';
 
 import {getEmojiMap, getRecentEmojisNames} from 'selectors/emojis';
 import store from 'stores/redux_store';
@@ -106,7 +106,7 @@ export default class EmoticonProvider extends Provider {
     // changes to the cache from expanding the cache with emojis found in existing posts.
     //
     // For now, this behaviour and difference is by design.
-    // See https://mattermost.atlassian.net/browse/MM-17320.
+    // See https://2chats.atlassian.net/browse/MM-17320.
     findAndSuggestEmojis(text: string, partialName: string, resultsCallback: ResultsCallback<EmojiItem>) {
         const recentMatched: EmojiItem[] = [];
         const matched: EmojiItem[] = [];

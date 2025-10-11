@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {LogObject} from '@mattermost/types/admin';
-import type {DataRetentionCustomPolicies, DataRetentionCustomPolicy} from '@mattermost/types/data_retention';
-import type {PluginStatusRedux} from '@mattermost/types/plugins';
-import type {GlobalState} from '@mattermost/types/store';
+import type {LogObject} from '@2chats/types/admin';
+import type {DataRetentionCustomPolicies, DataRetentionCustomPolicy} from '@2chats/types/data_retention';
+import type {PluginStatusRedux} from '@2chats/types/plugins';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
+import {createSelector} from '2chats-redux/selectors/create_selector';
 
 export function getLogs(state: GlobalState) {
     return state.entities.admin.logs;

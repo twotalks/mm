@@ -1,29 +1,29 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import shallowEquals from 'shallow-equals';
 
-import type {ChannelCategory, ChannelCategoryType} from '@mattermost/types/channel_categories';
-import {CategorySorting} from '@mattermost/types/channel_categories';
-import type {Channel, ChannelMembership, ChannelMessageCount} from '@mattermost/types/channels';
-import type {GlobalState} from '@mattermost/types/store';
-import type {UserProfile} from '@mattermost/types/users';
-import type {IDMappedObjects, RelationOneToOne} from '@mattermost/types/utilities';
+import type {ChannelCategory, ChannelCategoryType} from '@2chats/types/channel_categories';
+import {CategorySorting} from '@2chats/types/channel_categories';
+import type {Channel, ChannelMembership, ChannelMessageCount} from '@2chats/types/channels';
+import type {GlobalState} from '@2chats/types/store';
+import type {UserProfile} from '@2chats/types/users';
+import type {IDMappedObjects, RelationOneToOne} from '@2chats/types/utilities';
 
-import {General, Preferences} from 'mattermost-redux/constants';
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getChannelMessageCounts, getCurrentChannelId, getMyChannelMemberships, makeGetChannelsForIds} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentUserLocale} from 'mattermost-redux/selectors/entities/i18n';
-import {getMyPreferences, getTeammateNameDisplaySetting, getVisibleDmGmLimit, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {General, Preferences} from '2chats-redux/constants';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getChannelMessageCounts, getCurrentChannelId, getMyChannelMemberships, makeGetChannelsForIds} from '2chats-redux/selectors/entities/channels';
+import {getCurrentUserLocale} from '2chats-redux/selectors/entities/i18n';
+import {getMyPreferences, getTeammateNameDisplaySetting, getVisibleDmGmLimit, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 import {
     calculateUnreadCount,
     getUserIdFromChannelName,
     isChannelMuted,
-} from 'mattermost-redux/utils/channel_utils';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+} from '2chats-redux/utils/channel_utils';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 export function getAllCategoriesByIds(state: GlobalState) {
     return state.entities.channelCategories.byId;

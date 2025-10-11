@@ -1,23 +1,23 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type React from 'react';
 import type {RouteComponentProps} from 'react-router-dom';
 
-import type {WebSocketClient} from '@mattermost/client';
-import type {IconGlyphTypes} from '@mattermost/compass-icons/IconGlyphs';
-import type {PluginAnalyticsRow} from '@mattermost/types/admin';
-import type {Board} from '@mattermost/types/boards';
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {FileInfo} from '@mattermost/types/files';
-import type {CommandArgs} from '@mattermost/types/integrations';
-import type {ClientPluginManifest} from '@mattermost/types/plugins';
-import type {Post, PostEmbed} from '@mattermost/types/posts';
-import type {ProductScope} from '@mattermost/types/products';
-import type {UserProfile} from '@mattermost/types/users';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {WebSocketClient} from '@2chats/client';
+import type {IconGlyphTypes} from '@2chats/compass-icons/IconGlyphs';
+import type {PluginAnalyticsRow} from '@2chats/types/admin';
+import type {Board} from '@2chats/types/boards';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {FileInfo} from '@2chats/types/files';
+import type {CommandArgs} from '@2chats/types/integrations';
+import type {ClientPluginManifest} from '@2chats/types/plugins';
+import type {Post, PostEmbed} from '@2chats/types/posts';
+import type {ProductScope} from '@2chats/types/products';
+import type {UserProfile} from '@2chats/types/users';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
 
 import type {NewPostMessageProps} from 'actions/new_post';
 

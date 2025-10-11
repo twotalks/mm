@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import exif2css from 'exif2css';
 
-import type {ClientConfig} from '@mattermost/types/config';
+import type {ClientConfig} from '@2chats/types/config';
 
 import Constants from 'utils/constants';
 import * as UserAgent from 'utils/user_agent';

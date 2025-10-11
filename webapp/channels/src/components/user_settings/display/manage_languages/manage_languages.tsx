@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -7,9 +7,9 @@ import type {IntlShape} from 'react-intl';
 import ReactSelect from 'react-select';
 import type {StylesConfig, OnChangeValue, AriaOnFocus, AriaOnChange} from 'react-select';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import ExternalLink from 'components/external_link';
 import SettingItemMax from 'components/setting_item_max';
@@ -245,16 +245,16 @@ export class ManageLanguage extends React.PureComponent<Props, State> {
                     <br/>
                     <FormattedMessage
                         id='user.settings.languages.promote1'
-                        defaultMessage='Select which language Mattermost displays in the user interface.'
+                        defaultMessage='Select which language 2CHATS displays in the user interface.'
                     />
                     <p/>
                     <FormattedMessage
                         id='user.settings.languages.promote2'
-                        defaultMessage='Would you like to help with translations? Join the <link>Mattermost Translation Server</link> to contribute.'
+                        defaultMessage='Would you like to help with translations? Join the <link>2CHATS Translation Server</link> to contribute.'
                         values={{
                             link: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='http://translate.mattermost.com'
+                                    href='http://translate.2chats.com'
                                     location='manage_languages'
                                 >
                                     {msg}

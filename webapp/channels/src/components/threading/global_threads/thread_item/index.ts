@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import {makeGetChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getPost, isPostPriorityEnabled, makeGetPostsForThread} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentRelativeTeamUrl} from 'mattermost-redux/selectors/entities/teams';
-import {getThread} from 'mattermost-redux/selectors/entities/threads';
-import {makeGetDisplayName} from 'mattermost-redux/selectors/entities/users';
+import {makeGetChannel} from '2chats-redux/selectors/entities/channels';
+import {getPost, isPostPriorityEnabled, makeGetPostsForThread} from '2chats-redux/selectors/entities/posts';
+import {getCurrentRelativeTeamUrl} from '2chats-redux/selectors/entities/teams';
+import {getThread} from '2chats-redux/selectors/entities/threads';
+import {makeGetDisplayName} from '2chats-redux/selectors/entities/users';
 
 import type {GlobalState} from 'types/store';
 

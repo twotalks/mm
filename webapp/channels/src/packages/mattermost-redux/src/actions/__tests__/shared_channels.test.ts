@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {RemoteClusterInfo} from '@mattermost/types/shared_channels';
+import type {RemoteClusterInfo} from '@2chats/types/shared_channels';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import SharedChannelTypes from '../../action_types/shared_channels';
 import {fetchChannelRemotes, receivedChannelRemotes} from '../shared_channels';
 
-jest.mock('mattermost-redux/client');
+jest.mock('2chats-redux/client');
 
 describe('shared_channels actions', () => {
     test('receivedChannelRemotes should create the correct action', () => {

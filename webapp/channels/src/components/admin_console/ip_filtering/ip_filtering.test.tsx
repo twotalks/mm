@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {render, fireEvent, waitFor, screen} from '@testing-library/react';
@@ -7,10 +7,10 @@ import {IntlProvider} from 'react-intl';
 import {Provider} from 'react-redux';
 import {BrowserRouter as Router} from 'react-router-dom';
 
-import type {Installation} from '@mattermost/types/cloud';
-import type {AllowedIPRange, FetchIPResponse} from '@mattermost/types/config';
+import type {Installation} from '@2chats/types/cloud';
+import type {AllowedIPRange, FetchIPResponse} from '@2chats/types/config';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import configureStore from 'store';
 
@@ -18,7 +18,7 @@ import ModalController from 'components/modal_controller';
 
 import IPFiltering from './index';
 
-jest.mock('mattermost-redux/client');
+jest.mock('2chats-redux/client');
 
 describe('IPFiltering', () => {
     const ipFilters = [

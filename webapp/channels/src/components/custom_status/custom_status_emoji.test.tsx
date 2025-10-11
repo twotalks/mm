@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
@@ -11,7 +11,7 @@ import mockStore from 'tests/test_store';
 
 import CustomStatusEmoji from './custom_status_emoji';
 
-jest.mock('mattermost-redux/selectors/entities/timezone');
+jest.mock('2chats-redux/selectors/entities/timezone');
 jest.mock('selectors/views/custom_status');
 
 describe('components/custom_status/custom_status_emoji', () => {

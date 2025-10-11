@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React, {useState, useMemo, useCallback} from 'react';
 import {useIntl} from 'react-intl';
 
-import {CheckIcon, ChevronDownIcon} from '@mattermost/compass-icons/components';
-import type {PropertyFieldOption} from '@mattermost/types/properties';
+import {CheckIcon, ChevronDownIcon} from '@2chats/compass-icons/components';
+import type {PropertyFieldOption} from '@2chats/types/properties';
 
 import * as Menu from 'components/menu';
 

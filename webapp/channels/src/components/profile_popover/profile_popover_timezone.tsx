@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {DateTime, Duration} from 'luxon';
 import React from 'react';
 import {useIntl} from 'react-intl';
 
-import type {UserTimezone} from '@mattermost/types/users';
+import type {UserTimezone} from '@2chats/types/users';
 
-import {getUserCurrentTimezone} from 'mattermost-redux/utils/timezone_utils';
+import {getUserCurrentTimezone} from '2chats-redux/utils/timezone_utils';
 
 import Timestamp from 'components/timestamp';
 

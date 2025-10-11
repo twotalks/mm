@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {getPostsByIdsBatched} from 'mattermost-redux/actions/posts';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
+import {getPostsByIdsBatched} from '2chats-redux/actions/posts';
+import {getPost} from '2chats-redux/selectors/entities/posts';
 
 import {makeUseEntity} from './useEntity';
 

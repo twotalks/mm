@@ -1,34 +1,34 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {LogFilter} from '@mattermost/types/admin';
+import type {LogFilter} from '@2chats/types/admin';
 import type {
     Channel,
     ChannelSearchOpts,
-} from '@mattermost/types/channels';
-import type {Compliance} from '@mattermost/types/compliance';
-import type {AdminConfig, AllowedIPRange, LdapSettings} from '@mattermost/types/config';
+} from '@2chats/types/channels';
+import type {Compliance} from '@2chats/types/compliance';
+import type {AdminConfig, AllowedIPRange, LdapSettings} from '@2chats/types/config';
 import type {
     CreateDataRetentionCustomPolicy,
     DataRetentionCustomPolicies,
     GetDataRetentionCustomPoliciesRequest,
     PatchDataRetentionCustomPolicy,
-} from '@mattermost/types/data_retention';
-import type {ServerError} from '@mattermost/types/errors';
-import type {GroupSearchOpts} from '@mattermost/types/groups';
-import type {CompleteOnboardingRequest} from '@mattermost/types/setup';
+} from '@2chats/types/data_retention';
+import type {ServerError} from '@2chats/types/errors';
+import type {GroupSearchOpts} from '@2chats/types/groups';
+import type {CompleteOnboardingRequest} from '@2chats/types/setup';
 import type {
     Team,
     TeamSearchOpts,
-} from '@mattermost/types/teams';
-import type {DeepPartial} from '@mattermost/types/utilities';
+} from '@2chats/types/teams';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {AdminTypes} from 'mattermost-redux/action_types';
-import {getServerLimits} from 'mattermost-redux/actions/limits';
-import {Client4} from 'mattermost-redux/client';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {AdminTypes} from '2chats-redux/action_types';
+import {getServerLimits} from '2chats-redux/actions/limits';
+import {Client4} from '2chats-redux/client';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {logError} from './errors';
 import {bindClientFunc, forceLogoutIfNecessary} from './helpers';
@@ -274,7 +274,7 @@ export function linkLdapGroup(key: string): ActionFuncAsync {
             data: {
                 primary_key: key,
                 name: data.display_name,
-                mattermost_group_id: data.id,
+                2chats_group_id: data.id,
                 has_syncables: false,
             },
         });

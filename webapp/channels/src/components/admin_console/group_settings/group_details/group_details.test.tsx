@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {ChannelWithTeamData} from '@mattermost/types/channels';
-import type {Group, GroupChannel, GroupTeam} from '@mattermost/types/groups';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {ChannelWithTeamData} from '@2chats/types/channels';
+import type {Group, GroupChannel, GroupTeam} from '@2chats/types/groups';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
 import GroupDetails from 'components/admin_console/group_settings/group_details/group_details';
 

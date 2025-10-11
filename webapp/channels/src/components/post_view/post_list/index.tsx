@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {markChannelAsRead} from 'mattermost-redux/actions/channels';
-import {RequestStatus} from 'mattermost-redux/constants';
-import {getRecentPostsChunkInChannel, makeGetPostsChunkAroundPost, getUnreadPostsChunk, getPost, isPostsChunkIncludingUnreadsPosts, getLimitedViews} from 'mattermost-redux/selectors/entities/posts';
-import {memoizeResult} from 'mattermost-redux/utils/helpers';
-import {makePreparePostIdsForPostList} from 'mattermost-redux/utils/post_list';
+import {markChannelAsRead} from '2chats-redux/actions/channels';
+import {RequestStatus} from '2chats-redux/constants';
+import {getRecentPostsChunkInChannel, makeGetPostsChunkAroundPost, getUnreadPostsChunk, getPost, isPostsChunkIncludingUnreadsPosts, getLimitedViews} from '2chats-redux/selectors/entities/posts';
+import {memoizeResult} from '2chats-redux/utils/helpers';
+import {makePreparePostIdsForPostList} from '2chats-redux/utils/post_list';
 
 import {updateNewMessagesAtInChannel} from 'actions/global_actions';
 import {

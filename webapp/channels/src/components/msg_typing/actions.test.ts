@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {getMissingProfilesByIds, getStatusesByIds} from 'mattermost-redux/actions/users';
-import {General, WebsocketEvents} from 'mattermost-redux/constants';
+import {getMissingProfilesByIds, getStatusesByIds} from '2chats-redux/actions/users';
+import {General, WebsocketEvents} from '2chats-redux/constants';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import configureStore from 'tests/test_store';
 
 import {userStartedTyping} from './actions';
 
-jest.mock('mattermost-redux/actions/users', () => ({
+jest.mock('2chats-redux/actions/users', () => ({
     getMissingProfilesByIds: jest.fn(() => ({type: 'GET_MISSING_PROFILES_BY_IDS'})),
     getStatusesByIds: jest.fn(() => ({type: 'GET_STATUSES_BY_IDS'})),
 }));

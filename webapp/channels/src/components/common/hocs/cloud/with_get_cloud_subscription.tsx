@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEmpty from 'lodash/isEmpty';
 import React from 'react';
 import type {ComponentType} from 'react';
 
-import type {Subscription} from '@mattermost/types/cloud';
+import type {Subscription} from '@2chats/types/cloud';
 
 interface Actions {
     getCloudSubscription?: () => void;

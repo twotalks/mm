@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage, FormattedMessage} from 'react-intl';
 
-import type {GroupSearchOpts, MixedUnlinkedGroupRedux} from '@mattermost/types/groups';
+import type {GroupSearchOpts, MixedUnlinkedGroupRedux} from '@2chats/types/groups';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import GroupRow from 'components/admin_console/group_settings/group_row';
 import LocalizedPlaceholderInput from 'components/localized_placeholder_input';
@@ -122,7 +122,7 @@ export default class GroupsList extends React.PureComponent<Props, State> {
 
     public linkSelectedGroups() {
         for (const group of this.props.groups) {
-            if (this.state.checked[group.primary_key] && !group.mattermost_group_id) {
+            if (this.state.checked[group.primary_key] && !group.2chats_group_id) {
                 this.props.actions.link(group.primary_key);
             }
         }
@@ -130,7 +130,7 @@ export default class GroupsList extends React.PureComponent<Props, State> {
 
     public unlinkSelectedGroups() {
         for (const group of this.props.groups) {
-            if (this.state.checked[group.primary_key] && group.mattermost_group_id) {
+            if (this.state.checked[group.primary_key] && group.2chats_group_id) {
                 this.props.actions.unlink(group.primary_key);
             }
         }
@@ -140,7 +140,7 @@ export default class GroupsList extends React.PureComponent<Props, State> {
         let hasSelectedLinked = false;
         for (const group of this.props.groups) {
             if (this.state.checked[group.primary_key]) {
-                if (!group.mattermost_group_id) {
+                if (!group.2chats_group_id) {
                     return 'link';
                 }
                 hasSelectedLinked = true;
@@ -217,7 +217,7 @@ export default class GroupsList extends React.PureComponent<Props, State> {
                     <div className='group-description'>
                         <FormattedMessage
                             id='admin.group_settings.groups_list.mappingHeader'
-                            defaultMessage='Mattermost Linking'
+                            defaultMessage='2CHATS Linking'
                         />
                     </div>
                     <div className='group-actions'/>
@@ -260,7 +260,7 @@ export default class GroupsList extends React.PureComponent<Props, State> {
                     key={item.primary_key}
                     primary_key={item.primary_key}
                     name={item.name}
-                    mattermost_group_id={item.mattermost_group_id}
+                    2chats_group_id={item.2chats_group_id}
                     has_syncables={item.has_syncables}
                     failed={item.failed}
                     checked={Boolean(this.state.checked[item.primary_key])}

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Group} from '@mattermost/types/groups';
+import type {Group} from '@2chats/types/groups';
 
-import {GroupTypes} from 'mattermost-redux/action_types';
-import reducer from 'mattermost-redux/reducers/entities/groups';
+import {GroupTypes} from '2chats-redux/action_types';
+import reducer from '2chats-redux/reducers/entities/groups';
 
 describe('reducers/entities/groups', () => {
     describe('syncables', () => {

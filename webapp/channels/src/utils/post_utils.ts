@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useMemo} from 'react';
@@ -6,33 +6,33 @@ import {useIntl} from 'react-intl';
 import type {IntlShape} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {ClientConfig, ClientLicense} from '@mattermost/types/config';
-import type {ServerError} from '@mattermost/types/errors';
-import type {Group} from '@mattermost/types/groups';
-import {isMessageAttachmentArray} from '@mattermost/types/message_attachments';
-import type {Post, PostPriorityMetadata} from '@mattermost/types/posts';
-import {PostPriority} from '@mattermost/types/posts';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel} from '@2chats/types/channels';
+import type {ClientConfig, ClientLicense} from '@2chats/types/config';
+import type {ServerError} from '@2chats/types/errors';
+import type {Group} from '@2chats/types/groups';
+import {isMessageAttachmentArray} from '@2chats/types/message_attachments';
+import type {Post, PostPriorityMetadata} from '@2chats/types/posts';
+import {PostPriority} from '@2chats/types/posts';
+import type {Reaction} from '@2chats/types/reactions';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Client4} from 'mattermost-redux/client';
-import {Permissions, Posts} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getAllGroupsForReferenceByName} from 'mattermost-redux/selectors/entities/groups';
-import {isPostFlagged, makeGetReactionsForPost} from 'mattermost-redux/selectors/entities/posts';
-import {getTeammateNameDisplaySetting, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId, getTeam} from 'mattermost-redux/selectors/entities/teams';
-import {makeGetDisplayName, getCurrentUserId, getUser, getUsersByUsername} from 'mattermost-redux/selectors/entities/users';
-import type {UserMentionKey} from 'mattermost-redux/selectors/entities/users';
-import {getUserIdFromChannelName} from 'mattermost-redux/utils/channel_utils';
-import {memoizeResult} from 'mattermost-redux/utils/helpers';
-import * as PostListUtils from 'mattermost-redux/utils/post_list';
-import {canEditPost as canEditPostRedux} from 'mattermost-redux/utils/post_utils';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {Client4} from '2chats-redux/client';
+import {Permissions, Posts} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getAllGroupsForReferenceByName} from '2chats-redux/selectors/entities/groups';
+import {isPostFlagged, makeGetReactionsForPost} from '2chats-redux/selectors/entities/posts';
+import {getTeammateNameDisplaySetting, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId, getTeam} from '2chats-redux/selectors/entities/teams';
+import {makeGetDisplayName, getCurrentUserId, getUser, getUsersByUsername} from '2chats-redux/selectors/entities/users';
+import type {UserMentionKey} from '2chats-redux/selectors/entities/users';
+import {getUserIdFromChannelName} from '2chats-redux/utils/channel_utils';
+import {memoizeResult} from '2chats-redux/utils/helpers';
+import * as PostListUtils from '2chats-redux/utils/post_list';
+import {canEditPost as canEditPostRedux} from '2chats-redux/utils/post_utils';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import {getEmojiMap} from 'selectors/emojis';
 import {getIsMobileView} from 'selectors/views/browser';
@@ -363,7 +363,7 @@ export function isIdNotPost(postId: string): boolean {
 }
 
 // getOldestPostId returns the oldest valid post ID in the given list of post IDs. This function is copied from
-// mattermost-redux, except it also includes additional special IDs that are only used in the web app.
+// 2chats-redux, except it also includes additional special IDs that are only used in the web app.
 export function getOldestPostId(postIds: string[]): string {
     for (let i = postIds.length - 1; i >= 0; i--) {
         const item = postIds[i];
@@ -411,7 +411,7 @@ export function getPreviousPostId(postIds: string[], startIndex: number): string
 }
 
 // getLatestPostId returns the most recent valid post ID in the given list of post IDs. This function is copied from
-// mattermost-redux, except it also includes additional special IDs that are only used in the web app.
+// 2chats-redux, except it also includes additional special IDs that are only used in the web app.
 export function getLatestPostId(postIds: string[]): string {
     for (let i = 0; i < postIds.length; i++) {
         const item = postIds[i];

@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useRef, useEffect} from 'react';
 import {FormattedMessage, defineMessages, injectIntl, type WrappedComponentProps} from 'react-intl';
 
-import {ArchiveOutlineIcon, GlobeIcon, LockOutlineIcon} from '@mattermost/compass-icons/components';
-import type {Channel} from '@mattermost/types/channels';
-import type {Team} from '@mattermost/types/teams';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import {ArchiveOutlineIcon, GlobeIcon, LockOutlineIcon} from '@2chats/compass-icons/components';
+import type {Channel} from '@2chats/types/channels';
+import type {Team} from '@2chats/types/teams';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import {isPrivateChannel} from 'mattermost-redux/utils/channel_utils';
+import {isPrivateChannel} from '2chats-redux/utils/channel_utils';
 
 import MagnifyingGlassSVG from 'components/common/svg_images_components/magnifying_glass_svg';
 import LoadingScreen from 'components/loading_screen';

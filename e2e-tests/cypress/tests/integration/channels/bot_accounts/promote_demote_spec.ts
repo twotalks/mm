@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -10,7 +10,7 @@
 // Stage: @prod
 // Group: @channels @bot_accounts
 
-import {Team} from '@mattermost/types/teams';
+import {Team} from '@2chats/types/teams';
 
 import {createBotPatch} from '../../../support/api/bots';
 
@@ -20,7 +20,7 @@ describe('Managing bots in Teams and Channels', () => {
     before(() => {
         cy.apiUpdateConfig({
             TeamSettings: {
-                RestrictCreationToDomains: 'sample.mattermost.com',
+                RestrictCreationToDomains: 'sample.2chats.com',
             },
         });
         cy.apiInitSetup({loginAfter: true}).then((out) => {

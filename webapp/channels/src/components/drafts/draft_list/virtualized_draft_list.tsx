@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -8,7 +8,7 @@ import React, {useMemo, useRef, useCallback, useEffect, memo} from 'react';
 import AutoSizer from 'react-virtualized-auto-sizer';
 import {VariableSizeList} from 'react-window';
 
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
 import type {Draft} from 'selectors/drafts';
 

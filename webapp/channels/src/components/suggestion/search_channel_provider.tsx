@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {defineMessage} from 'react-intl';
 
-import type {ServerError} from '@mattermost/types/errors';
+import type {ServerError} from '@2chats/types/errors';
 
-import {General} from 'mattermost-redux/constants';
-import {getChannelNameForSearchShortcut} from 'mattermost-redux/selectors/entities/channels';
-import {isDirectChannel, isGroupChannel, sortChannelsByTypeListAndDisplayName} from 'mattermost-redux/utils/channel_utils';
+import {General} from '2chats-redux/constants';
+import {getChannelNameForSearchShortcut} from '2chats-redux/selectors/entities/channels';
+import {isDirectChannel, isGroupChannel, sortChannelsByTypeListAndDisplayName} from '2chats-redux/utils/channel_utils';
 
 import {loadProfilesForGroupChannels} from 'actions/user_actions';
 import {getCurrentLocale} from 'selectors/i18n';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Channel, ChannelType} from './channels';
@@ -224,7 +224,7 @@ export type PostInfo = {
     has_joined_team: boolean;
 }
 
-export type NotificationStatus = 'error' | 'not_sent' | 'unsupported' | 'success';
+export type NotificationStatus = 'error' | 'not_sent' | '' | 'success';
 export type NotificationResult = {
     status: NotificationStatus;
     reason?: string;

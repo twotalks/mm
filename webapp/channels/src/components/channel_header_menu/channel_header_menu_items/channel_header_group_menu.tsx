@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ReactNode} from 'react';
@@ -8,12 +8,12 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {
     ChevronRightIcon,
     CogOutlineIcon,
-} from '@mattermost/compass-icons/components';
-import type {Channel} from '@mattermost/types/channels';
-import type {UserProfile} from '@mattermost/types/users';
+} from '@2chats/compass-icons/components';
+import type {Channel} from '@2chats/types/channels';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Permissions} from 'mattermost-redux/constants';
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+import {Permissions} from '2chats-redux/constants';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 import ChannelMoveToSubMenu from 'components/channel_move_to_sub_menu';
 import * as Menu from 'components/menu';

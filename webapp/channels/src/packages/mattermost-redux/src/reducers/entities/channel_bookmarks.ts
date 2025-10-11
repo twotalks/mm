@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {ChannelBookmark, ChannelBookmarksState} from '@mattermost/types/channel_bookmarks';
-import type {Channel} from '@mattermost/types/channels';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {ChannelBookmark, ChannelBookmarksState} from '@2chats/types/channel_bookmarks';
+import type {Channel} from '@2chats/types/channels';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {ChannelBookmarkTypes, UserTypes, ChannelTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {ChannelBookmarkTypes, UserTypes, ChannelTypes} from '2chats-redux/action_types';
 
 const toNewObj = <T extends {id: string}>(current: IDMappedObjects<T>, arr: T[]) => {
     return arr.reduce((acc, x) => {

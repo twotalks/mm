@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 
-import type {AutocompleteSuggestion} from '@mattermost/types/integrations';
+import type {AutocompleteSuggestion} from '@2chats/types/integrations';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import CommandProvider, {commandsGroup, CommandSuggestion} from './command_provider';
 

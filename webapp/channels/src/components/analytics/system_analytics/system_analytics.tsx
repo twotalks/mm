@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
-import type {AnalyticsRow, PluginAnalyticsRow, IndexedPluginAnalyticsRow, AnalyticsState} from '@mattermost/types/admin';
-import {AnalyticsVisualizationType} from '@mattermost/types/admin';
-import type {ClientLicense} from '@mattermost/types/config';
+import type {AnalyticsRow, PluginAnalyticsRow, IndexedPluginAnalyticsRow, AnalyticsState} from '@2chats/types/admin';
+import {AnalyticsVisualizationType} from '@2chats/types/admin';
+import type {ClientLicense} from '@2chats/types/config';
 
-import {getFormattedFileSize} from 'mattermost-redux/utils/file_utils';
+import {getFormattedFileSize} from '2chats-redux/utils/file_utils';
 
 import * as AdminActions from 'actions/admin_actions.jsx';
 
@@ -179,7 +179,7 @@ export default class SystemAnalytics extends React.PureComponent<Props, State> {
                             values={{
                                 link: (msg: React.ReactNode) => (
                                     <ExternalLink
-                                        href='https://docs.mattermost.com/administration/statistics.html'
+                                        href='https://docs.2chats.com/administration/statistics.html'
                                         location='system_analytics'
                                     >
                                         {msg}

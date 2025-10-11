@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import {ContentFlaggingStatus} from '@mattermost/types/content_flagging';
-import type {Post} from '@mattermost/types/posts';
-import type {NameMappedPropertyFields, PropertyValue} from '@mattermost/types/properties';
+import {ContentFlaggingStatus} from '@2chats/types/content_flagging';
+import type {Post} from '@2chats/types/posts';
+import type {NameMappedPropertyFields, PropertyValue} from '@2chats/types/properties';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import AtMention from 'components/at_mention';
 import {useChannel} from 'components/common/hooks/useChannel';

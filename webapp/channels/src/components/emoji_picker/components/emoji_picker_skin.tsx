@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,8 +7,8 @@ import {FormattedMessage, defineMessage, injectIntl} from 'react-intl';
 import type {IntlShape, MessageDescriptor} from 'react-intl';
 import {CSSTransition} from 'react-transition-group';
 
-import {CloseIcon} from '@mattermost/compass-icons/components';
-import type {SystemEmoji} from '@mattermost/types/emojis';
+import {CloseIcon} from '@2chats/compass-icons/components';
+import type {SystemEmoji} from '@2chats/types/emojis';
 
 import WithTooltip from 'components/with_tooltip';
 

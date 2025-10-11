@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -11,7 +11,7 @@ import type {InputActionMeta, SelectInstance, MultiValue, GroupBase, MultiValueR
 import AsyncSelect from 'react-select/async';
 import type {SelectComponents} from 'react-select/dist/declarations/src/components';
 
-import type {Channel} from '@mattermost/types/channels';
+import type {Channel} from '@2chats/types/channels';
 
 import FormattedMarkdownMessage from 'components/formatted_markdown_message';
 import CloseCircleSolidIcon from 'components/widgets/icons/close_circle_solid_icon';

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {IncomingWebhook, IncomingWebhooksWithCount, OutgoingWebhook, Command, OAuthApp, OutgoingOAuthConnection, DialogSubmission, SubmitDialogResponse} from '@mattermost/types/integrations';
+import type {IncomingWebhook, IncomingWebhooksWithCount, OutgoingWebhook, Command, OAuthApp, OutgoingOAuthConnection, DialogSubmission, SubmitDialogResponse} from '@2chats/types/integrations';
 
-import * as IntegrationActions from 'mattermost-redux/actions/integrations';
-import {getProfilesByIds} from 'mattermost-redux/actions/users';
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
-import {getDialogArguments} from 'mattermost-redux/selectors/entities/integrations';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId, getUser} from 'mattermost-redux/selectors/entities/users';
+import * as IntegrationActions from '2chats-redux/actions/integrations';
+import {getProfilesByIds} from '2chats-redux/actions/users';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
+import {getDialogArguments} from '2chats-redux/selectors/entities/integrations';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId, getUser} from '2chats-redux/selectors/entities/users';
 
 import type {ActionFuncAsync} from 'types/store';
 

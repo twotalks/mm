@@ -85,7 +85,7 @@
   },
   {
     "id": "api.admin.test_email.body",
-    "translation": "Здається, що ваша електронна пошта Mattermost встановлена вірно!"
+    "translation": "Здається, що ваша електронна пошта 2CHATS встановлена вірно!"
   },
   {
     "id": "api.admin.test_email.missing_server",
@@ -97,7 +97,7 @@
   },
   {
     "id": "api.admin.test_email.subject",
-    "translation": "Mattermost - Тестування налаштувань електронної пошти"
+    "translation": "2CHATS - Тестування налаштувань електронної пошти"
   },
   {
     "id": "api.admin.test_s3.missing_s3_bucket",
@@ -341,7 +341,7 @@
   },
   {
     "id": "api.command.invite_people.desc",
-    "translation": "Надішліть запрошення на електронну пошту своїй команді Mattermost"
+    "translation": "Надішліть запрошення на електронну пошту своїй команді 2CHATS"
   },
   {
     "id": "api.command.invite_people.email_invitations_off",
@@ -617,7 +617,7 @@
   },
   {
     "id": "api.command_help.desc",
-    "translation": "Показати повідомлення довідки Mattermost"
+    "translation": "Показати повідомлення довідки 2CHATS"
   },
   {
     "id": "api.command_help.name",
@@ -629,7 +629,7 @@
   },
   {
     "id": "api.command_invite.channel.error",
-    "translation": "Не вдалося знайти канал {{.Channel}}. Будь ласка, використовуйте [назву каналу](https://docs.mattermost.com/messaging/managing-channels.html#naming-a-channel) для ідентифікації каналів."
+    "translation": "Не вдалося знайти канал {{.Channel}}. Будь ласка, використовуйте [назву каналу](https://docs.2chats.com/messaging/managing-channels.html#naming-a-channel) для ідентифікації каналів."
   },
   {
     "id": "api.command_invite.desc",
@@ -665,7 +665,7 @@
   },
   {
     "id": "api.command_invite.private_channel.app_error",
-    "translation": "Не вдалося знайти канал {{.Channel}}. Будь ласка, використовуйте [управління каналом](https://docs.mattermost.com/messaging/managing-channels.html#naming-a-channel) для ідентифікації каналів."
+    "translation": "Не вдалося знайти канал {{.Channel}}. Будь ласка, використовуйте [управління каналом](https://docs.2chats.com/messaging/managing-channels.html#naming-a-channel) для ідентифікації каналів."
   },
   {
     "id": "api.command_invite.success",
@@ -725,7 +725,7 @@
   },
   {
     "id": "api.command_logout.desc",
-    "translation": "Вихід з Mattermost"
+    "translation": "Вихід з 2CHATS"
   },
   {
     "id": "api.command_logout.name",
@@ -777,7 +777,7 @@
   },
   {
     "id": "api.command_mute.error",
-    "translation": "Канал {{.Channel}} не знайдено. Зверніть, будь ласка, увагу, що для ідентифікації каналів слід використовувати [ідентифікатор каналу](https://docs.mattermost.com/messaging/managing-channels.html#naming-a-channel)."
+    "translation": "Канал {{.Channel}} не знайдено. Зверніть, будь ласка, увагу, що для ідентифікації каналів слід використовувати [ідентифікатор каналу](https://docs.2chats.com/messaging/managing-channels.html#naming-a-channel)."
   },
   {
     "id": "api.command_mute.hint",
@@ -789,7 +789,7 @@
   },
   {
     "id": "api.command_mute.no_channel.error",
-    "translation": "Не вдалося знайти вказаний канал. Будь ласка, використовуйте [гештег каналу](https://docs.mattermost.com/messaging/managing-channels.html#naming-a-channel) для ідентифікаціі каналів."
+    "translation": "Не вдалося знайти вказаний канал. Будь ласка, використовуйте [гештег каналу](https://docs.2chats.com/messaging/managing-channels.html#naming-a-channel) для ідентифікаціі каналів."
   },
   {
     "id": "api.command_mute.not_member.error",
@@ -1513,7 +1513,7 @@
   },
   {
     "id": "api.slackimport.slack_add_channels.merge",
-    "translation": "Канал Slack {{.DisplayName}} вже існує як активний канал Mattermost. Обидва канали об'єднано.\n"
+    "translation": "Канал Slack {{.DisplayName}} вже існує як активний канал 2CHATS. Обидва канали об'єднано.\n"
   },
   {
     "id": "api.slackimport.slack_add_users.created",
@@ -1525,11 +1525,11 @@
   },
   {
     "id": "api.slackimport.slack_add_users.merge_existing",
-    "translation": "Користувача Slack об'єднано з існуючим користувачем Mattermost з однаковими електронними адресами {{.Email}} та іменем користувача {{.Username}}.\n"
+    "translation": "Користувача Slack об'єднано з існуючим користувачем 2CHATS з однаковими електронними адресами {{.Email}} та іменем користувача {{.Username}}.\n"
   },
   {
     "id": "api.slackimport.slack_add_users.merge_existing_failed",
-    "translation": "Користувач Slack об'єднаний з існуючим користувачем Mattermost з відповідною електронною поштою {{.Email}} та ім'ям користувача {{.Username}}, але не вдалося додати користувача до їхньої команди.\n"
+    "translation": "Користувач Slack об'єднаний з існуючим користувачем 2CHATS з відповідною електронною поштою {{.Email}} та ім'ям користувача {{.Username}}, але не вдалося додати користувача до їхньої команди.\n"
   },
   {
     "id": "api.slackimport.slack_add_users.missing_email_address",
@@ -1541,7 +1541,7 @@
   },
   {
     "id": "api.slackimport.slack_import.log",
-    "translation": "Лог імпорту Mattermost Slack\n"
+    "translation": "Лог імпорту 2CHATS Slack\n"
   },
   {
     "id": "api.slackimport.slack_import.note1",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "api.templates.post_body.button",
-    "translation": "Відповісти в Mattermost"
+    "translation": "Відповісти в 2CHATS"
   },
   {
     "id": "api.templates.reset_body.button",
@@ -1909,7 +1909,7 @@
   },
   {
     "id": "api.templates.verify_body.info",
-    "translation": "Ця електронна адреса була використана для створення облікового запису на Mattermost."
+    "translation": "Ця електронна адреса була використана для створення облікового запису на 2CHATS."
   },
   {
     "id": "api.templates.verify_body.title",
@@ -1929,7 +1929,7 @@
   },
   {
     "id": "api.templates.welcome_body.info",
-    "translation": "Ця електронна адреса була використана для створення облікового запису на Mattermost."
+    "translation": "Ця електронна адреса була використана для створення облікового запису на 2CHATS."
   },
   {
     "id": "api.templates.welcome_body.title",
@@ -3073,7 +3073,7 @@
   },
   {
     "id": "ent.elasticsearch.test_config.license.error",
-    "translation": "Ваша ліцензія Mattermost не підтримує індексований пошук."
+    "translation": "Ваша ліцензія 2CHATS не підтримує індексований пошук."
   },
   {
     "id": "ent.elasticsearch.test_config.reenter_password",
@@ -3117,7 +3117,7 @@
   },
   {
     "id": "ent.ldap.do_login.user_filtered.app_error",
-    "translation": "Ваш обліковий запис AD/LDAP не має дозволу на використання цього сервера Mattermost. Попросіть вашого системного адміністратора перевірити фільтр користувачів AD/LDAP."
+    "translation": "Ваш обліковий запис AD/LDAP не має дозволу на використання цього сервера 2CHATS. Попросіть вашого системного адміністратора перевірити фільтр користувачів AD/LDAP."
   },
   {
     "id": "ent.ldap.do_login.user_not_registered.app_error",
@@ -3137,7 +3137,7 @@
   },
   {
     "id": "ent.ldap.syncronize.search_failure.app_error",
-    "translation": "Не вдалося здійснити пошук користувачів в AD/LDAP. Перевірте, чи може сервер Mattermost підключитися до вашого сервера AD/LDAP, і повторіть спробу."
+    "translation": "Не вдалося здійснити пошук користувачів в AD/LDAP. Перевірте, чи може сервер 2CHATS підключитися до вашого сервера AD/LDAP, і повторіть спробу."
   },
   {
     "id": "ent.ldap.validate_filter.app_error",
@@ -3181,7 +3181,7 @@
   },
   {
     "id": "ent.migration.migratetosaml.username_already_used_by_other_user",
-    "translation": "Ім'я користувача вже використовується іншим користувачем Mattermost."
+    "translation": "Ім'я користувача вже використовується іншим користувачем 2CHATS."
   },
   {
     "id": "ent.saml.attribute.app_error",
@@ -3264,8 +3264,8 @@
     "translation": "Не вдалось отримати канали."
   },
   {
-    "id": "mattermost.bulletin.subject",
-    "translation": "Бюлетень безпеки Mattermost"
+    "id": "2chats.bulletin.subject",
+    "translation": "Бюлетень безпеки 2CHATS"
   },
   {
     "id": "mfa.activate.bad_token.app_error",
@@ -4405,7 +4405,7 @@
   },
   {
     "id": "oauth.gitlab.tos.error",
-    "translation": "Умови використання GitLab оновилися. Будь ласка, перейдіть за посиланням {{.URL}}, щоб прийняти їх, а потім спробуйте увійти до Mattermost ще раз."
+    "translation": "Умови використання GitLab оновилися. Будь ласка, перейдіть за посиланням {{.URL}}, щоб прийняти їх, а потім спробуйте увійти до 2CHATS ще раз."
   },
   {
     "id": "plugin.api.update_user_status.bad_status",
@@ -4569,11 +4569,11 @@
   },
   {
     "id": "web.error.unsupported_browser.no_longer_support_version",
-    "translation": "Ця версія вашого браузера більше не підтримується Mattermost"
+    "translation": "Ця версія вашого браузера більше не підтримується 2CHATS"
   },
   {
     "id": "web.error.unsupported_browser.no_longer_support",
-    "translation": "Цей браузер більше не підтримується Mattermost"
+    "translation": "Цей браузер більше не підтримується 2CHATS"
   },
   {
     "id": "web.error.unsupported_browser.min_os_version.windows",
@@ -4617,7 +4617,7 @@
   },
   {
     "id": "web.error.unsupported_browser.download_app_or_upgrade_browser",
-    "translation": "Завантажте додаток Mattermost або використовуйте підтримуваний браузер для кращого досвіду."
+    "translation": "Завантажте додаток 2CHATS або використовуйте підтримуваний браузер для кращого досвіду."
   },
   {
     "id": "web.error.unsupported_browser.download",
@@ -4789,7 +4789,7 @@
   },
   {
     "id": "ent.ldap.syncronize.search_failure_size_exceeded.app_error",
-    "translation": "Розмір перевищено. Спробуйте збільшити налаштування максимальної кількості елементів на сторінці. Для отримання додаткової інформації відвідайте https://docs.mattermost.com/onboard/ad-ldap.html#i-see-the-log-error-ldap-result-code-4-size-limit-exceeded."
+    "translation": "Розмір перевищено. Спробуйте збільшити налаштування максимальної кількості елементів на сторінці. Для отримання додаткової інформації відвідайте https://docs.2chats.com/onboard/ad-ldap.html#i-see-the-log-error-ldap-result-code-4-size-limit-exceeded."
   },
   {
     "id": "ent.id_loaded.license_disable.app_error",
@@ -5145,7 +5145,7 @@
   },
   {
     "id": "app.bot.get_disable_bot_sysadmin_message",
-    "translation": "{{if .disableBotsSetting}}{{if .printAllBots}}{{.UserName}} був деактивований. Вони керували наступними бот-акаунтами, які тепер вимкнені.\n\n{{.BotNames}}{{else}}{{.UserName}} був деактивований. Вони керували {{.NumBots}} бот-акаунтами, які тепер були вимкнені, включаючи наступні:\n\n{{.BotNames}}{{end}} Ви можете взяти на себе керування кожним ботом, увімкнувши його в розділі **Інтеграції > Бот-акаунти** та створивши нові токени для бота.\n\nДля додаткової інформації ознайомтесь з нашою [документацією](https://docs.mattermost.com/developer/bot-accounts.html#what-happens-when-a-user-who-owns-bot-accounts-is-disabled).{{else}}{{if .printAllBots}}{{.UserName}} був деактивований. Вони керували наступними бот-акаунтами, які все ще увімкнені.\n\n{{.BotNames}}\n{{else}}{{.UserName}} був деактивований. Вони керували {{.NumBots}} бот-акаунтами, які все ще увімкнені, включаючи наступні:\n\n{{.BotNames}}{{end}} Ми рішуче рекомендуємо взяти на себе керування кожним ботом, повторно увімкнувши його в розділі **Інтеграції > Бот-акаунти** та створивши нові токени для бота.\n\nДля додаткової інформації ознайомтесь з нашою [документацією](https://docs.mattermost.com/developer/bot-accounts.html#what-happens-when-a-user-who-owns-bot-accounts-is-disabled).\n\nЯкщо ви хочете, щоб бот-акаунти вимикалися автоматично після деактивації власника, встановіть опцію \"Вимикати бот-акаунти після деактивації власника\" в **Системній консолі > Інтеграції > Бот-акаунти** на значення \"так\".{{end}}"
+    "translation": "{{if .disableBotsSetting}}{{if .printAllBots}}{{.UserName}} був деактивований. Вони керували наступними бот-акаунтами, які тепер вимкнені.\n\n{{.BotNames}}{{else}}{{.UserName}} був деактивований. Вони керували {{.NumBots}} бот-акаунтами, які тепер були вимкнені, включаючи наступні:\n\n{{.BotNames}}{{end}} Ви можете взяти на себе керування кожним ботом, увімкнувши його в розділі **Інтеграції > Бот-акаунти** та створивши нові токени для бота.\n\nДля додаткової інформації ознайомтесь з нашою [документацією](https://docs.2chats.com/developer/bot-accounts.html#what-happens-when-a-user-who-owns-bot-accounts-is-disabled).{{else}}{{if .printAllBots}}{{.UserName}} був деактивований. Вони керували наступними бот-акаунтами, які все ще увімкнені.\n\n{{.BotNames}}\n{{else}}{{.UserName}} був деактивований. Вони керували {{.NumBots}} бот-акаунтами, які все ще увімкнені, включаючи наступні:\n\n{{.BotNames}}{{end}} Ми рішуче рекомендуємо взяти на себе керування кожним ботом, повторно увімкнувши його в розділі **Інтеграції > Бот-акаунти** та створивши нові токени для бота.\n\nДля додаткової інформації ознайомтесь з нашою [документацією](https://docs.2chats.com/developer/bot-accounts.html#what-happens-when-a-user-who-owns-bot-accounts-is-disabled).\n\nЯкщо ви хочете, щоб бот-акаунти вимикалися автоматично після деактивації власника, встановіть опцію \"Вимикати бот-акаунти після деактивації власника\" в **Системній консолі > Інтеграції > Бот-акаунти** на значення \"так\".{{end}}"
   },
   {
     "id": "app.bot.createbot.internal_error",
@@ -5237,7 +5237,7 @@
   },
   {
     "id": "api.templates.remove_expired_license.subject",
-    "translation": "Ліцензію Mattermost Enterprise вимкнено."
+    "translation": "Ліцензію 2CHATS Enterprise вимкнено."
   },
   {
     "id": "api.templates.remove_expired_license.body.title",
@@ -5457,7 +5457,7 @@
   },
   {
     "id": "api.bot.teams_channels.add_message_mobile",
-    "translation": "Будь ласка, додайте мене до команд і каналів, в яких ви хочете, щоб я взаємодіяв. Для цього скористайтеся браузером або програмою Mattermost на комп'ютері."
+    "translation": "Будь ласка, додайте мене до команд і каналів, в яких ви хочете, щоб я взаємодіяв. Для цього скористайтеся браузером або програмою 2CHATS на комп'ютері."
   },
   {
     "id": "api.bot.create_disabled",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "api.command_remote.desc",
-    "translation": "Створіть безпечні з'єднання для зв'язку між екземплярами Mattermost."
+    "translation": "Створіть безпечні з'єднання для зв'язку між екземплярами 2CHATS."
   },
   {
     "id": "api.command_remote.decode_invitation.error",
@@ -6529,7 +6529,7 @@
   },
   {
     "id": "api.command_remote.accept.help",
-    "translation": "Прийняти запрошення від зовнішнього екземпляра Mattermost"
+    "translation": "Прийняти запрошення від зовнішнього екземпляра 2CHATS"
   },
   {
     "id": "api.command_marketplace.unsupported.app_error",
@@ -6545,7 +6545,7 @@
   },
   {
     "id": "api.command_help.success",
-    "translation": "Mattermost – це платформа з відкритим вихідним кодом для безпечного спілкування, співробітництва та організації роботи між командами з використанням різноманітних інструментів.\nMattermost складається з трьох ключових інструментів:\n\n**Channels** - залишайтеся на зв’язку зі своєю командою за допомогою індивідуальних і групових повідомлень.\n**[Playbooks](/playbooks)** - створіть і налаштуйте повторювані процеси для досягнення конкретних і передбачуваних результатів.\n\n[Переглянути документацію та посібники]({{.HelpLink}})"
+    "translation": "2CHATS – це платформа з відкритим вихідним кодом для безпечного спілкування, співробітництва та організації роботи між командами з використанням різноманітних інструментів.\n2CHATS складається з трьох ключових інструментів:\n\n**Channels** - залишайтеся на зв’язку зі своєю командою за допомогою індивідуальних і групових повідомлень.\n**[Playbooks](/playbooks)** - створіть і налаштуйте повторювані процеси для досягнення конкретних і передбачуваних результатів.\n\n[Переглянути документацію та посібники]({{.HelpLink}})"
   },
   {
     "id": "api.command_custom_status.success",
@@ -6897,7 +6897,7 @@
   },
   {
     "id": "api.command_remote.invite_summary",
-    "translation": "Надішліть запрошення, зашифроване за допомогою AES 256-біт, адміністратору зовнішньої системи Mattermost разом із паролем. Для прийняття запрошення він використає слеш-команду `{{.Command}}`.\n\n```\n{{.Invitation}}\n```\n\n**Перевірте, що ваш Mattermost доступний через захищене з'єднання за адресою** {{.SiteURL}}"
+    "translation": "Надішліть запрошення, зашифроване за допомогою AES 256-біт, адміністратору зовнішньої системи 2CHATS разом із паролем. Для прийняття запрошення він використає слеш-команду `{{.Command}}`.\n\n```\n{{.Invitation}}\n```\n\n**Перевірте, що ваш 2CHATS доступний через захищене з'єднання за адресою** {{.SiteURL}}"
   },
   {
     "id": "api.context.outgoing_oauth_connection.create_connection.app_error",
@@ -6933,7 +6933,7 @@
   },
   {
     "id": "api.email_batching.send_batched_email_notification.button",
-    "translation": "Відкрити Mattermost"
+    "translation": "Відкрити 2CHATS"
   },
   {
     "id": "api.emoji.create.internal_error",
@@ -7009,7 +7009,7 @@
   },
   {
     "id": "api.command_share.invite_remote.help",
-    "translation": "Запрошує віддалений екземпляр Mattermost до поточного спільного каналу"
+    "translation": "Запрошує віддалений екземпляр 2CHATS до поточного спільного каналу"
   },
   {
     "id": "api.command_share.missing_action",
@@ -7209,7 +7209,7 @@
   },
   {
     "id": "api.config.update.elasticsearch.autocomplete_cannot_be_enabled_error",
-    "translation": "Автозаповнення каналів не може бути увімкнено, оскільки схема індексу каналів застаріла. Рекомендується перегенерувати індекс каналів. Дивіться журнал змін Mattermost для отримання додаткової інформації"
+    "translation": "Автозаповнення каналів не може бути увімкнено, оскільки схема індексу каналів застаріла. Рекомендується перегенерувати індекс каналів. Дивіться журнал змін 2CHATS для отримання додаткової інформації"
   },
   {
     "id": "api.context.request_body_too_large.app_error",
@@ -7241,7 +7241,7 @@
   },
   {
     "id": "api.command_share.desc",
-    "translation": "Розділяє поточний канал із зовнішнім екземпляром Mattermost."
+    "translation": "Розділяє поточний канал із зовнішнім екземпляром 2CHATS."
   },
   {
     "id": "api.context.outgoing_oauth_connection.update_connection.app_error",
@@ -7281,7 +7281,7 @@
   },
   {
     "id": "api.file.cloud_upload.app_error",
-    "translation": "Завантаження через mmctl до хмарного екземпляра не підтримується. Будь ласка, ознайомтеся з документацією тут: https://docs.mattermost.com/manage/cloud-data-export.html."
+    "translation": "Завантаження через mmctl до хмарного екземпляра не підтримується. Будь ласка, ознайомтеся з документацією тут: https://docs.2chats.com/manage/cloud-data-export.html."
   },
   {
     "id": "api.file.file_exists.app_error",
@@ -7361,7 +7361,7 @@
   },
   {
     "id": "api.license.request_trial_license.app_error",
-    "translation": "Не вдалося отримати пробну ліцензію, спробуйте ще раз або зверніться до support@mattermost.com."
+    "translation": "Не вдалося отримати пробну ліцензію, спробуйте ще раз або зверніться до support@2chats.com."
   },
   {
     "id": "api.license.request-trial.can-start-trial.error",
@@ -7465,11 +7465,11 @@
   },
   {
     "id": "api.license.request-trial.can-start-trial.not-allowed",
-    "translation": "Не вдалося застосувати нову пробну ліцензію, оскільки у вашому робочому просторі вже було застосовано пробну ліцензію. Якщо ви хочете продовжити пробний період, будь ласка, [зв'яжіться з нашим відділом продажів] (https://mattermost.com/contact-us/)."
+    "translation": "Не вдалося застосувати нову пробну ліцензію, оскільки у вашому робочому просторі вже було застосовано пробну ліцензію. Якщо ви хочете продовжити пробний період, будь ласка, [зв'яжіться з нашим відділом продажів] (https://2chats.com/contact-us/)."
   },
   {
     "id": "api.license.request_trial_license.embargoed",
-    "translation": "Ми не змогли обробити запит через обмеження для країн, на які накладено ембарго. [Дізнайтеся більше в нашій документації] (https://mattermost.com/pl/limitations-for-embargoed-countries) або зверніться за адресою legal@mattermost.com з питаннями щодо експортних обмежень."
+    "translation": "Ми не змогли обробити запит через обмеження для країн, на які накладено ембарго. [Дізнайтеся більше в нашій документації] (https://2chats.com/pl/limitations-for-embargoed-countries) або зверніться за адресою legal@2chats.com з питаннями щодо експортних обмежень."
   },
   {
     "id": "api.oauth.auth_complete",
@@ -7557,7 +7557,7 @@
   },
   {
     "id": "api.license.request-trial.bad-request.terms-not-accepted",
-    "translation": "Щоб отримати ліцензію, ви повинні прийняти Угоду про оцінку програмного забезпечення Mattermost та Політику конфіденційності."
+    "translation": "Щоб отримати ліцензію, ви повинні прийняти Угоду про оцінку програмного забезпечення 2CHATS та Політику конфіденційності."
   },
   {
     "id": "api.payload.parse.error",
@@ -7617,7 +7617,7 @@
   },
   {
     "id": "api.server.cws.disabled",
-    "translation": "Взаємодія з клієнтським порталом Mattermost була відключена системним адміністратором."
+    "translation": "Взаємодія з клієнтським порталом 2CHATS була відключена системним адміністратором."
   },
   {
     "id": "api.server.cws.health_check.app_error",
@@ -7625,7 +7625,7 @@
   },
   {
     "id": "api.server.cws.needs_enterprise_edition",
-    "translation": "Послуга доступна лише у версії Mattermost Enterprise"
+    "translation": "Послуга доступна лише у версії 2CHATS Enterprise"
   },
   {
     "id": "api.roles.patch_roles.not_allowed_permission.error",
@@ -7681,7 +7681,7 @@
   },
   {
     "id": "api.templates.email_footer_v2",
-    "translation": "© 2022 Mattermost, Inc. 530 Lytton Avenue, Second floor, Palo Alto, CA, 94301"
+    "translation": "© 2022 2CHATS, Inc. 530 Lytton Avenue, Second floor, Palo Alto, CA, 94301"
   },
   {
     "id": "api.templates.invite_team_and_channel_subject",
@@ -7729,7 +7729,7 @@
   },
   {
     "id": "api.templates.invite_body.subTitle",
-    "translation": "Почніть співпрацювати зі своєю командою на Mattermost"
+    "translation": "Почніть співпрацювати зі своєю командою на 2CHATS"
   },
   {
     "id": "api.templates.invite_body.title.reminder",
@@ -7781,7 +7781,7 @@
   },
   {
     "id": "api.templates.cloud_welcome_email.button",
-    "translation": "Відкрити Mattermost"
+    "translation": "Відкрити 2CHATS"
   },
   {
     "id": "api.templates.cloud_welcome_email.signin_sub_info",
@@ -7793,7 +7793,7 @@
   },
   {
     "id": "api.templates.invite_body_footer.info",
-    "translation": "Mattermost - це гнучка платформа для обміну повідомленнями з відкритим кодом, яка забезпечує безпечну командну роботу."
+    "translation": "2CHATS - це гнучка платформа для обміну повідомленнями з відкритим кодом, яка забезпечує безпечну командну роботу."
   },
   {
     "id": "api.templates.invite_body_footer.learn_more",
@@ -7809,7 +7809,7 @@
   },
   {
     "id": "api.templates.invite_body_footer.title",
-    "translation": "Що таке Mattermost?"
+    "translation": "Що таке 2CHATS?"
   },
   {
     "id": "api.templates.cloud_welcome_email.invite_sub_info",
@@ -7821,7 +7821,7 @@
   },
   {
     "id": "api.templates.cloud_welcome_email.download_mm_info",
-    "translation": "Завантажити додаток Mattermost"
+    "translation": "Завантажити додаток 2CHATS"
   },
   {
     "id": "api.team.update_team_member_roles.user_and_guest.app_error",
@@ -7849,11 +7849,11 @@
   },
   {
     "id": "api.templates.license_up_for_renewal_subtitle",
-    "translation": "{{.UserName}}, термін дії вашої підписки закінчується через {{.Days}} днів. Ми сподіваємося, що ви насолоджуєтесь гнучкою та безпечною командною співпрацею, яку забезпечує Mattermost. Поновіть свою підписку якнайшвидше, щоб ваша команда могла продовжувати користуватися цими перевагами."
+    "translation": "{{.UserName}}, термін дії вашої підписки закінчується через {{.Days}} днів. Ми сподіваємося, що ви насолоджуєтесь гнучкою та безпечною командною співпрацею, яку забезпечує 2CHATS. Поновіть свою підписку якнайшвидше, щоб ваша команда могла продовжувати користуватися цими перевагами."
   },
   {
     "id": "api.templates.license_up_for_renewal_title",
-    "translation": "Ваша підписка на Mattermost підлягає поновленню"
+    "translation": "Ваша підписка на 2CHATS підлягає поновленню"
   },
   {
     "id": "api.templates.questions_footer.title",
@@ -7897,7 +7897,7 @@
   },
   {
     "id": "api.upgrade_to_enterprise.already-done.app_error",
-    "translation": "Ви вже оновилися до Mattermost Enterprise Edition. Будь ласка, перезапустіть сервер, щоб завершити оновлення."
+    "translation": "Ви вже оновилися до 2CHATS Enterprise Edition. Будь ласка, перезапустіть сервер, щоб завершити оновлення."
   },
   {
     "id": "api.unable_to_create_zip_file",
@@ -7905,15 +7905,15 @@
   },
   {
     "id": "api.upgrade_to_enterprise.generic_error.app_error",
-    "translation": "Mattermost не зміг оновитися до Корпоративної версії."
+    "translation": "2CHATS не зміг оновитися до Корпоративної версії."
   },
   {
     "id": "api.upgrade_to_enterprise.already-enterprise.app_error",
-    "translation": "Ви не можете оновитися, оскільки у вас вже працює Mattermost Enterprise Edition."
+    "translation": "Ви не можете оновитися, оскільки у вас вже працює 2CHATS Enterprise Edition."
   },
   {
     "id": "api.upgrade_to_enterprise.app_error",
-    "translation": "Оновлення до Mattermost Enterprise Edition вже виконується."
+    "translation": "Оновлення до 2CHATS Enterprise Edition вже виконується."
   },
   {
     "id": "api.templates.welcome_body.subTitle1",
@@ -7953,15 +7953,15 @@
   },
   {
     "id": "api.upgrade_to_enterprise.invalid-user-and-permission.app_error",
-    "translation": "Mattermost не вдалося оновити до корпоративної версії. Системний користувач Mattermost {{.MattermostUsername}} не має прав запису до необхідного двійкового файлу. Системний адміністратор може оновити дозволи файлу, виконавши наступну команду на сервері, де встановлено Mattermost:\n\n```\nchown {{.MattermostUsername}} \"{{.Path}}\"\nchmod +w \"{{.Path}}\"\n```\n\nПісля зміни дозволів файлу спробуйте знову оновити Mattermost. Після завершення оновлення та перезапуску системи не забудьте відновити початкові дозволи для двійкового файлу:\n\n```\nchown {{.FileUsername}} \"{{.Path}}\"\nchmod -w \"{{.Path}}\"\n```"
+    "translation": "2CHATS не вдалося оновити до корпоративної версії. Системний користувач 2CHATS {{.2CHATSUsername}} не має прав запису до необхідного двійкового файлу. Системний адміністратор може оновити дозволи файлу, виконавши наступну команду на сервері, де встановлено 2CHATS:\n\n```\nchown {{.2CHATSUsername}} \"{{.Path}}\"\nchmod +w \"{{.Path}}\"\n```\n\nПісля зміни дозволів файлу спробуйте знову оновити 2CHATS. Після завершення оновлення та перезапуску системи не забудьте відновити початкові дозволи для двійкового файлу:\n\n```\nchown {{.FileUsername}} \"{{.Path}}\"\nchmod -w \"{{.Path}}\"\n```"
   },
   {
     "id": "api.upgrade_to_enterprise.invalid-user.app_error",
-    "translation": "Mattermost не вдалося оновити до корпоративної версії. Системний користувач Mattermost {{.MattermostUsername}} не має прав запису до необхідного двійкового файлу. Системний адміністратор може оновити дозволи файлу, виконавши наступну команду на сервері, де встановлено Mattermost:\n\n```\nchown {{.MattermostUsername}} \"{{.Path}}\"\n```\n\nПісля зміни дозволів файлу спробуйте знову оновити Mattermost. Після завершення оновлення та перезапуску системи не забудьте відновити початкові дозволи для двійкового файлу:\n\n```\nchown {{.FileUsername}} \"{{.Path}}\"\n```"
+    "translation": "2CHATS не вдалося оновити до корпоративної версії. Системний користувач 2CHATS {{.2CHATSUsername}} не має прав запису до необхідного двійкового файлу. Системний адміністратор може оновити дозволи файлу, виконавши наступну команду на сервері, де встановлено 2CHATS:\n\n```\nchown {{.2CHATSUsername}} \"{{.Path}}\"\n```\n\nПісля зміни дозволів файлу спробуйте знову оновити 2CHATS. Після завершення оновлення та перезапуску системи не забудьте відновити початкові дозволи для двійкового файлу:\n\n```\nchown {{.FileUsername}} \"{{.Path}}\"\n```"
   },
   {
     "id": "api.upgrade_to_enterprise.invalid-permission.app_error",
-    "translation": "Mattermost не вдалося оновити до корпоративної версії. Системний користувач Mattermost {{.MattermostUsername}} не має прав запису до необхідного двійкового файлу. Системний адміністратор може оновити дозволи файлу, виконавши наступну команду на сервері, де встановлено Mattermost:\n\n```\nchmod +w \"{{.Path}}\"\n```\n\nПісля зміни дозволів файлу спробуйте знову оновити Mattermost. Після завершення оновлення та перезапуску системи не забудьте відновити початкові дозволи для двійкового файлу:\n\n```\nchmod -w \"{{.Path}}\"\n```"
+    "translation": "2CHATS не вдалося оновити до корпоративної версії. Системний користувач 2CHATS {{.2CHATSUsername}} не має прав запису до необхідного двійкового файлу. Системний адміністратор може оновити дозволи файлу, виконавши наступну команду на сервері, де встановлено 2CHATS:\n\n```\nchmod +w \"{{.Path}}\"\n```\n\nПісля зміни дозволів файлу спробуйте знову оновити 2CHATS. Після завершення оновлення та перезапуску системи не забудьте відновити початкові дозволи для двійкового файлу:\n\n```\nchmod -w \"{{.Path}}\"\n```"
   },
   {
     "id": "api.team.import_team.unknown_import_from.app_error",
@@ -7997,11 +7997,11 @@
   },
   {
     "id": "api.upgrade_to_enterprise_status.app_error",
-    "translation": "Mattermost не вдалось оновитися до корпоративної версії."
+    "translation": "2CHATS не вдалось оновитися до корпоративної версії."
   },
   {
     "id": "api.upgrade_to_enterprise.system_not_supported.app_error",
-    "translation": "Mattermost не вдалося оновити до корпоративної версії. Ця функція працюватиме лише на системах Linux з архітектурою x86-64."
+    "translation": "2CHATS не вдалося оновити до корпоративної версії. Ця функція працюватиме лише на системах Linux з архітектурою x86-64."
   },
   {
     "id": "api.upload.create.upload_too_large.app_error",
@@ -8013,7 +8013,7 @@
   },
   {
     "id": "api.upgrade_to_enterprise_status.signature.app_error",
-    "translation": "Mattermost не вдалося оновити до корпоративної версії. Цифровий підпис завантаженого бінарного файлу не вдалося перевірити."
+    "translation": "2CHATS не вдалося оновити до корпоративної версії. Цифровий підпис завантаженого бінарного файлу не вдалося перевірити."
   },
   {
     "id": "api.system.update_notices.validating_failed",
@@ -8497,7 +8497,7 @@
   },
   {
     "id": "app.notification.footer.infoLogin",
-    "translation": "Увійдіть до Mattermost"
+    "translation": "Увійдіть до 2CHATS"
   },
   {
     "id": "app.notify_admin.save.app_error",
@@ -9596,8 +9596,8 @@
     "translation": "Неправильний ідентифікатор користувача."
   },
   {
-    "id": "model.oauth.is_valid.mattermost_app_id.app_error",
-    "translation": "Максимальна довжина MattermostAppID - 32 символи."
+    "id": "model.oauth.is_valid.2chats_app_id.app_error",
+    "translation": "Максимальна довжина 2CHATSAppID - 32 символи."
   },
   {
     "id": "model.outgoing_oauth_connection.is_valid.create_at.error",

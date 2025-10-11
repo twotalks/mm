@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {selectChannel} from 'mattermost-redux/actions/channels';
-import {getCurrentRelativeTeamUrl} from 'mattermost-redux/selectors/entities/teams';
+import {selectChannel} from '2chats-redux/actions/channels';
+import {getCurrentRelativeTeamUrl} from '2chats-redux/selectors/entities/teams';
 
 import {SidebarSize} from 'components/resizable_sidebar/constants';
 

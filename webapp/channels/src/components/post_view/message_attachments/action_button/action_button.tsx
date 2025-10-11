@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useCallback} from 'react';
 import styled, {css} from 'styled-components';
 
-import type {PostAction, PostActionOption} from '@mattermost/types/integration_actions';
+import type {PostAction, PostActionOption} from '@2chats/types/integration_actions';
 
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
-import {secureGetFromRecord} from 'mattermost-redux/utils/post_utils';
-import {changeOpacity} from 'mattermost-redux/utils/theme_utils';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
+import {secureGetFromRecord} from '2chats-redux/utils/post_utils';
+import {changeOpacity} from '2chats-redux/utils/theme_utils';
 
 import Markdown from 'components/markdown';
 import LoadingWrapper from 'components/widgets/loading/loading_wrapper';

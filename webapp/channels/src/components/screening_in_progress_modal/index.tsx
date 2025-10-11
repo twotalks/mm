@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
+import {GenericModal} from '@2chats/components';
 
 import {useControlScreeningInProgressModal} from 'components/common/hooks/useControlModal';
 import AccessDeniedHappySvg from 'components/common/svg_images_components/access_denied_happy_svg';

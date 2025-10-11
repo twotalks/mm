@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {getChannelByName} from 'mattermost-redux/selectors/entities/channels';
-import {getUser} from 'mattermost-redux/selectors/entities/users';
-import {isSystemAdmin} from 'mattermost-redux/utils/user_utils';
+import {getChannelByName} from '2chats-redux/selectors/entities/channels';
+import {getUser} from '2chats-redux/selectors/entities/users';
+import {isSystemAdmin} from '2chats-redux/utils/user_utils';
 
 import {
     isCallsEnabled as getIsCallsEnabled,
@@ -102,7 +102,7 @@ const CallButton = ({
         defaultMessage: 'Call with {user} is ongoing',
     }, {user: fullname || username},
     ) : formatMessage({
-        id: 'webapp.mattermost.feature.start_call',
+        id: 'webapp.2chats.feature.start_call',
         defaultMessage: 'Start Call',
     });
     const callButton = (

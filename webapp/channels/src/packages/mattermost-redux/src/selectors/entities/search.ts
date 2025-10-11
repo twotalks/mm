@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getMyGroupMentionKeys} from 'mattermost-redux/selectors/entities/groups';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserMentionKeys} from 'mattermost-redux/selectors/entities/users';
-import type {UserMentionKey} from 'mattermost-redux/selectors/entities/users';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getMyGroupMentionKeys} from '2chats-redux/selectors/entities/groups';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserMentionKeys} from '2chats-redux/selectors/entities/users';
+import type {UserMentionKey} from '2chats-redux/selectors/entities/users';
 
 export const getCurrentSearchForCurrentTeam: (state: GlobalState) => string = createSelector(
     'getCurrentSearchForCurrentTeam',

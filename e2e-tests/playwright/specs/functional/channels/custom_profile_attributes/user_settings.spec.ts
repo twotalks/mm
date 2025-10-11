@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {Team} from '@mattermost/types/teams';
-import {UserProfile} from '@mattermost/types/users';
-import {Channel} from '@mattermost/types/channels';
-import {Client4} from '@mattermost/client';
-import {UserPropertyField} from '@mattermost/types/properties';
+import {Team} from '@2chats/types/teams';
+import {UserProfile} from '@2chats/types/users';
+import {Channel} from '@2chats/types/channels';
+import {Client4} from '@2chats/client';
+import {UserPropertyField} from '@2chats/types/properties';
 
-import {expect, test} from '@mattermost/playwright-lib';
+import {expect, test} from '@2chats/playwright-lib';
 
 import {
     CustomProfileAttribute,
@@ -298,7 +298,7 @@ test('MM-T5771 Editing Phone and URL Type Custom Profile Attributes @custom_prof
     // 3. Edit Phone field and change to "555-987-6543"
     await editTextAttribute(page, attributeFieldsMap, 'Phone', TEST_UPDATED_PHONE);
 
-    // 4. Edit Website field and change to "https://mattermost.com"
+    // 4. Edit Website field and change to "https://2chats.com"
     await editTextAttribute(page, attributeFieldsMap, 'Website', TEST_UPDATED_URL);
 
     // 5. Close the profile settings modal

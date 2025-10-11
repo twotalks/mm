@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {General} from 'mattermost-redux/constants';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getCurrentUserLocale} from 'mattermost-redux/selectors/entities/i18n';
+import {General} from '2chats-redux/constants';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getCurrentUserLocale} from '2chats-redux/selectors/entities/i18n';
 
 import * as I18n from 'i18n/i18n';
 
@@ -31,7 +31,7 @@ export function getTranslations(state: GlobalState, locale: string): Translation
     if (localeInfo) {
         translations = state.views.i18n.translations[locale];
     } else {
-        // Default to English if an unsupported locale is specified
+        // Default to English if an  locale is specified
         translations = state.views.i18n.translations.en;
     }
 

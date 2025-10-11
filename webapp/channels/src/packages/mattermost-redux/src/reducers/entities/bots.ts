@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {Bot} from '@mattermost/types/bots';
+import type {Bot} from '@2chats/types/bots';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {BotTypes, UserTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {BotTypes, UserTypes} from '2chats-redux/action_types';
 
 function accounts(state: Record<string, Bot> = {}, action: MMReduxAction) {
     switch (action.type) {

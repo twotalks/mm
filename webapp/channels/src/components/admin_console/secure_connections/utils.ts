@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {LocationDescriptor} from 'history';
@@ -6,18 +6,18 @@ import {DateTime, Interval} from 'luxon';
 import {useCallback, useEffect, useMemo, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {ClientError} from '@mattermost/client';
-import type {Channel} from '@mattermost/types/channels';
-import {isRemoteClusterPatch, type RemoteCluster, type RemoteClusterPatch} from '@mattermost/types/remote_clusters';
-import type {SharedChannelRemote} from '@mattermost/types/shared_channels';
-import type {Team} from '@mattermost/types/teams';
-import type {IDMappedObjects, RelationOneToOne} from '@mattermost/types/utilities';
+import type {ClientError} from '@2chats/client';
+import type {Channel} from '@2chats/types/channels';
+import {isRemoteClusterPatch, type RemoteCluster, type RemoteClusterPatch} from '@2chats/types/remote_clusters';
+import type {SharedChannelRemote} from '@2chats/types/shared_channels';
+import type {Team} from '@2chats/types/teams';
+import type {IDMappedObjects, RelationOneToOne} from '@2chats/types/utilities';
 
-import {ChannelTypes} from 'mattermost-redux/action_types';
-import {getChannel as fetchChannel} from 'mattermost-redux/actions/channels';
-import {Client4} from 'mattermost-redux/client';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getActiveTeamsList, getTeam} from 'mattermost-redux/selectors/entities/teams';
+import {ChannelTypes} from '2chats-redux/action_types';
+import {getChannel as fetchChannel} from '2chats-redux/actions/channels';
+import {Client4} from '2chats-redux/client';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getActiveTeamsList, getTeam} from '2chats-redux/selectors/entities/teams';
 
 export const useRemoteClusters = () => {
     const [remoteClusters, setRemoteClusters] = useState<RemoteCluster[]>();

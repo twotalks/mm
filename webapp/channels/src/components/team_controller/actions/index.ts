@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {GetGroupsForUserParams, GetGroupsParams} from '@mattermost/types/groups';
-import type {Team} from '@mattermost/types/teams';
+import type {ServerError} from '@2chats/types/errors';
+import type {GetGroupsForUserParams, GetGroupsParams} from '@2chats/types/groups';
+import type {Team} from '@2chats/types/teams';
 
-import {fetchChannelsAndMembers} from 'mattermost-redux/actions/channels';
-import {logError} from 'mattermost-redux/actions/errors';
-import {getGroups, getAllGroupsAssociatedToChannelsInTeam, getAllGroupsAssociatedToTeam, getGroupsByUserIdPaginated} from 'mattermost-redux/actions/groups';
-import {forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {getTeamByName, selectTeam} from 'mattermost-redux/actions/teams';
-import {getIsUserStatusesConfigEnabled} from 'mattermost-redux/selectors/entities/common';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {isCustomGroupsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {fetchChannelsAndMembers} from '2chats-redux/actions/channels';
+import {logError} from '2chats-redux/actions/errors';
+import {getGroups, getAllGroupsAssociatedToChannelsInTeam, getAllGroupsAssociatedToTeam, getGroupsByUserIdPaginated} from '2chats-redux/actions/groups';
+import {forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {getTeamByName, selectTeam} from '2chats-redux/actions/teams';
+import {getIsUserStatusesConfigEnabled} from '2chats-redux/selectors/entities/common';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {isCustomGroupsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import {addVisibleUsersInCurrentChannelAndSelfToStatusPoll} from 'actions/status_actions';
 import {addUserToTeam} from 'actions/team_actions';

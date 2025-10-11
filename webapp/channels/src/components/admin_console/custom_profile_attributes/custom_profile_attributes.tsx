@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useState, memo} from 'react';
@@ -7,10 +7,10 @@ import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 import {Link} from 'react-router-dom';
 
-import type {UserPropertyField, UserPropertyFieldType} from '@mattermost/types/properties';
+import type {UserPropertyField, UserPropertyFieldType} from '@2chats/types/properties';
 
-import {Client4} from 'mattermost-redux/client';
-import {getCustomProfileAttributes} from 'mattermost-redux/selectors/entities/general';
+import {Client4} from '2chats-redux/client';
+import {getCustomProfileAttributes} from '2chats-redux/selectors/entities/general';
 
 import SettingsGroup from 'components/admin_console/settings_group';
 import TextSetting from 'components/admin_console/text_setting';
@@ -28,7 +28,7 @@ const AttributeHelpText = memo(({attributeKey, attributeName, attributeType}: At
         {attributeKey === 'ldap' && (
             <FormattedMessage
                 id='admin.customProfileAttribDesc'
-                defaultMessage='(Optional) The attribute in the AD/LDAP server used to populate the {name} of users in Mattermost. When set, users cannot edit their {name}, since it is synchronized with the LDAP server. When left blank, users can set their {name} in <strong>Account Menu > Account Settings > Profile</strong>.'
+                defaultMessage='(Optional) The attribute in the AD/LDAP server used to populate the {name} of users in 2CHATS. When set, users cannot edit their {name}, since it is synchronized with the LDAP server. When left blank, users can set their {name} in <strong>Account Menu > Account Settings > Profile</strong>.'
                 values={{
                     name: attributeName,
                     strong: (msg) => <strong>{msg}</strong>,
@@ -38,7 +38,7 @@ const AttributeHelpText = memo(({attributeKey, attributeName, attributeType}: At
         {attributeKey === 'saml' && (
             <FormattedMessage
                 id='admin.customProfileAttribDesc'
-                defaultMessage='(Optional) The attribute in the SAML Assertion that will be used to populate the {name} of users in Mattermost.'
+                defaultMessage='(Optional) The attribute in the SAML Assertion that will be used to populate the {name} of users in 2CHATS.'
                 values={{
                     name: attributeName,
                 }}

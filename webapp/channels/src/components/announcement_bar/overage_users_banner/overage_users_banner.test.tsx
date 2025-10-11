@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {General} from 'mattermost-redux/constants';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {General} from '2chats-redux/constants';
 
 import {fireEvent, renderWithContext, screen} from 'tests/react_testing_utils';
 import {OverActiveUserLimits, Preferences, SelfHostedProducts, StatTypes} from 'utils/constants';
@@ -22,16 +22,16 @@ jest.mock('react-redux', () => ({
     useDispatch: jest.fn().mockReturnValue(() => {}),
 }));
 
-jest.mock('mattermost-redux/actions/preferences', () => ({
+jest.mock('2chats-redux/actions/preferences', () => ({
     savePreferences: jest.fn(),
 }));
 
-jest.mock('mattermost-redux/actions/cloud', () => ({
+jest.mock('2chats-redux/actions/cloud', () => ({
     getLicenseSelfServeStatus: jest.fn(),
 }));
 
 const seatsPurchased = 40;
-const email = 'test@mattermost.com';
+const email = 'test@2chats.com';
 
 const seatsMinimumFor5PercentageState = (Math.ceil(seatsPurchased * OverActiveUserLimits.MIN)) + seatsPurchased + 1;
 
@@ -80,9 +80,9 @@ describe('components/overage_users_banner', () => {
                     ExpiresAt: '1620335443650',
                     SkuShortName: 'Enterprise',
                     Name: 'LicenseName',
-                    Company: 'Mattermost Inc.',
+                    Company: '2CHATS Inc.',
                     Users: String(seatsPurchased),
-                    Email: 'test@mattermost.com',
+                    Email: 'test@2chats.com',
                     Id: licenseId,
                 },
             },
@@ -221,7 +221,7 @@ describe('components/overage_users_banner', () => {
         expect(windowSpy).toBeCalledTimes(1);
 
         // only the email is encoded and other params are empty. See logic for useOpenSalesLink hook
-        const salesLinkWithEncodedParams = 'https://mattermost.com/contact-sales/?qk=&qp=&qw=&qx=dGVzdEBtYXR0ZXJtb3N0LmNvbQ==&utm_source=mattermost&utm_medium=in-product';
+        const salesLinkWithEncodedParams = 'https://2chats.com/contact-sales/?qk=&qp=&qw=&qx=dGVzdEBtYXR0ZXJtb3N0LmNvbQ==&utm_source=2chats&utm_medium=in-product';
         expect(windowSpy).toBeCalledWith(salesLinkWithEncodedParams, '_blank');
     });
 
@@ -318,7 +318,7 @@ describe('components/overage_users_banner', () => {
         expect(windowSpy).toBeCalledTimes(1);
 
         // only the email is encoded and other params are empty. See logic for useOpenSalesLink hook
-        const salesLinkWithEncodedParams = 'https://mattermost.com/contact-sales/?qk=&qp=&qw=&qx=dGVzdEBtYXR0ZXJtb3N0LmNvbQ==&utm_source=mattermost&utm_medium=in-product';
+        const salesLinkWithEncodedParams = 'https://2chats.com/contact-sales/?qk=&qp=&qw=&qx=dGVzdEBtYXR0ZXJtb3N0LmNvbQ==&utm_source=2chats&utm_medium=in-product';
         expect(windowSpy).toBeCalledWith(salesLinkWithEncodedParams, '_blank');
     });
 });

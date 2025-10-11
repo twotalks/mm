@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,7 +7,7 @@ import {FormattedMessage} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
+import {getConfig} from '2chats-redux/selectors/entities/general';
 
 import ExternalLink from 'components/external_link';
 
@@ -61,7 +61,7 @@ const SearchHint = (props: Props): JSX.Element => {
                                     <ExternalLink
                                         location='search_hint'
                                         className='search-hint_learn-search'
-                                        href='https://mattermost.com/pl/mattermost-academy-search-training'
+                                        href='https://2chats.com/pl/2chats-academy-search-training'
                                     >
                                         <span>{chunks}</span>
                                         <i className='icon icon-lightbulb-outline'/>

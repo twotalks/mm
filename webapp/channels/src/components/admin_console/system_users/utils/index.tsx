@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {SortingState} from '@tanstack/react-table';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {UserReportSortColumns, ReportSortDirection} from '@mattermost/types/reports';
-import type {UserReportOptions, UserReport} from '@mattermost/types/reports';
-import type {Team} from '@mattermost/types/teams';
+import {UserReportSortColumns, ReportSortDirection} from '@2chats/types/reports';
+import type {UserReportOptions, UserReport} from '@2chats/types/reports';
+import type {Team} from '@2chats/types/teams';
 
 import {PAGE_SIZES} from 'components/admin_console/list_table';
 

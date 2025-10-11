@@ -1,27 +1,27 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {FileInfo} from '@mattermost/types/files';
-import type {GroupChannel} from '@mattermost/types/groups';
-import type {Post} from '@mattermost/types/posts';
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
+import type {FileInfo} from '@2chats/types/files';
+import type {GroupChannel} from '@2chats/types/groups';
+import type {Post} from '@2chats/types/posts';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
 
-import {SearchTypes} from 'mattermost-redux/action_types';
-import {getMyChannelMember} from 'mattermost-redux/actions/channels';
-import * as PostActions from 'mattermost-redux/actions/posts';
-import {createSchedulePost} from 'mattermost-redux/actions/scheduled_posts';
-import * as ThreadActions from 'mattermost-redux/actions/threads';
-import {getChannel, getMyChannelMember as getMyChannelMemberSelector} from 'mattermost-redux/selectors/entities/channels';
-import {makeGetFilesForPost} from 'mattermost-redux/selectors/entities/files';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import * as PostSelectors from 'mattermost-redux/selectors/entities/posts';
-import {isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId, isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
-import {canEditPost, comparePosts} from 'mattermost-redux/utils/post_utils';
+import {SearchTypes} from '2chats-redux/action_types';
+import {getMyChannelMember} from '2chats-redux/actions/channels';
+import * as PostActions from '2chats-redux/actions/posts';
+import {createSchedulePost} from '2chats-redux/actions/scheduled_posts';
+import * as ThreadActions from '2chats-redux/actions/threads';
+import {getChannel, getMyChannelMember as getMyChannelMemberSelector} from '2chats-redux/selectors/entities/channels';
+import {makeGetFilesForPost} from '2chats-redux/selectors/entities/files';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import * as PostSelectors from '2chats-redux/selectors/entities/posts';
+import {isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId, isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
+import {canEditPost, comparePosts} from '2chats-redux/utils/post_utils';
 
 import {addRecentEmoji, addRecentEmojis} from 'actions/emoji_actions';
 import {setGlobalItem} from 'actions/storage';

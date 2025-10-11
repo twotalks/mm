@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import {LogLevel} from '@mattermost/types/client4';
-import type {ClientConfig} from '@mattermost/types/config';
-import type {SystemSetting} from '@mattermost/types/general';
+import {LogLevel} from '@2chats/types/client4';
+import type {ClientConfig} from '@2chats/types/config';
+import type {SystemSetting} from '@2chats/types/general';
 
-import {AppsTypes, GeneralTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {AppsTypes, GeneralTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {logError} from './errors';
 import {bindClientFunc, forceLogoutIfNecessary} from './helpers';

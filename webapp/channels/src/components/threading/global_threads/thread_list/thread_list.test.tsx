@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import {getThreadsForCurrentTeam} from 'mattermost-redux/actions/threads';
+import {getThreadsForCurrentTeam} from '2chats-redux/actions/threads';
 
 import {openModal} from 'actions/views/modals';
 
@@ -19,7 +19,7 @@ import VirtualizedThreadList from './virtualized_thread_list';
 
 import Button from '../../common/button';
 
-jest.mock('mattermost-redux/actions/threads');
+jest.mock('2chats-redux/actions/threads');
 jest.mock('actions/views/modals');
 
 const mockRouting = {

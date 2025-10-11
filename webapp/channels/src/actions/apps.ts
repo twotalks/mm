@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 
-import type {AppCallResponse, AppForm, AppCallRequest, AppContext, AppBinding} from '@mattermost/types/apps';
-import type {CommandArgs} from '@mattermost/types/integrations';
-import type {Post} from '@mattermost/types/posts';
+import type {AppCallResponse, AppForm, AppCallRequest, AppContext, AppBinding} from '@2chats/types/apps';
+import type {CommandArgs} from '@2chats/types/integrations';
+import type {Post} from '@2chats/types/posts';
 
-import {Client4} from 'mattermost-redux/client';
-import {AppCallResponseTypes} from 'mattermost-redux/constants/apps';
-import {cleanForm} from 'mattermost-redux/utils/apps';
+import {Client4} from '2chats-redux/client';
+import {AppCallResponseTypes} from '2chats-redux/constants/apps';
+import {cleanForm} from '2chats-redux/utils/apps';
 
 import {openModal} from 'actions/views/modals';
 

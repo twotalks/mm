@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,18 +6,18 @@ import React, {useCallback, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {GenericModal} from '@mattermost/components';
-import type {Board} from '@mattermost/types/boards';
-import type {ChannelType, Channel} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
+import {GenericModal} from '@2chats/components';
+import type {Board} from '@2chats/types/boards';
+import type {ChannelType, Channel} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
 
-import {setNewChannelWithBoardPreference} from 'mattermost-redux/actions/boards';
-import {createChannel} from 'mattermost-redux/actions/channels';
-import Permissions from 'mattermost-redux/constants/permissions';
-import Preferences from 'mattermost-redux/constants/preferences';
-import {get as getPreference} from 'mattermost-redux/selectors/entities/preferences';
-import {haveICurrentChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {setNewChannelWithBoardPreference} from '2chats-redux/actions/boards';
+import {createChannel} from '2chats-redux/actions/channels';
+import Permissions from '2chats-redux/constants/permissions';
+import Preferences from '2chats-redux/constants/preferences';
+import {get as getPreference} from '2chats-redux/selectors/entities/preferences';
+import {haveICurrentChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import {switchToChannel} from 'actions/views/channel';
 import {closeModal} from 'actions/views/modals';

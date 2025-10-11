@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useCallback} from 'react';
 import {useSelector} from 'react-redux';
 
-import {getCloudCustomer, isCurrentLicenseCloud} from 'mattermost-redux/selectors/entities/cloud';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {getCloudCustomer, isCurrentLicenseCloud} from '2chats-redux/selectors/entities/cloud';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import {useExternalLink} from 'components/common/hooks/use_external_link';
 
 import {LicenseLinks} from 'utils/constants';
-import {buildMMURL, goToMattermostContactSalesForm} from 'utils/contact_support_sales';
+import {buildMMURL, goTo2CHATSContactSalesForm} from 'utils/contact_support_sales';
 
 import type {GlobalState} from 'types/store';
 
@@ -41,7 +41,7 @@ export default function useOpenSalesLink(): [() => void, string] {
     const contactSalesLinkWithForm = buildMMURL(LicenseLinks.CONTACT_SALES, firstName, lastName, companyName, customerEmail, queryParams.utm_source, queryParams.utm_medium);
 
     const goToSalesLinkFunc = useCallback(() => {
-        goToMattermostContactSalesForm(firstName, lastName, companyName, customerEmail, queryParams.utm_source, queryParams.utm_medium);
+        goTo2CHATSContactSalesForm(firstName, lastName, companyName, customerEmail, queryParams.utm_source, queryParams.utm_medium);
     }, [firstName, lastName, companyName, customerEmail, queryParams.utm_source, queryParams.utm_medium]);
 
     return [goToSalesLinkFunc, contactSalesLinkWithForm];

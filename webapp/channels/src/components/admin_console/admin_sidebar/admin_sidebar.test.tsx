@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {ExperimentalSettings, PluginSettings, SSOSettings, Office365Settings} from '@mattermost/types/config';
+import type {ExperimentalSettings, PluginSettings, SSOSettings, Office365Settings} from '@2chats/types/config';
 
-import {RESOURCE_KEYS} from 'mattermost-redux/constants/permissions_sysconsole';
+import {RESOURCE_KEYS} from '2chats-redux/constants/permissions_sysconsole';
 
 import AdminDefinition from 'components/admin_console/admin_definition';
 import AdminSidebar from 'components/admin_console/admin_sidebar/admin_sidebar';
@@ -581,7 +581,7 @@ describe('components/AdminSidebar', () => {
             siteName: 'test snap',
             subscriptionProduct: undefined,
             plugins: {
-                'mattermost-autolink': samplePlugin1,
+                '2chats-autolink': samplePlugin1,
             },
             onSearchChange: jest.fn(),
             actions: {
@@ -634,7 +634,7 @@ describe('components/AdminSidebar', () => {
             expect(generateIndex).toHaveBeenCalledTimes(0);
 
             wrapper.setProps({plugins: {
-                'mattermost-autolink': samplePlugin1,
+                '2chats-autolink': samplePlugin1,
             }});
             expect(generateIndex).toHaveBeenCalledTimes(0);
 
@@ -669,7 +669,7 @@ describe('components/AdminSidebar', () => {
             siteName: 'test snap',
             subscriptionProduct: undefined,
             plugins: {
-                'mattermost-autolink': samplePlugin1,
+                '2chats-autolink': samplePlugin1,
             },
             onSearchChange: jest.fn(),
             actions: {
@@ -694,15 +694,15 @@ describe('components/AdminSidebar', () => {
         test('should filter plugins', () => {
             const wrapper = shallowWithIntl(<AdminSidebar {...props}/>);
 
-            idx.search.mockReturnValue(['plugin_mattermost-autolink']);
+            idx.search.mockReturnValue(['plugin_2chats-autolink']);
             wrapper.find('#adminSidebarFilter').simulate('change', {target: {value: 'autolink'}});
 
-            expect((wrapper.instance().state as any).sections).toEqual(['plugin_mattermost-autolink']);
+            expect((wrapper.instance().state as any).sections).toEqual(['plugin_2chats-autolink']);
             expect(wrapper).toMatchSnapshot();
             expect(wrapper.find('AdminSidebarCategory')).toHaveLength(1);
             expect(wrapper.find('AdminSidebarSection')).toHaveLength(1);
             const autoLinkPluginSection = wrapper.find('AdminSidebarSection').at(0);
-            expect(autoLinkPluginSection.prop('name')).toBe('plugins/plugin_mattermost-autolink');
+            expect(autoLinkPluginSection.prop('name')).toBe('plugins/plugin_2chats-autolink');
         });
     });
 });

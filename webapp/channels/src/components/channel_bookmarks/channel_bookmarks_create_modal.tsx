@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ChangeEvent, MouseEvent, ReactNode} from 'react';
@@ -7,14 +7,14 @@ import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import {PencilOutlineIcon, CheckIcon} from '@mattermost/compass-icons/components';
-import {GenericModal} from '@mattermost/components';
-import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@mattermost/types/channel_bookmarks';
-import type {FileInfo} from '@mattermost/types/files';
+import {PencilOutlineIcon, CheckIcon} from '@2chats/compass-icons/components';
+import {GenericModal} from '@2chats/components';
+import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@2chats/types/channel_bookmarks';
+import type {FileInfo} from '@2chats/types/files';
 
-import {getFile} from 'mattermost-redux/selectors/entities/files';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {getFile} from '2chats-redux/selectors/entities/files';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import type {UploadFile} from 'actions/file_actions';
 import {uploadFile} from 'actions/file_actions';

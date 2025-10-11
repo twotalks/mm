@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -8,11 +8,11 @@ import {useDispatch, useSelector} from 'react-redux';
 import type {MultiValue, SingleValue} from 'react-select';
 import AsyncSelect from 'react-select/async';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {debounce} from 'mattermost-redux/actions/helpers';
-import {getMissingProfilesByIds, searchProfiles} from 'mattermost-redux/actions/users';
-import {makeGetUsersByIds} from 'mattermost-redux/selectors/entities/users';
+import {debounce} from '2chats-redux/actions/helpers';
+import {getMissingProfilesByIds, searchProfiles} from '2chats-redux/actions/users';
+import {makeGetUsersByIds} from '2chats-redux/selectors/entities/users';
 
 import type {GlobalState} from 'types/store';
 

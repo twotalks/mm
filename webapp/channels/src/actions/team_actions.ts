@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {Team, TeamMemberWithError} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {ServerError} from '@2chats/types/errors';
+import type {Team, TeamMemberWithError} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {TeamTypes} from 'mattermost-redux/action_types';
-import {getChannelStats} from 'mattermost-redux/actions/channels';
-import {logError} from 'mattermost-redux/actions/errors';
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import * as TeamActions from 'mattermost-redux/actions/teams';
-import {selectTeam} from 'mattermost-redux/actions/teams';
-import {getUser} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {getCurrentChannelId} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {TeamTypes} from '2chats-redux/action_types';
+import {getChannelStats} from '2chats-redux/actions/channels';
+import {logError} from '2chats-redux/actions/errors';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import * as TeamActions from '2chats-redux/actions/teams';
+import {selectTeam} from '2chats-redux/actions/teams';
+import {getUser} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {getCurrentChannelId} from '2chats-redux/selectors/entities/channels';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {getHistory} from 'utils/browser_history';
 import {Preferences} from 'utils/constants';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useMemo, useEffect} from 'react';
@@ -7,11 +7,11 @@ import {useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 import tinycolor from 'tinycolor2';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getMissingProfilesByIds} from 'mattermost-redux/actions/users';
-import {getTheme} from 'mattermost-redux/selectors/entities/preferences';
-import {getUser as selectUser, makeDisplayNameGetter} from 'mattermost-redux/selectors/entities/users';
+import {getMissingProfilesByIds} from '2chats-redux/actions/users';
+import {getTheme} from '2chats-redux/selectors/entities/preferences';
+import {getUser as selectUser, makeDisplayNameGetter} from '2chats-redux/selectors/entities/users';
 
 import ProfilePopover from 'components/profile_popover';
 import Avatar from 'components/widgets/users/avatar';

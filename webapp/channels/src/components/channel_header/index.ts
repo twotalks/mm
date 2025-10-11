@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
@@ -8,19 +8,19 @@ import type {Dispatch} from 'redux';
 
 import {
     updateChannelNotifyProps,
-} from 'mattermost-redux/actions/channels';
-import {getCustomEmojisInText} from 'mattermost-redux/actions/emojis';
-import {fetchChannelRemotes} from 'mattermost-redux/actions/shared_channels';
-import {General} from 'mattermost-redux/constants';
+} from '2chats-redux/actions/channels';
+import {getCustomEmojisInText} from '2chats-redux/actions/emojis';
+import {fetchChannelRemotes} from '2chats-redux/actions/shared_channels';
+import {General} from '2chats-redux/constants';
 import {
     getCurrentChannel,
     getMyCurrentChannelMembership,
     isCurrentChannelMuted,
     getCurrentChannelStats,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getFeatureFlagValue} from 'mattermost-redux/selectors/entities/general';
-import {getRemoteNamesForChannel} from 'mattermost-redux/selectors/entities/shared_channels';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getFeatureFlagValue} from '2chats-redux/selectors/entities/general';
+import {getRemoteNamesForChannel} from '2chats-redux/selectors/entities/shared_channels';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 import {
     displayLastActiveLabel,
     getCurrentUser,
@@ -28,8 +28,8 @@ import {
     getLastActivityForUserId,
     getUser,
     makeGetProfilesInChannel,
-} from 'mattermost-redux/selectors/entities/users';
-import {getUserIdFromChannelName} from 'mattermost-redux/utils/channel_utils';
+} from '2chats-redux/selectors/entities/users';
+import {getUserIdFromChannelName} from '2chats-redux/utils/channel_utils';
 
 import {
     showPinnedPosts,

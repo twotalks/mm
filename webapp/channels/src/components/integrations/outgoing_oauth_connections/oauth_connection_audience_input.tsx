@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import debounce from 'lodash/debounce';
@@ -7,16 +7,16 @@ import type {MessageDescriptor} from 'react-intl';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {OauthIcon, InformationOutlineIcon} from '@mattermost/compass-icons/components';
-import type {OutgoingOAuthConnection} from '@mattermost/types/integrations';
+import {OauthIcon, InformationOutlineIcon} from '@2chats/compass-icons/components';
+import type {OutgoingOAuthConnection} from '@2chats/types/integrations';
 
 import {
     getOutgoingOAuthConnectionsForAudience as fetchOutgoingOAuthConnectionsForAudience,
     getOutgoingOAuthConnections as fetchOutgoingOAuthConnections,
-} from 'mattermost-redux/actions/integrations';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getOutgoingOAuthConnections} from 'mattermost-redux/selectors/entities/integrations';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/actions/integrations';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getOutgoingOAuthConnections} from '2chats-redux/selectors/entities/integrations';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import LocalizedPlaceholderInput from 'components/localized_placeholder_input';
 import LoadingSpinner from 'components/widgets/loading/loading_spinner';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -228,8 +228,8 @@ describe('components/analytics/system_analytics/system_analytics.tsx', () => {
             },
             plugins: {
                 siteStatsHandlers: {
-                    'com.mattermost.calls': () => callsStats,
-                    'com.mattermost.playbooks': () => playbooksStats,
+                    'com.2chats.calls': () => callsStats,
+                    'com.2chats.playbooks': () => playbooksStats,
                 },
             },
         };
@@ -241,11 +241,11 @@ describe('components/analytics/system_analytics/system_analytics.tsx', () => {
 
         expect(screen.getByTestId('totalPosts')).toHaveTextContent('45');
         expect(screen.getByTestId('totalPostsLineChart')).toBeInTheDocument();
-        expect(screen.getByTestId('com.mattermost.playbooks.playbook_count')).toHaveTextContent('45');
-        expect(screen.getByTestId('com.mattermost.playbooks.playbook_run_count')).toHaveTextContent('45');
+        expect(screen.getByTestId('com.2chats.playbooks.playbook_count')).toHaveTextContent('45');
+        expect(screen.getByTestId('com.2chats.playbooks.playbook_run_count')).toHaveTextContent('45');
 
-        expect(screen.getByTestId('com.mattermost.calls.calls_count')).toHaveTextContent('1000');
-        expect(screen.getByTestId('com.mattermost.calls.calls_sessions_count')).toHaveTextContent('10000');
+        expect(screen.getByTestId('com.2chats.calls.calls_count')).toHaveTextContent('1000');
+        expect(screen.getByTestId('com.2chats.calls.calls_sessions_count')).toHaveTextContent('10000');
 
         expect(screen.getByText('Calls per channel')).toBeInTheDocument();
         expect(screen.getByText('Calls per day')).toBeInTheDocument();

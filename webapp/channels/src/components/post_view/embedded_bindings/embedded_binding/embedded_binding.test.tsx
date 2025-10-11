@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 
-import type {AppBinding} from '@mattermost/types/apps';
-import type {MessageAttachment as MessageAttachmentType} from '@mattermost/types/message_attachments';
-import type {Post} from '@mattermost/types/posts';
+import type {AppBinding} from '@2chats/types/apps';
+import type {MessageAttachment as MessageAttachmentType} from '@2chats/types/message_attachments';
+import type {Post} from '@2chats/types/posts';
 
 import EmbeddedBinding from './embedded_binding';
 
@@ -64,7 +64,7 @@ describe('components/post_view/embedded_bindings/embedded_binding', () => {
         const props = {
             ...baseProps,
             attachment: {
-                title: 'Do you like https://mattermost.com?',
+                title: 'Do you like https://2chats.com?',
             } as MessageAttachmentType,
         };
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
@@ -13,7 +13,7 @@ describe('components/FormattedMarkdownMessage', () => {
     test('should render message', () => {
         const props = {
             id: 'test.foo',
-            defaultMessage: '**bold** *italic* [link](https://mattermost.com/) <br/> [link target blank](!https://mattermost.com/)',
+            defaultMessage: '**bold** *italic* [link](https://2chats.com/) <br/> [link target blank](!https://2chats.com/)',
         };
         const wrapper = mount(wrapProvider(<FormattedMarkdownMessage {...props}/>));
         expect(wrapper).toMatchSnapshot();
@@ -58,7 +58,7 @@ describe('components/FormattedMarkdownMessage', () => {
             id: 'test.vals',
             defaultMessage: '*Hi* {petName}!',
             values: {
-                petName: 'http://www.mattermost.com',
+                petName: 'http://www.2chats.com',
             },
             disableLinks: true,
         };
@@ -69,7 +69,7 @@ describe('components/FormattedMarkdownMessage', () => {
 
 export function wrapProvider(el: JSX.Element) {
     const enTranslationData = {
-        'test.foo': '**bold** *italic* [link](https://mattermost.com/) <br/> [link target blank](!https://mattermost.com/)',
+        'test.foo': '**bold** *italic* [link](https://2chats.com/) <br/> [link target blank](!https://2chats.com/)',
         'test.bar': '<b>hello</b> <script>var malicious = true;</script> world!',
         'test.vals': '*Hi* {petName}!',
     };

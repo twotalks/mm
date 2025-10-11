@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {getCloudCustomer} from 'mattermost-redux/actions/cloud';
-import {getCloudErrors} from 'mattermost-redux/selectors/entities/cloud';
+import {getCloudCustomer} from '2chats-redux/actions/cloud';
+import {getCloudErrors} from '2chats-redux/selectors/entities/cloud';
 
 import CloudFetchError from 'components/cloud_fetch_error';
 import AdminHeader from 'components/widgets/admin_console/admin_header';

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {createMemoryHistory} from 'history';
 import React from 'react';
 import type {Props as AutoSizerProps} from 'react-virtualized-auto-sizer';
 
-import {Permissions} from 'mattermost-redux/constants';
+import {Permissions} from '2chats-redux/constants';
 
 import ChannelController from 'components/channel_layout/channel_controller';
 

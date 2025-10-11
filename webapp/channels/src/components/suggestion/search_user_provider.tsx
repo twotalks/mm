@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage} from 'react-intl';
 
-import type {UserAutocomplete} from '@mattermost/types/autocomplete';
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserAutocomplete} from '@2chats/types/autocomplete';
+import type {UserProfile} from '@2chats/types/users';
 
 import SharedUserIndicator from 'components/shared_user_indicator';
 import BotTag from 'components/widgets/tag/bot_tag';

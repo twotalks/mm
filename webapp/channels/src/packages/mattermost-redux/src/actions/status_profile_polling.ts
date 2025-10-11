@@ -1,23 +1,23 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {PostList, Post, PostAcknowledgement, PostEmbed, PostPreviewMetadata} from '@mattermost/types/posts';
-import type {UserProfile} from '@mattermost/types/users';
+import type {PostList, Post, PostAcknowledgement, PostEmbed, PostPreviewMetadata} from '@2chats/types/posts';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getGroupsByNames} from 'mattermost-redux/actions/groups';
-import {getNeededAtMentionedUsernamesAndGroups} from 'mattermost-redux/actions/posts';
+import {getGroupsByNames} from '2chats-redux/actions/groups';
+import {getNeededAtMentionedUsernamesAndGroups} from '2chats-redux/actions/posts';
 import {
     getProfilesByIds,
     getProfilesByUsernames,
     getStatusesByIds,
     maxUserIdsPerProfilesRequest,
     maxUserIdsPerStatusesRequest,
-} from 'mattermost-redux/actions/users';
-import {getCurrentUser, getCurrentUserId, getIsUserStatusesConfigEnabled, getUsers} from 'mattermost-redux/selectors/entities/common';
-import {getLicense, getUsersStatusAndProfileFetchingPollInterval} from 'mattermost-redux/selectors/entities/general';
-import {getUserStatuses} from 'mattermost-redux/selectors/entities/users';
-import type {ActionFunc, ActionFuncAsync, ThunkActionFunc} from 'mattermost-redux/types/actions';
-import {BackgroundDataLoader} from 'mattermost-redux/utils/data_loader';
+} from '2chats-redux/actions/users';
+import {getCurrentUser, getCurrentUserId, getIsUserStatusesConfigEnabled, getUsers} from '2chats-redux/selectors/entities/common';
+import {getLicense, getUsersStatusAndProfileFetchingPollInterval} from '2chats-redux/selectors/entities/general';
+import {getUserStatuses} from '2chats-redux/selectors/entities/users';
+import type {ActionFunc, ActionFuncAsync, ThunkActionFunc} from '2chats-redux/types/actions';
+import {BackgroundDataLoader} from '2chats-redux/utils/data_loader';
 
 /**
  * Adds list(s) of user id(s) to the status fetching poll. Which gets fetched based on user interval polling duration

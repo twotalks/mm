@@ -1,26 +1,26 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getPrevTrialLicense} from 'mattermost-redux/actions/admin';
-import {Permissions} from 'mattermost-redux/constants';
-import {getCloudSubscription, getSubscriptionProduct} from 'mattermost-redux/selectors/entities/cloud';
+import {getPrevTrialLicense} from '2chats-redux/actions/admin';
+import {Permissions} from '2chats-redux/constants';
+import {getCloudSubscription, getSubscriptionProduct} from '2chats-redux/selectors/entities/cloud';
 import {
     getConfig,
     getFirstAdminVisitMarketplaceStatus,
     getLicense,
     isMarketplaceEnabled,
-} from 'mattermost-redux/selectors/entities/general';
+} from '2chats-redux/selectors/entities/general';
 import {
     getInt,
     isCustomGroupsEnabled,
-} from 'mattermost-redux/selectors/entities/preferences';
-import {haveICurrentTeamPermission, haveISystemPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/preferences';
+import {haveICurrentTeamPermission, haveISystemPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import {openModal} from 'actions/views/modals';
 import {getIsMobileView} from 'selectors/views/browser';
@@ -41,7 +41,7 @@ function mapStateToProps(state: GlobalState) {
 
     const appDownloadLink = config.AppDownloadLink || '';
     const enableCommands = config.EnableCommands === 'true';
-    const siteName = config.SiteName || 'Mattermost';
+    const siteName = config.SiteName || '2CHATS';
     const enableIncomingWebhooks = config.EnableIncomingWebhooks === 'true';
     const enableOAuthServiceProvider = config.EnableOAuthServiceProvider === 'true';
     const enableOutgoingWebhooks = config.EnableOutgoingWebhooks === 'true';

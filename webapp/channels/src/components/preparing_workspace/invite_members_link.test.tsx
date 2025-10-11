@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -9,7 +9,7 @@ import {fireEvent, render, screen} from 'tests/react_testing_utils';
 import InviteMembersLink from './invite_members_link';
 
 describe('components/preparing-workspace/invite_members_link', () => {
-    const inviteURL = 'https://invite-url.mattermost.com';
+    const inviteURL = 'https://invite-url.2chats.com';
 
     it('should match snapshot', () => {
         const component = withIntl(<InviteMembersLink inviteURL={inviteURL}/>);

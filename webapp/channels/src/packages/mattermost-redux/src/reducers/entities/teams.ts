@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {combineReducers} from 'redux';
 
-import type {Team, TeamMembership, TeamUnread} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne, IDMappedObjects} from '@mattermost/types/utilities';
+import type {Team, TeamMembership, TeamUnread} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne, IDMappedObjects} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {AdminTypes, ChannelTypes, TeamTypes, UserTypes, SchemeTypes, GroupTypes} from 'mattermost-redux/action_types';
-import {teamListToMap} from 'mattermost-redux/utils/team_utils';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {AdminTypes, ChannelTypes, TeamTypes, UserTypes, SchemeTypes, GroupTypes} from '2chats-redux/action_types';
+import {teamListToMap} from '2chats-redux/utils/team_utils';
 
 function currentTeamId(state = '', action: MMReduxAction) {
     switch (action.type) {

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {ClientLicense} from '@mattermost/types/config';
+import type {ClientLicense} from '@2chats/types/config';
 
 import AlertBanner from 'components/alert_banner';
 import ExternalLink from 'components/external_link';
@@ -76,7 +76,7 @@ const TrialLicenseCard: React.FC<Props> = ({license}: Props) => {
     const cardTitle = (
         <FormattedMessage
             id='admin.license.trialCard.licenseExpiring'
-            defaultMessage='You’re currently on a free trial of our Mattermost {licenseType}.'
+            defaultMessage='You’re currently on a free trial of our 2CHATS {licenseType}.'
             values={{
                 licenseType: getSkuDisplayName(license.SkuShortName, license.IsGovSku === 'true'),
             }}

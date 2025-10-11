@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {addUsersToGroup, archiveGroup, removeUsersFromGroup, restoreGroup} from 'mattermost-redux/actions/groups';
-import {Permissions} from 'mattermost-redux/constants';
-import {getGroup as getGroupById, isMyGroup} from 'mattermost-redux/selectors/entities/groups';
-import {haveIGroupPermission} from 'mattermost-redux/selectors/entities/roles';
+import {addUsersToGroup, archiveGroup, removeUsersFromGroup, restoreGroup} from '2chats-redux/actions/groups';
+import {Permissions} from '2chats-redux/constants';
+import {getGroup as getGroupById, isMyGroup} from '2chats-redux/selectors/entities/groups';
+import {haveIGroupPermission} from '2chats-redux/selectors/entities/roles';
 
 import {openModal} from 'actions/views/modals';
 

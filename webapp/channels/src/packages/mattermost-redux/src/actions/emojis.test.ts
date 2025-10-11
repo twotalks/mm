@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import fs from 'fs';
 
 import nock from 'nock';
 
-import * as Actions from 'mattermost-redux/actions/emojis';
-import {Client4} from 'mattermost-redux/client';
+import * as Actions from '2chats-redux/actions/emojis';
+import {Client4} from '2chats-redux/client';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';
@@ -28,7 +28,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('createCustomEmoji', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').
@@ -50,7 +50,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('getCustomEmojis', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').
@@ -79,7 +79,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('deleteCustomEmoji', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').
@@ -140,7 +140,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('searchCustomEmojis', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').
@@ -168,7 +168,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('autocompleteCustomEmojis', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').
@@ -197,7 +197,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('getCustomEmoji', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').
@@ -225,7 +225,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('getCustomEmojiByName', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').
@@ -335,7 +335,7 @@ describe('Actions.Emojis', () => {
     });
 
     it('getCustomEmojisInText', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/emoji').

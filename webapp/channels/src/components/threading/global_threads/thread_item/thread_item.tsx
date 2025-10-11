@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,19 +7,19 @@ import type {MouseEvent, KeyboardEvent} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {DotsVerticalIcon} from '@mattermost/compass-icons/components';
-import type {Channel} from '@mattermost/types/channels';
-import type {Post} from '@mattermost/types/posts';
-import {PostPriority} from '@mattermost/types/posts';
-import type {UserThread} from '@mattermost/types/threads';
+import {DotsVerticalIcon} from '@2chats/compass-icons/components';
+import type {Channel} from '@2chats/types/channels';
+import type {Post} from '@2chats/types/posts';
+import {PostPriority} from '@2chats/types/posts';
+import type {UserThread} from '@2chats/types/threads';
 
-import {getChannel as fetchChannel} from 'mattermost-redux/actions/channels';
-import {markLastPostInThreadAsUnread, updateThreadRead} from 'mattermost-redux/actions/threads';
-import {getMissingProfilesByIds} from 'mattermost-redux/actions/users';
-import {Posts} from 'mattermost-redux/constants';
-import {getInt} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import {ensureString} from 'mattermost-redux/utils/post_utils';
+import {getChannel as fetchChannel} from '2chats-redux/actions/channels';
+import {markLastPostInThreadAsUnread, updateThreadRead} from '2chats-redux/actions/threads';
+import {getMissingProfilesByIds} from '2chats-redux/actions/users';
+import {Posts} from '2chats-redux/constants';
+import {getInt} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import {ensureString} from '2chats-redux/utils/post_utils';
 
 import {manuallyMarkThreadAsUnread} from 'actions/views/threads';
 import {getIsMobileView} from 'selectors/views/browser';

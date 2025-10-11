@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {Command, IncomingWebhook, OutgoingWebhook, OAuthApp, OutgoingOAuthConnection, DialogArgs} from '@mattermost/types/integrations';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {Command, IncomingWebhook, OutgoingWebhook, OAuthApp, OutgoingOAuthConnection, DialogArgs} from '@2chats/types/integrations';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {IntegrationTypes, UserTypes, ChannelTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {IntegrationTypes, UserTypes, ChannelTypes} from '2chats-redux/action_types';
 
 function incomingHooks(state: IDMappedObjects<IncomingWebhook> = {}, action: MMReduxAction) {
     switch (action.type) {

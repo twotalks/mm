@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import {getChannelByNameAndTeamName, getChannelMember, joinChannel} from 'mattermost-redux/actions/channels';
-import {getUserByEmail} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
+import {getChannelByNameAndTeamName, getChannelMember, joinChannel} from '2chats-redux/actions/channels';
+import {getUserByEmail} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
 
 import {emitChannelClickEvent} from 'actions/global_actions';
 
@@ -18,7 +18,7 @@ import {
     getPathFromIdentifier,
 } from 'components/channel_layout/channel_identifier_router/actions';
 
-import TestHelper from 'packages/mattermost-redux/test/test_helper';
+import TestHelper from 'packages/2chats-redux/test/test_helper';
 import mockStore from 'tests/test_store';
 import {joinPrivateChannelPrompt} from 'utils/channel_utils';
 
@@ -28,13 +28,13 @@ jest.mock('actions/global_actions', () => ({
     emitChannelClickEvent: jest.fn(),
 }));
 
-jest.mock('mattermost-redux/actions/channels', () => ({
+jest.mock('2chats-redux/actions/channels', () => ({
     joinChannel: jest.fn(() => ({type: '', data: {channel: {id: 'channel_id3', name: 'achannel3', team_id: 'team_id1', type: 'O'}}})),
     getChannelByNameAndTeamName: jest.fn(() => ({type: '', data: {id: 'channel_id3', name: 'achannel3', team_id: 'team_id1', type: 'O'}})),
     getChannelMember: jest.fn(() => ({type: '', error: {}})),
 }));
 
-jest.mock('mattermost-redux/actions/users', () => ({
+jest.mock('2chats-redux/actions/users', () => ({
     getUserByEmail: jest.fn(() => ({type: '', data: {id: 'user_id3', email: 'user3@bladekick.com', username: 'user3'}})),
     getUser: jest.fn(() => ({type: '', data: {id: 'user_id3', email: 'user3@bladekick.com', username: 'user3'}})),
 }));

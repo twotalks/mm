@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import type {UserTimezone} from '@mattermost/types/users';
+import type {UserTimezone} from '@2chats/types/users';
 
-import {getBool} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTimezoneFull} from 'mattermost-redux/selectors/entities/timezone';
-import {getUserCurrentTimezone} from 'mattermost-redux/utils/timezone_utils';
+import {getBool} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTimezoneFull} from '2chats-redux/selectors/entities/timezone';
+import {getUserCurrentTimezone} from '2chats-redux/utils/timezone_utils';
 
 import {Preferences} from 'utils/constants';
 

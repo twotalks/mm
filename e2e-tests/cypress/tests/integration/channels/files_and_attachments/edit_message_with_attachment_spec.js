@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -29,7 +29,7 @@ describe('Edit Message with Attachment', () => {
 
     it('MM-T2268 - Edit Message with Attachment', () => {
         // # Upload file
-        cy.get('#fileUploadInput').attachFile('mattermost-icon.png');
+        cy.get('#fileUploadInput').attachFile('2chats-icon.png');
 
         // # Wait for file to upload
         cy.wait(TIMEOUTS.TWO_SEC);

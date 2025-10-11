@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -9,12 +9,12 @@ import {useDispatch} from 'react-redux';
 
 import './convert_gm_to_channel_modal.scss';
 
-import {GenericModal} from '@mattermost/components';
-import type {Channel} from '@mattermost/types/channels';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import {GenericModal} from '@2chats/components';
+import type {Channel} from '@2chats/types/channels';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import {getGroupMessageMembersCommonTeams} from 'actions/team_actions';
 

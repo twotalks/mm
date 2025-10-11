@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -247,7 +247,7 @@ describe('wrapEmojis', () => {
         ]);
     });
 
-    test('should properly handle unsupported emojis', () => {
+    test('should properly handle  emojis', () => {
         const input = 'this is 🤟 a test';
 
         expect(wrapEmojis(input)).toEqual([

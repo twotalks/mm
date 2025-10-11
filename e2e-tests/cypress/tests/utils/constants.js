@@ -1,22 +1,22 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 export const FEEDBACK_EMAIL = 'test@example.com';
-export const ABOUT_LINK = 'https://mattermost.com/pl/about-mattermost';
-export const ASK_COMMUNITY_LINK = 'https://mattermost.com/pl/default-ask-mattermost-community/';
-export const HELP_LINK = 'https://mattermost.com/pl/help/';
-export const PRIVACY_POLICY_LINK = 'https://mattermost.com/pl/privacy-policy/';
-export const REPORT_A_PROBLEM_LINK = 'https://mattermost.com/pl/report-a-bug';
-export const TERMS_OF_SERVICE_LINK = 'https://mattermost.com/pl/terms-of-use/';
-export const MATTERMOST_USER_GUIDE = 'https://docs.mattermost.com/guides/use-mattermost.html';
+export const ABOUT_LINK = 'https://2chats.com/pl/about-2chats';
+export const ASK_COMMUNITY_LINK = 'https://2chats.com/pl/default-ask-2chats-community/';
+export const HELP_LINK = 'https://2chats.com/pl/help/';
+export const PRIVACY_POLICY_LINK = 'https://2chats.com/pl/privacy-policy/';
+export const REPORT_A_PROBLEM_LINK = 'https://2chats.com/pl/report-a-bug';
+export const TERMS_OF_SERVICE_LINK = 'https://2chats.com/pl/terms-of-use/';
+export const MATTERMOST_USER_GUIDE = 'https://docs.2chats.com/guides/use-2chats.html';
 
 export const CLOUD = 'Cloud';
 export const E20 = 'E20';
 export const TEAM = 'Team';
 
 export const FixedPublicLinks = {
-    TermsOfService: 'https://mattermost.com/pl/terms-of-use/',
-    PrivacyPolicy: 'https://mattermost.com/pl/privacy-policy/',
+    TermsOfService: 'https://2chats.com/pl/terms-of-use/',
+    PrivacyPolicy: 'https://2chats.com/pl/privacy-policy/',
 };
 
 export const SupportSettings = {

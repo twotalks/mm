@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {AppBinding} from '@mattermost/types/apps';
+import type {AppBinding} from '@2chats/types/apps';
 
-import {Permissions} from 'mattermost-redux/constants';
-import {AppBindingLocations} from 'mattermost-redux/constants/apps';
+import {Permissions} from '2chats-redux/constants';
+import {AppBindingLocations} from '2chats-redux/constants/apps';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import {renderWithContext, screen} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
 
@@ -42,7 +42,7 @@ describe('components/app_bar/app_bar', () => {
             location: AppBindingLocations.CHANNEL_HEADER_ICON,
             bindings: [
                 {
-                    app_id: 'com.mattermost.zendesk',
+                    app_id: 'com.2chats.zendesk',
                     label: 'Create Subscription',
                 },
             ],

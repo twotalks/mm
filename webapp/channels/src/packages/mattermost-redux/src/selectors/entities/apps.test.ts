@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppBinding} from '@mattermost/types/apps';
-import type {GlobalState} from '@mattermost/types/store';
+import type {AppBinding} from '@2chats/types/apps';
+import type {GlobalState} from '@2chats/types/store';
 
-import {AppBindingLocations} from 'mattermost-redux/constants/apps';
-import * as Selectors from 'mattermost-redux/selectors/entities/apps';
+import {AppBindingLocations} from '2chats-redux/constants/apps';
+import * as Selectors from '2chats-redux/selectors/entities/apps';
 
 const makeNewState = (pluginEnabled: boolean, flag?: string, bindings?: AppBinding[]) => ({
     entities: {

@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import {updateThreadRead} from 'mattermost-redux/actions/threads';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getThread} from 'mattermost-redux/selectors/entities/threads';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {updateThreadRead} from '2chats-redux/actions/threads';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getThread} from '2chats-redux/selectors/entities/threads';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {isThreadManuallyUnread, isThreadOpen} from 'selectors/views/threads';
 

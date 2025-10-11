@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {Role} from '@mattermost/types/roles';
+import type {Role} from '@2chats/types/roles';
 
-import Permissions from 'mattermost-redux/constants/permissions';
+import Permissions from '2chats-redux/constants/permissions';
 
 import PermissionSystemSchemeSettings from 'components/admin_console/permission_schemes_settings/permission_system_scheme_settings/permission_system_scheme_settings';
 

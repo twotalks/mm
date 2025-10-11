@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useEffect} from 'react';
@@ -6,13 +6,13 @@ import {useDispatch, useSelector} from 'react-redux';
 import {useRouteMatch} from 'react-router-dom';
 import type {AnyAction, Dispatch} from 'redux';
 
-import type {Channel} from '@mattermost/types/channels';
+import type {Channel} from '@2chats/types/channels';
 
-import {IntegrationTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {getChannelByTeamIdAndChannelName} from 'mattermost-redux/selectors/entities/channels';
-import {getTeamByName} from 'mattermost-redux/selectors/entities/teams';
-import {generateId} from 'mattermost-redux/utils/helpers';
+import {IntegrationTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {getChannelByTeamIdAndChannelName} from '2chats-redux/selectors/entities/channels';
+import {getTeamByName} from '2chats-redux/selectors/entities/teams';
+import {generateId} from '2chats-redux/utils/helpers';
 
 import {switchToChannel} from 'actions/views/channel';
 import {getLastViewedChannelNameByTeamName} from 'selectors/local_storage';

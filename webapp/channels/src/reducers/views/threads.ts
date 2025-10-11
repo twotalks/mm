@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import findKey from 'lodash/findKey';
 import {combineReducers} from 'redux';
 
-import {PostTypes, UserTypes} from 'mattermost-redux/action_types';
+import {PostTypes, UserTypes} from '2chats-redux/action_types';
 
 import {Threads, ActionTypes} from 'utils/constants';
 

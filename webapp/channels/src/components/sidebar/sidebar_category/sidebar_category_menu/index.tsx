@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useCallback, useMemo} from 'react';
@@ -14,14 +14,14 @@ import {
     ClockOutlineIcon,
     ChevronRightIcon,
     CheckIcon,
-} from '@mattermost/compass-icons/components';
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
-import {CategorySorting} from '@mattermost/types/channel_categories';
+} from '@2chats/compass-icons/components';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
+import {CategorySorting} from '@2chats/types/channel_categories';
 
-import {setCategoryMuted, setCategorySorting} from 'mattermost-redux/actions/channel_categories';
-import {readMultipleChannels} from 'mattermost-redux/actions/channels';
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
-import {shouldShowUnreadsCategory} from 'mattermost-redux/selectors/entities/preferences';
+import {setCategoryMuted, setCategorySorting} from '2chats-redux/actions/channel_categories';
+import {readMultipleChannels} from '2chats-redux/actions/channels';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
+import {shouldShowUnreadsCategory} from '2chats-redux/selectors/entities/preferences';
 
 import {openModal} from 'actions/views/modals';
 import {makeGetUnreadIdsForCategory} from 'selectors/views/channel_sidebar';

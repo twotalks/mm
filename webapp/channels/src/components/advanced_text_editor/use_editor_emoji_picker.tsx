@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {flip, offset, shift} from '@floating-ui/react';
@@ -7,11 +7,11 @@ import React, {useCallback, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {EmoticonHappyOutlineIcon} from '@mattermost/compass-icons/components';
-import type {Emoji} from '@mattermost/types/emojis';
+import {EmoticonHappyOutlineIcon} from '@2chats/compass-icons/components';
+import type {Emoji} from '@2chats/types/emojis';
 
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getEmojiName} from 'mattermost-redux/utils/emoji_utils';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getEmojiName} from '2chats-redux/utils/emoji_utils';
 
 import useDidUpdate from 'components/common/hooks/useDidUpdate';
 import useEmojiPicker, {useEmojiPickerOffset} from 'components/emoji_picker/use_emoji_picker';

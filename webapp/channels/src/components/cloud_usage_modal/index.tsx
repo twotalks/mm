@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import {GenericModal} from '@mattermost/components';
-import type {Limits} from '@mattermost/types/cloud';
+import {GenericModal} from '@2chats/components';
+import type {Limits} from '@2chats/types/cloud';
 
 import useGetLimits from 'components/common/hooks/useGetLimits';
 import useGetUsage from 'components/common/hooks/useGetUsage';

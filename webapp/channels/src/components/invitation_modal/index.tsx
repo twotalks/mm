@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,18 +6,18 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel} from '@mattermost/types/channels';
+import type {Channel} from '@2chats/types/channels';
 
-import {searchChannels as reduxSearchChannels} from 'mattermost-redux/actions/channels';
-import {regenerateTeamInviteId} from 'mattermost-redux/actions/teams';
-import {getProfiles, searchProfiles as reduxSearchProfiles} from 'mattermost-redux/actions/users';
-import {Permissions} from 'mattermost-redux/constants';
-import {getCurrentChannel, getChannelsInCurrentTeam, getChannelsNameMapInCurrentTeam} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {haveIChannelPermission, haveICurrentTeamPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeam, getCurrentTeamId, getTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
-import {isAdmin} from 'mattermost-redux/utils/user_utils';
+import {searchChannels as reduxSearchChannels} from '2chats-redux/actions/channels';
+import {regenerateTeamInviteId} from '2chats-redux/actions/teams';
+import {getProfiles, searchProfiles as reduxSearchProfiles} from '2chats-redux/actions/users';
+import {Permissions} from '2chats-redux/constants';
+import {getCurrentChannel, getChannelsInCurrentTeam, getChannelsNameMapInCurrentTeam} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {haveIChannelPermission, haveICurrentTeamPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeam, getCurrentTeamId, getTeam} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
+import {isAdmin} from '2chats-redux/utils/user_utils';
 
 import {
     sendMembersInvites,

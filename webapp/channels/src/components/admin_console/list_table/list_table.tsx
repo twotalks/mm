@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {SortDirection, Table} from '@tanstack/react-table';
@@ -12,7 +12,7 @@ import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 import ReactSelect, {components} from 'react-select';
 import type {IndicatorsContainerProps, OnChangeValue} from 'react-select';
 
-import {DragVerticalIcon} from '@mattermost/compass-icons/components';
+import {DragVerticalIcon} from '@2chats/compass-icons/components';
 
 import LoadingSpinner from 'components/widgets/loading/loading_spinner';
 

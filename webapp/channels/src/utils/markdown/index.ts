@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import marked from 'marked';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getAutolinkedUrlSchemes, getConfig} from 'mattermost-redux/selectors/entities/general';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getAutolinkedUrlSchemes, getConfig} from '2chats-redux/selectors/entities/general';
 
 import store from 'stores/redux_store';
 

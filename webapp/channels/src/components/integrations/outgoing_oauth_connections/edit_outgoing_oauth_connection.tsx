@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useState} from 'react';
 import {FormattedMessage, defineMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {OutgoingOAuthConnection} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
+import type {OutgoingOAuthConnection} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
 
-import {editOutgoingOAuthConnection, getOutgoingOAuthConnection} from 'mattermost-redux/actions/integrations';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getOutgoingOAuthConnections} from 'mattermost-redux/selectors/entities/integrations';
+import {editOutgoingOAuthConnection, getOutgoingOAuthConnection} from '2chats-redux/actions/integrations';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getOutgoingOAuthConnections} from '2chats-redux/selectors/entities/integrations';
 
 import ConfirmModal from 'components/confirm_modal';
 import LoadingScreen from 'components/loading_screen';

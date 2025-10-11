@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import {CategorySorting} from '@mattermost/types/channel_categories';
+import {CategorySorting} from '@2chats/types/channel_categories';
 
-import {Client4} from 'mattermost-redux/client';
-import {getAllCategoriesByIds, getCategory} from 'mattermost-redux/selectors/entities/channel_categories';
-import {isFavoriteChannel} from 'mattermost-redux/selectors/entities/channels';
-import TestHelper, {DEFAULT_SERVER} from 'mattermost-redux/test/test_helper';
-import configureStore from 'mattermost-redux/test/test_store';
+import {Client4} from '2chats-redux/client';
+import {getAllCategoriesByIds, getCategory} from '2chats-redux/selectors/entities/channel_categories';
+import {isFavoriteChannel} from '2chats-redux/selectors/entities/channels';
+import TestHelper, {DEFAULT_SERVER} from '2chats-redux/test/test_helper';
+import configureStore from '2chats-redux/test/test_store';
 
 import * as Actions from './channel_categories';
 

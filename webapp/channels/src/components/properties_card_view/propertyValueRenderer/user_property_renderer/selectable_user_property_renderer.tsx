@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl} from 'react-intl';
 
-import type {PropertyField} from '@mattermost/types/properties';
+import type {PropertyField} from '@2chats/types/properties';
 
 import './selectable_user_property_renderer.scss';
 import {UserSelector} from 'components/admin_console/content_flagging/user_multiselector/user_multiselector';

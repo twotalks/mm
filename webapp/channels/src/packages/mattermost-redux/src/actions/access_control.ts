@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {AccessControlPoliciesResult, AccessControlPolicy, AccessControlTestResult} from '@mattermost/types/access_control';
-import type {ChannelSearchOpts, ChannelsWithTotalCount} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
+import type {AccessControlPoliciesResult, AccessControlPolicy, AccessControlTestResult} from '@2chats/types/access_control';
+import type {ChannelSearchOpts, ChannelsWithTotalCount} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
 
-import {AdminTypes, ChannelTypes, UserTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {AdminTypes, ChannelTypes, UserTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {bindClientFunc, forceLogoutIfNecessary} from './helpers';
 

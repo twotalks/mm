@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {UseFloatingOptions, UseFloatingReturn} from '@floating-ui/react';
@@ -18,7 +18,7 @@ import {
 import React, {useCallback} from 'react';
 import {useSelector} from 'react-redux';
 
-import type {Emoji} from '@mattermost/types/emojis';
+import type {Emoji} from '@2chats/types/emojis';
 
 import {getIsMobileView} from 'selectors/views/browser';
 

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Column, CoreColumn} from '@tanstack/react-table';
 import React from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import type {UserReport} from '@mattermost/types/reports';
+import type {UserReport} from '@2chats/types/reports';
 
 import * as Menu from 'components/menu';
 import Input from 'components/widgets/inputs/input/input';

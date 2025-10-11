@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import {favoriteChannel, unfavoriteChannel} from 'mattermost-redux/actions/channels';
+import {favoriteChannel, unfavoriteChannel} from '2chats-redux/actions/channels';
 
 import * as Menu from 'components/menu';
 

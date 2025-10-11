@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import * as PostList from 'mattermost-redux/utils/post_list';
+import * as PostList from '2chats-redux/utils/post_list';
 
 import NotificationSeparator from 'components/widgets/separator/notification-separator';
 

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
 
 import AlertIcon from 'components/widgets/icons/alert_icon';
 import EmailIcon from 'components/widgets/icons/mail_icon';

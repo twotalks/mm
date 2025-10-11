@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {updateApproximateViewTime} from 'mattermost-redux/actions/channels';
-import {getCustomProfileAttributeFields} from 'mattermost-redux/actions/general';
-import {autoUpdateTimezone} from 'mattermost-redux/actions/timezone';
-import {getChannel, getCurrentChannelId, isManuallyUnread} from 'mattermost-redux/selectors/entities/channels';
-import {getLicense, getConfig, getFeatureFlagValue} from 'mattermost-redux/selectors/entities/general';
-import {getCurrentUser, shouldShowTermsOfService} from 'mattermost-redux/selectors/entities/users';
+import {updateApproximateViewTime} from '2chats-redux/actions/channels';
+import {getCustomProfileAttributeFields} from '2chats-redux/actions/general';
+import {autoUpdateTimezone} from '2chats-redux/actions/timezone';
+import {getChannel, getCurrentChannelId, isManuallyUnread} from '2chats-redux/selectors/entities/channels';
+import {getLicense, getConfig, getFeatureFlagValue} from '2chats-redux/selectors/entities/general';
+import {getCurrentUser, shouldShowTermsOfService} from '2chats-redux/selectors/entities/users';
 
 import {getChannelURL} from 'selectors/urls';
 

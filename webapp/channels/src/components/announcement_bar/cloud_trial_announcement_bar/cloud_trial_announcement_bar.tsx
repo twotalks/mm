@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
-import {AlertCircleOutlineIcon, AlertOutlineIcon} from '@mattermost/compass-icons/components';
-import type {Subscription} from '@mattermost/types/cloud';
-import type {PreferenceType} from '@mattermost/types/preferences';
-import type {UserProfile} from '@mattermost/types/users';
+import {AlertCircleOutlineIcon, AlertOutlineIcon} from '@2chats/compass-icons/components';
+import type {Subscription} from '@2chats/types/cloud';
+import type {PreferenceType} from '@2chats/types/preferences';
+import type {UserProfile} from '@2chats/types/users';
 
 import type {UseOpenPricingModalReturn} from 'components/common/hooks/useOpenPricingModal';
 import useOpenPricingModal from 'components/common/hooks/useOpenPricingModal';

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {areEqual} from 'react-window';
 import type {ListChildComponentProps} from 'react-window';
 
-import type {CustomEmoji, Emoji, SystemEmoji} from '@mattermost/types/emojis';
+import type {CustomEmoji, Emoji, SystemEmoji} from '@2chats/types/emojis';
 
 import EmojiPickerCategorySection from 'components/emoji_picker/components/emoji_picker_category_row';
 import EmojiPickerItem from 'components/emoji_picker/components/emoji_picker_item';

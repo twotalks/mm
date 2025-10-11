@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-jest.mock('mattermost-redux/actions/users');
+jest.mock('2chats-redux/actions/users');
 
-import * as UserActions from 'mattermost-redux/actions/users';
+import * as UserActions from '2chats-redux/actions/users';
 
 import {
     activateMfa,

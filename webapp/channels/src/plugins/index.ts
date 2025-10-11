@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import regeneratorRuntime from 'regenerator-runtime';
 
-import type {PluginManifest, ClientPluginManifest} from '@mattermost/types/plugins';
+import type {PluginManifest, ClientPluginManifest} from '@2chats/types/plugins';
 
-import {Client4} from 'mattermost-redux/client';
-import {Preferences} from 'mattermost-redux/constants';
-import {getConfig, isPerformanceDebuggingEnabled} from 'mattermost-redux/selectors/entities/general';
-import {getBool} from 'mattermost-redux/selectors/entities/preferences';
+import {Client4} from '2chats-redux/client';
+import {Preferences} from '2chats-redux/constants';
+import {getConfig, isPerformanceDebuggingEnabled} from '2chats-redux/selectors/entities/general';
+import {getBool} from '2chats-redux/selectors/entities/preferences';
 
 import {unregisterAdminConsolePlugin} from 'actions/admin_actions';
 import {unregisterPluginTranslationsSource} from 'actions/views/root';

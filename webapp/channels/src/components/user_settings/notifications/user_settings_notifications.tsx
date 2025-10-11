@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
@@ -11,16 +11,16 @@ import type {InputProps, OnChangeValue, StylesConfig} from 'react-select';
 import {components} from 'react-select';
 import CreatableReactSelect from 'react-select/creatable';
 
-import {LightbulbOutlineIcon} from '@mattermost/compass-icons/components';
-import type {PreferencesType} from '@mattermost/types/preferences';
-import type {UserNotifyProps, UserProfile} from '@mattermost/types/users';
+import {LightbulbOutlineIcon} from '@2chats/compass-icons/components';
+import type {PreferencesType} from '@2chats/types/preferences';
+import type {UserNotifyProps, UserProfile} from '@2chats/types/users';
 
 import ExternalLink from 'components/external_link';
 import SettingItem from 'components/setting_item';
 import SettingItemMax from 'components/setting_item_max';
 import RestrictedIndicator from 'components/widgets/menu/menu_items/restricted_indicator';
 
-import Constants, {NotificationLevels, MattermostFeatures, LicenseSkus, UserSettingsNotificationSections} from 'utils/constants';
+import Constants, {NotificationLevels, 2CHATSFeatures, LicenseSkus, UserSettingsNotificationSections} from 'utils/constants';
 import {notificationSoundKeys, stopTryNotificationRing} from 'utils/notification_sounds';
 import {a11yFocus} from 'utils/utils';
 
@@ -744,7 +744,7 @@ class NotificationsTab extends React.PureComponent<Props, State> {
         const collapsedEditButtonWhenDisabled = (
             <RestrictedIndicator
                 blocked={this.props.isEnterpriseOrCloudOrSKUStarterFree && this.props.isEnterpriseReady}
-                feature={MattermostFeatures.HIGHLIGHT_WITHOUT_NOTIFICATION}
+                feature={2CHATSFeatures.HIGHLIGHT_WITHOUT_NOTIFICATION}
                 minimumPlanRequiredForFeature={LicenseSkus.Professional}
                 tooltipTitle={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.disabledTooltipTitle',
@@ -757,7 +757,7 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                 })}
                 titleAdminPreTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.titleAdminPreTrial',
-                    defaultMessage: 'Highlight keywords without notifications with Mattermost Professional',
+                    defaultMessage: 'Highlight keywords without notifications with 2CHATS Professional',
                 })}
                 messageAdminPreTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.messageAdminPreTrial',
@@ -765,7 +765,7 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                 })}
                 titleAdminPostTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.titleAdminPostTrial',
-                    defaultMessage: 'Highlight keywords without notifications with Mattermost Professional',
+                    defaultMessage: 'Highlight keywords without notifications with 2CHATS Professional',
                 })}
                 messageAdminPostTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.messageAdminPostTrial',
@@ -774,12 +774,12 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                 )}
                 titleEndUser={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.titleEndUser',
-                    defaultMessage: 'Highlight keywords without notifications with Mattermost Professional',
+                    defaultMessage: 'Highlight keywords without notifications with 2CHATS Professional',
                 })}
                 messageEndUser={this.props.intl.formatMessage(
                     {
                         id: 'user.settings.notifications.keywordsWithHighlight.userModal.messageEndUser',
-                        defaultMessage: 'Get the ability to passively highlight keywords that you care about.{br}{br}Request your admin to upgrade to Mattermost Professional to access this feature.',
+                        defaultMessage: 'Get the ability to passively highlight keywords that you care about.{br}{br}Request your admin to upgrade to 2CHATS Professional to access this feature.',
                     },
                     {
                         br: <br/>,
@@ -1029,7 +1029,7 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                                     a: (chunks) => ((
                                         <ExternalLink
                                             location='user_settings_notifications'
-                                            href='https://mattermost.com/pl/about-notifications'
+                                            href='https://2chats.com/pl/about-notifications'
                                             className='btn btn-link'
                                         >
                                             <LightbulbOutlineIcon className='circular-border'/>

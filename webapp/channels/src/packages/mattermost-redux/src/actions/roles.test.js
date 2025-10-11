@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import cloneDeep from 'lodash/cloneDeep';
 import nock from 'nock';
 
-import * as Actions from 'mattermost-redux/actions/roles';
-import {Client4} from 'mattermost-redux/client';
-import TestHelper from 'mattermost-redux/test/test_helper';
-import configureStore from 'mattermost-redux/test/test_store';
+import * as Actions from '2chats-redux/actions/roles';
+import {Client4} from '2chats-redux/client';
+import TestHelper from '2chats-redux/test/test_helper';
+import configureStore from '2chats-redux/test/test_store';
 
 import {RequestStatus} from '../constants';
 

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import type {OnChangeValue} from 'react-select';
 
-import {BellOffOutlineIcon} from '@mattermost/compass-icons/components';
-import {GenericModal} from '@mattermost/components';
-import type {Channel, ChannelMembership, ChannelNotifyProps} from '@mattermost/types/channels';
-import type {UserNotifyProps, UserProfile} from '@mattermost/types/users';
+import {BellOffOutlineIcon} from '@2chats/compass-icons/components';
+import {GenericModal} from '@2chats/components';
+import type {Channel, ChannelMembership, ChannelNotifyProps} from '@2chats/types/channels';
+import type {UserNotifyProps, UserProfile} from '@2chats/types/users';
 
 import AlertBanner from 'components/alert_banner';
 import CheckboxSettingItem from 'components/widgets/modals/components/checkbox_setting_item';
@@ -306,7 +306,7 @@ export default function ChannelNotificationsModal(props: Props) {
                 }
                 description={formatMessage({
                     id: 'channel_notifications.desktopNotificationsDesc',
-                    defaultMessage: 'Available on Chrome, Edge, Firefox, and the Mattermost Desktop App.',
+                    defaultMessage: 'Available on Chrome, Edge, Firefox, and the 2CHATS Desktop App.',
                 })}
                 content={desktopNotificationsSectionContent}
             />
@@ -326,7 +326,7 @@ export default function ChannelNotificationsModal(props: Props) {
                 }
                 description={formatMessage({
                     id: 'channel_notifications.mobileNotificationsDesc',
-                    defaultMessage: 'Notification alerts are pushed to your mobile device when there is activity in Mattermost.',
+                    defaultMessage: 'Notification alerts are pushed to your mobile device when there is activity in 2CHATS.',
                 })}
                 content={mobileNotificationsSectionContent}
             />

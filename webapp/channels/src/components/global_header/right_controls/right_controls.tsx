@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import type {ProductIdentifier} from '@mattermost/types/products';
+import type {ProductIdentifier} from '@2chats/types/products';
 
-import {isCurrentUserGuestUser} from 'mattermost-redux/selectors/entities/users';
+import {isCurrentUserGuestUser} from '2chats-redux/selectors/entities/users';
 
 import {OnboardingTourSteps, OnboardingTourStepsForGuestUsers} from 'components/tours';
 import {

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {Modal} from 'react-bootstrap';
 import {FormattedMessage, type IntlShape, defineMessage, injectIntl} from 'react-intl';
 
-import type {GroupCreateWithUserIds} from '@mattermost/types/groups';
-import type {UserProfile} from '@mattermost/types/users';
+import type {GroupCreateWithUserIds} from '@2chats/types/groups';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import AddUserToGroupMultiSelect from 'components/add_user_to_group_multiselect';
 import Input from 'components/widgets/inputs/input/input';

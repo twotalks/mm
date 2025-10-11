@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -10,15 +10,15 @@ import {FormattedMessage, defineMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import {useRouteMatch} from 'react-router-dom';
 
-import {GenericModal} from '@mattermost/components';
-import type {Emoji} from '@mattermost/types/emojis';
-import type {UserCustomStatus} from '@mattermost/types/users';
-import {CustomStatusDuration} from '@mattermost/types/users';
+import {GenericModal} from '@2chats/components';
+import type {Emoji} from '@2chats/types/emojis';
+import type {UserCustomStatus} from '@2chats/types/users';
+import {CustomStatusDuration} from '@2chats/types/users';
 
-import {setCustomStatusInitialisationState} from 'mattermost-redux/actions/preferences';
-import {setCustomStatus, unsetCustomStatus, removeRecentCustomStatus} from 'mattermost-redux/actions/users';
-import {Preferences} from 'mattermost-redux/constants';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
+import {setCustomStatusInitialisationState} from '2chats-redux/actions/preferences';
+import {setCustomStatus, unsetCustomStatus, removeRecentCustomStatus} from '2chats-redux/actions/users';
+import {Preferences} from '2chats-redux/constants';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
 
 import {loadCustomEmojisForRecentCustomStatuses} from 'actions/emoji_actions';
 import {closeModal} from 'actions/views/modals';
@@ -46,7 +46,7 @@ type Props = {
 };
 
 // This is the same limit set
-// https://github.com/mattermost/mattermost-server/pull/16835/files#diff-73c61af5954b16f5e3cb5ee786af9eb698f660eff0d65db5556949be5fb6e60bR15
+// https://github.com/2chats/2chats-server/pull/16835/files#diff-73c61af5954b16f5e3cb5ee786af9eb698f660eff0d65db5556949be5fb6e60bR15
 const CUSTOM_STATUS_TEXT_CHARACTER_LIMIT = 100;
 
 type DefaultUserCustomStatus = {

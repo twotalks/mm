@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useCallback, useEffect, useMemo} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {Post} from '@mattermost/types/posts';
-import type {UserThread} from '@mattermost/types/threads';
-import {threadIsSynthetic} from '@mattermost/types/threads';
+import type {Post} from '@2chats/types/posts';
+import type {UserThread} from '@2chats/types/threads';
+import {threadIsSynthetic} from '@2chats/types/threads';
 
-import {setThreadFollow, getThread as fetchThread} from 'mattermost-redux/actions/threads';
-import {Posts} from 'mattermost-redux/constants';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {makeGetThreadOrSynthetic} from 'mattermost-redux/selectors/entities/threads';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {setThreadFollow, getThread as fetchThread} from '2chats-redux/actions/threads';
+import {Posts} from '2chats-redux/constants';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {makeGetThreadOrSynthetic} from '2chats-redux/selectors/entities/threads';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {selectPost} from 'actions/views/rhs';
 

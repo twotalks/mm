@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import * as redux from 'react-redux';
 
-import type {Subscription, Product} from '@mattermost/types/cloud';
-import type {GlobalState} from '@mattermost/types/store';
-import type {UserProfile, UsersState} from '@mattermost/types/users';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {Subscription, Product} from '@2chats/types/cloud';
+import type {GlobalState} from '@2chats/types/store';
+import type {UserProfile, UsersState} from '@2chats/types/users';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import * as cloudActions from 'actions/cloud';
 

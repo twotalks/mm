@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import fs from 'fs';
 
 import nock from 'nock';
 
-import {FileTypes} from 'mattermost-redux/action_types';
-import * as Actions from 'mattermost-redux/actions/files';
-import {Client4} from 'mattermost-redux/client';
+import {FileTypes} from '2chats-redux/action_types';
+import * as Actions from '2chats-redux/actions/files';
+import {Client4} from '2chats-redux/client';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';
@@ -29,7 +29,7 @@ describe('Actions.Files', () => {
     it('getFilesForPost', async () => {
         const {basicClient4, basicChannel} = TestHelper;
         const testFileName = 'test.png';
-        const testImageData = fs.createReadStream(`src/packages/mattermost-redux/test/assets/images/${testFileName}`);
+        const testImageData = fs.createReadStream(`src/packages/2chats-redux/test/assets/images/${testFileName}`);
         const clientId = TestHelper.generateId();
 
         const imageFormData = new FormData();
@@ -77,7 +77,7 @@ describe('Actions.Files', () => {
             get(`/files/${fileId}/link`).
             query(true).
             reply(200, {
-                link: 'https://mattermost.com/files/ndans23ry2rtjd1z73g6i5f3fc/public?h=rE1-b2N1VVVMsAQssjwlfNawbVOwUy1TRDuTeGC_tys',
+                link: 'https://2chats.com/files/ndans23ry2rtjd1z73g6i5f3fc/public?h=rE1-b2N1VVVMsAQssjwlfNawbVOwUy1TRDuTeGC_tys',
             });
 
         await store.dispatch(Actions.getFilePublicLink(fileId));
@@ -85,7 +85,7 @@ describe('Actions.Files', () => {
         const state = store.getState();
 
         const filePublicLink = state.entities.files.filePublicLink.link;
-        expect('https://mattermost.com/files/ndans23ry2rtjd1z73g6i5f3fc/public?h=rE1-b2N1VVVMsAQssjwlfNawbVOwUy1TRDuTeGC_tys').toEqual(filePublicLink);
+        expect('https://2chats.com/files/ndans23ry2rtjd1z73g6i5f3fc/public?h=rE1-b2N1VVVMsAQssjwlfNawbVOwUy1TRDuTeGC_tys').toEqual(filePublicLink);
         expect(filePublicLink).toBeTruthy();
         expect(filePublicLink.length > 0).toBeTruthy();
     });

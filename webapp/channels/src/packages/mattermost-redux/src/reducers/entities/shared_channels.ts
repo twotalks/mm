@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 import type {AnyAction} from 'redux';
 
-import type {RemoteClusterInfo} from '@mattermost/types/shared_channels';
+import type {RemoteClusterInfo} from '@2chats/types/shared_channels';
 
 import SharedChannelTypes from '../../action_types/shared_channels';
 

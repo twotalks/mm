@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
@@ -32,7 +32,7 @@ export default function NotificationPermissionNeverGrantedSectionNotice(props: P
                 })}
                 text={intl.formatMessage({
                     id: 'user.settings.notifications.desktopAndMobile.notificationSection.permissionNeverGranted.message',
-                    defaultMessage: 'You\'re missing important message and call notifications from Mattermost. Mattermost notifications are disabled by this browser.',
+                    defaultMessage: 'You\'re missing important message and call notifications from 2CHATS. 2CHATS notifications are disabled by this browser.',
                 })}
                 primaryButton={{
                     text: intl.formatMessage({

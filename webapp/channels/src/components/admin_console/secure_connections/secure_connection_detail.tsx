@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {createColumnHelper, getCoreRowModel, getSortedRowModel, useReactTable, type ColumnDef} from '@tanstack/react-table';
@@ -10,10 +10,10 @@ import {useDispatch, useSelector} from 'react-redux';
 import {useHistory, useParams, useLocation} from 'react-router-dom';
 import styled from 'styled-components';
 
-import {GlobeIcon, LockIcon, PlusIcon, ArchiveOutlineIcon} from '@mattermost/compass-icons/components';
-import {isRemoteClusterPatch, type RemoteCluster} from '@mattermost/types/remote_clusters';
+import {GlobeIcon, LockIcon, PlusIcon, ArchiveOutlineIcon} from '@2chats/compass-icons/components';
+import {isRemoteClusterPatch, type RemoteCluster} from '@2chats/types/remote_clusters';
 
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
 
 import {setNavigationBlocked} from 'actions/admin_actions';
 

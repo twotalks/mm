@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {getBrowserInfo, getPlatformInfo} from './browser_info';
@@ -28,9 +28,9 @@ describe('utils/browser_info', () => {
     describe('getBrowserInfo', () => {
         const browserTestCases = [
             {
-                name: 'Mattermost Desktop App',
-                userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.6834.83 Electron/34.0.1 Safari/537.36 Mattermost/34.0.1',
-                expectedBrowser: 'Mattermost Desktop App',
+                name: '2CHATS Desktop App',
+                userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.6834.83 Electron/34.0.1 Safari/537.36 2CHATS/34.0.1',
+                expectedBrowser: '2CHATS Desktop App',
                 expectedVersion: '34.0.1',
             },
             {

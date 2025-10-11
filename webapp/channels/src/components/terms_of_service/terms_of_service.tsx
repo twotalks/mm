@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,10 +6,10 @@ import {Button} from 'react-bootstrap';
 import {FormattedMessage} from 'react-intl';
 import type {RouteComponentProps} from 'react-router';
 
-import type {TermsOfService as ReduxTermsOfService} from '@mattermost/types/terms_of_service';
+import type {TermsOfService as ReduxTermsOfService} from '@2chats/types/terms_of_service';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {memoizeResult} from 'mattermost-redux/utils/helpers';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {memoizeResult} from '2chats-redux/utils/helpers';
 
 import * as GlobalActions from 'actions/global_actions';
 

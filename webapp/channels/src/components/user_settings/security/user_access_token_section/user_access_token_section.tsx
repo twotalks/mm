@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {UserAccessToken, UserProfile} from '@mattermost/types/users';
+import type {UserAccessToken, UserProfile} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import * as UserUtils from 'mattermost-redux/utils/user_utils';
+import type {ActionResult} from '2chats-redux/types/actions';
+import * as UserUtils from '2chats-redux/utils/user_utils';
 
 import ConfirmModal from 'components/confirm_modal';
 import ExternalLink from 'components/external_link';
@@ -269,7 +269,7 @@ export default class UserAccessTokenSection extends React.PureComponent<Props, S
                     <p>
                         <FormattedMessage
                             id='user.settings.tokens.confirmDelete.description'
-                            defaultMessage={'Any integrations using this token will no longer be able to access the Mattermost API. You cannot undo this action.'}
+                            defaultMessage={'Any integrations using this token will no longer be able to access the 2CHATS API. You cannot undo this action.'}
                         />
                     </p>
                     <p>
@@ -466,7 +466,7 @@ export default class UserAccessTokenSection extends React.PureComponent<Props, S
                             ),
                             linkAPI: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://api.mattermost.com/#tag/authentication'
+                                    href='https://api.2chats.com/#tag/authentication'
                                     location='user_access_token_section'
                                 >
                                     {msg}
@@ -493,7 +493,7 @@ export default class UserAccessTokenSection extends React.PureComponent<Props, S
                             ),
                             linkAPI: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://api.mattermost.com/#tag/authentication'
+                                    href='https://api.2chats.com/#tag/authentication'
                                     location='user_access_token_section'
                                 >
                                     {msg}

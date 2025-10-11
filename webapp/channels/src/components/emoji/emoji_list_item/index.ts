@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {deleteCustomEmoji} from 'mattermost-redux/actions/emojis';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getUser, getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {deleteCustomEmoji} from '2chats-redux/actions/emojis';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import {getUser, getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {getDisplayNameByUser} from 'utils/utils';
 

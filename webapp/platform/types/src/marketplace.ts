@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AppManifest} from './apps';
@@ -16,7 +16,7 @@ export enum HostingType {
 }
 
 export enum AuthorType {
-    Mattermost = 'mattermost',
+    2CHATS = '2chats',
     Partner = 'partner',
     Community = 'community',
 }

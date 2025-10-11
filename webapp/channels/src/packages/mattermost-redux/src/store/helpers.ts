@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 import type {AnyAction, Reducer} from 'redux';
 import {enableBatching} from 'redux-batched-actions';
 
-import deepFreezeAndThrowOnMutation from 'mattermost-redux/utils/deep_freeze';
+import deepFreezeAndThrowOnMutation from '2chats-redux/utils/deep_freeze';
 
 export function createReducer(...reducerSets: Array<Record<string, Reducer>>) {
     // Merge each dictionary of reducers into a single combined reducer

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ReactWrapper} from 'enzyme';
@@ -6,7 +6,7 @@ import {mount, shallow} from 'enzyme';
 import React from 'react';
 import {IntlProvider} from 'react-intl';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
 import ManageTeamsModal from 'components/admin_console/manage_teams_modal/manage_teams_modal';
 

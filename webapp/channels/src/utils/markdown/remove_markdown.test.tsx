@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -116,7 +116,7 @@ describe('stripMarkdown', () => {
         },
         {
             description: 'heading: multiline with header and links',
-            inputText: '###### H6 header\n[link 1](https://mattermost.com) - [link 2](https://mattermost.com)',
+            inputText: '###### H6 header\n[link 1](https://2chats.com) - [link 2](https://2chats.com)',
             outputText: 'H6 header link 1 - link 2',
         },
         {

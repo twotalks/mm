@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useCallback} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
-import type {Group} from '@mattermost/types/groups';
+import type {Group} from '@2chats/types/groups';
 
 import AbstractList from 'components/admin_console/team_channel_settings/abstract_list';
 

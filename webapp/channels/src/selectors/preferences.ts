@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {getBool as getBoolPreference} from 'mattermost-redux/selectors/entities/preferences';
+import {getBool as getBoolPreference} from '2chats-redux/selectors/entities/preferences';
 
 import {Preferences} from 'utils/constants';
 

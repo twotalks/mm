@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {getCurrentUser, getCurrentUserId} from 'mattermost-redux/selectors/entities/common';
-import {getCurrentTeamId, getTeam} from 'mattermost-redux/selectors/entities/teams';
+import {getCurrentUser, getCurrentUserId} from '2chats-redux/selectors/entities/common';
+import {getCurrentTeamId, getTeam} from '2chats-redux/selectors/entities/teams';
 
 import {getTeamRedirectChannelIfIsAccesible} from 'actions/global_actions';
 import LocalStorageStore from 'stores/local_storage_store';

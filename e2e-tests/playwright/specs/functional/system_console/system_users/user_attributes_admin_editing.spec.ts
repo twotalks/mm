@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /**
@@ -13,12 +13,12 @@
  * For multi-language support, these assertions would need refactoring.
  */
 
-import {Team} from '@mattermost/types/teams';
-import {UserProfile} from '@mattermost/types/users';
-import {Client4} from '@mattermost/client';
-import {UserPropertyField} from '@mattermost/types/properties';
+import {Team} from '@2chats/types/teams';
+import {UserProfile} from '@2chats/types/users';
+import {Client4} from '@2chats/client';
+import {UserPropertyField} from '@2chats/types/properties';
 
-import {expect, test} from '@mattermost/playwright-lib';
+import {expect, test} from '@2chats/playwright-lib';
 
 import {
     CustomProfileAttribute,

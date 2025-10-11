@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useState} from 'react';
 import {useDispatch} from 'react-redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {StatusOK} from '@mattermost/types/client4';
-import type {ServerError} from '@mattermost/types/errors';
-import type {RemoteClusterPatch, RemoteCluster, RemoteClusterAcceptInvite} from '@mattermost/types/remote_clusters';
-import type {PartialExcept} from '@mattermost/types/utilities';
+import type {Channel} from '@2chats/types/channels';
+import type {StatusOK} from '@2chats/types/client4';
+import type {ServerError} from '@2chats/types/errors';
+import type {RemoteClusterPatch, RemoteCluster, RemoteClusterAcceptInvite} from '@2chats/types/remote_clusters';
+import type {PartialExcept} from '@2chats/types/utilities';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import {openModal} from 'actions/views/modals';
 

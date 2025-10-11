@@ -1,24 +1,24 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {AccessControlPolicy} from '@mattermost/types/access_control';
-import type {ClusterInfo, AnalyticsRow, AnalyticsState, AdminState} from '@mattermost/types/admin';
-import type {Audit} from '@mattermost/types/audits';
-import type {Compliance} from '@mattermost/types/compliance';
-import type {AdminConfig, EnvironmentConfig} from '@mattermost/types/config';
-import type {DataRetentionCustomPolicy} from '@mattermost/types/data_retention';
-import type {MixedUnlinkedGroupRedux} from '@mattermost/types/groups';
-import type {PluginRedux, PluginStatusRedux} from '@mattermost/types/plugins';
-import type {SamlCertificateStatus, SamlMetadataResponse} from '@mattermost/types/saml';
-import type {UserAccessToken, UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne, IDMappedObjects} from '@mattermost/types/utilities';
+import type {AccessControlPolicy} from '@2chats/types/access_control';
+import type {ClusterInfo, AnalyticsRow, AnalyticsState, AdminState} from '@2chats/types/admin';
+import type {Audit} from '@2chats/types/audits';
+import type {Compliance} from '@2chats/types/compliance';
+import type {AdminConfig, EnvironmentConfig} from '@2chats/types/config';
+import type {DataRetentionCustomPolicy} from '@2chats/types/data_retention';
+import type {MixedUnlinkedGroupRedux} from '@2chats/types/groups';
+import type {PluginRedux, PluginStatusRedux} from '@2chats/types/plugins';
+import type {SamlCertificateStatus, SamlMetadataResponse} from '@2chats/types/saml';
+import type {UserAccessToken, UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne, IDMappedObjects} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {AdminTypes, UserTypes} from 'mattermost-redux/action_types';
-import {Stats} from 'mattermost-redux/constants';
-import PluginState from 'mattermost-redux/constants/plugins';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {AdminTypes, UserTypes} from '2chats-redux/action_types';
+import {Stats} from '2chats-redux/constants';
+import PluginState from '2chats-redux/constants/plugins';
 
 function logs(state: string[] = [], action: MMReduxAction) {
     switch (action.type) {
@@ -560,7 +560,7 @@ function ldapGroups(state: Record<string, MixedUnlinkedGroupRedux> = {}, action:
         if (nextState[action.data]) {
             nextState[action.data] = {
                 ...nextState[action.data],
-                mattermost_group_id: undefined,
+                2chats_group_id: undefined,
                 has_syncables: undefined,
                 failed: false,
             };

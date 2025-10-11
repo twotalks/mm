@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React, {useRef, useMemo, memo, useEffect} from 'react';
 
-import {Client4} from 'mattermost-redux/client';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {Client4} from '2chats-redux/client';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import ProfilePopover from 'components/profile_popover';
 import UserGroupPopover from 'components/user_group_popover';

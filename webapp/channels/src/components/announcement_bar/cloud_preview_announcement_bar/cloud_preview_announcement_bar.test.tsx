@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import * as reactRedux from 'react-redux';
 
-import type {Subscription} from '@mattermost/types/cloud';
+import type {Subscription} from '@2chats/types/cloud';
 
 import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 import mockStore from 'tests/test_store';
@@ -72,7 +72,7 @@ describe('components/announcement_bar/CloudPreviewAnnouncementBar', () => {
         );
 
         expect(wrapper.find('AnnouncementBar').exists()).toEqual(true);
-        expect(wrapper.text()).toContain('This is your Mattermost preview environment');
+        expect(wrapper.text()).toContain('This is your 2CHATS preview environment');
     });
 
     it('should not show banner when is_cloud_preview is false', () => {

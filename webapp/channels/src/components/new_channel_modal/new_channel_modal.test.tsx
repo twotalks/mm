@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {createChannel} from 'mattermost-redux/actions/channels';
-import Permissions from 'mattermost-redux/constants/permissions';
+import {createChannel} from '2chats-redux/actions/channels';
+import Permissions from '2chats-redux/constants/permissions';
 
 import {
     act,
@@ -23,7 +23,7 @@ import type {GlobalState} from 'types/store';
 
 import NewChannelModal from './new_channel_modal';
 
-jest.mock('mattermost-redux/actions/channels');
+jest.mock('2chats-redux/actions/channels');
 
 describe('components/new_channel_modal', () => {
     const initialState: DeepPartial<GlobalState> = {

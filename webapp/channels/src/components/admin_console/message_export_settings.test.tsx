@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {Job} from '@mattermost/types/jobs';
+import type {Job} from '@2chats/types/jobs';
 
 import MessageExportSettings from 'components/admin_console/message_export_settings';
 import type {MessageExportSettings as MessageExportSettingsClass} from 'components/admin_console/message_export_settings';
@@ -87,7 +87,7 @@ describe('components/MessageExportSettings', () => {
                     CustomerType: 'A10',
                     SMTPUsername: 'globalRelayUser',
                     SMTPPassword: 'globalRelayPassword',
-                    EmailAddress: 'globalRelay@mattermost.com',
+                    EmailAddress: 'globalRelay@2chats.com',
                     CustomSMTPServerName: '',
                     CustomSMTPPort: '25',
                 },
@@ -118,7 +118,7 @@ describe('components/MessageExportSettings', () => {
         expect(wrapper.find('#globalRelayCustomerType').prop('value')).toBe('A10');
         expect(wrapper.find('#globalRelaySMTPUsername').prop('value')).toBe('globalRelayUser');
         expect(wrapper.find('#globalRelaySMTPPassword').prop('value')).toBe('globalRelayPassword');
-        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@mattermost.com');
+        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@2chats.com');
     });
 
     test('should match snapshot, enabled, globalrelay', () => {
@@ -133,7 +133,7 @@ describe('components/MessageExportSettings', () => {
                     CustomerType: 'A10',
                     SMTPUsername: 'globalRelayUser',
                     SMTPPassword: 'globalRelayPassword',
-                    EmailAddress: 'globalRelay@mattermost.com',
+                    EmailAddress: 'globalRelay@2chats.com',
                     CustomSMTPServerName: '',
                     CustomSMTPPort: '25',
                 },
@@ -164,7 +164,7 @@ describe('components/MessageExportSettings', () => {
         expect(wrapper.find('#globalRelayCustomerType').prop('value')).toBe('A10');
         expect(wrapper.find('#globalRelaySMTPUsername').prop('value')).toBe('globalRelayUser');
         expect(wrapper.find('#globalRelaySMTPPassword').prop('value')).toBe('globalRelayPassword');
-        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@mattermost.com');
+        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@2chats.com');
     });
 });
 

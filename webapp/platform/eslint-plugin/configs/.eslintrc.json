@@ -14,7 +14,7 @@
   },
   "parser": "@typescript-eslint/parser",
   "plugins": [
-    "@mattermost",
+    "@2chats",
     "@typescript-eslint",
     "header",
     "import"
@@ -26,8 +26,8 @@
     "es6": true
   },
   "rules": {
-    "@mattermost/no-dispatch-getstate": 2,
-    "@mattermost/use-external-link": 2,
+    "@2chats/no-dispatch-getstate": 2,
+    "@2chats/use-external-link": 2,
     "@typescript-eslint/array-type": [2, {"default": "array-simple"}],
     "@typescript-eslint/consistent-type-imports": ["error", {"disallowTypeAnnotations": false}],
     "@typescript-eslint/explicit-function-return-type": 0,
@@ -176,7 +176,7 @@
     "header/header": [
       2,
       "line",
-      " Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.\n See LICENSE.txt for license information.",
+      " Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.\n See LICENSE.txt for license information.",
       2
     ],
     "id-blacklist": 0,
@@ -196,12 +196,12 @@
         ],
         "pathGroups": [
           {
-            "pattern": "@mattermost/**",
+            "pattern": "@2chats/**",
             "group": "external",
             "position": "after"
           },
           {
-            "pattern": "mattermost-redux/**",
+            "pattern": "2chats-redux/**",
             "group": "external",
             "position": "after"
           },
@@ -378,7 +378,7 @@
           {
             "name": "redux",
             "importNames": ["DeepPartial"],
-            "message": "Use DeepPartial from '@mattermost/types/utilities instead."
+            "message": "Use DeepPartial from '@2chats/types/utilities instead."
           },
           {
             "name": "lodash",

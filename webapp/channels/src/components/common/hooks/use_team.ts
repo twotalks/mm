@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
-import {getTeam as getTeamAction} from 'mattermost-redux/actions/teams';
-import {getTeam as getTeamSelector} from 'mattermost-redux/selectors/entities/teams';
+import {getTeam as getTeamAction} from '2chats-redux/actions/teams';
+import {getTeam as getTeamSelector} from '2chats-redux/selectors/entities/teams';
 
 import {makeUseEntity} from 'components/common/hooks/useEntity';
 

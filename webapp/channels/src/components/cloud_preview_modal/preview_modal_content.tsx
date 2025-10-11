@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 
-import MattermostLogo from 'components/widgets/icons/mattermost_logo';
+import 2CHATSLogo from 'components/widgets/icons/2chats_logo';
 
 import type {PreviewModalContentData} from './preview_modal_content_data';
 
@@ -116,7 +116,7 @@ const PreviewModalContent: React.FC<Props> = ({content}) => {
         <div className='preview-modal-content'>
             {content.skuLabel && content.skuLabel.defaultMessage && (
                 <div className='preview-modal-content__sku-label'>
-                    <MattermostLogo className='preview-modal-content__sku-label-logo'/>
+                    <2CHATSLogo className='preview-modal-content__sku-label-logo'/>
                     <span>{intl.formatMessage(content.skuLabel)}</span>
                 </div>
             )}

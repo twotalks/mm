@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getGroupStats} from 'mattermost-redux/actions/groups';
-import {searchProfiles, getProfilesInGroup} from 'mattermost-redux/actions/users';
-import {getGroupMemberCount} from 'mattermost-redux/selectors/entities/groups';
-import {getProfilesInGroup as selectProfiles, searchProfilesInGroup} from 'mattermost-redux/selectors/entities/users';
+import {getGroupStats} from '2chats-redux/actions/groups';
+import {searchProfiles, getProfilesInGroup} from '2chats-redux/actions/users';
+import {getGroupMemberCount} from '2chats-redux/selectors/entities/groups';
+import {getProfilesInGroup as selectProfiles, searchProfilesInGroup} from '2chats-redux/selectors/entities/users';
 
 import {setModalSearchTerm} from 'actions/views/search';
 

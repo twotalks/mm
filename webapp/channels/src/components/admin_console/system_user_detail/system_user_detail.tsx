@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
@@ -11,14 +11,14 @@ import {FormattedMessage, defineMessage, injectIntl} from 'react-intl';
 import type {RouteComponentProps} from 'react-router-dom';
 import ReactSelect from 'react-select';
 
-import {SyncIcon} from '@mattermost/compass-icons/components';
-import type {ServerError} from '@mattermost/types/errors';
-import type {UserPropertyField} from '@mattermost/types/properties';
-import type {Team, TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import {SyncIcon} from '@2chats/compass-icons/components';
+import type {ServerError} from '@2chats/types/errors';
+import type {UserPropertyField} from '@2chats/types/properties';
+import type {Team, TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {isEmail, getInputTypeFromValueType} from 'mattermost-redux/utils/helpers';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {isEmail, getInputTypeFromValueType} from '2chats-redux/utils/helpers';
 
 import AdminUserCard from 'components/admin_console/admin_user_card/admin_user_card';
 import BlockableLink from 'components/admin_console/blockable_link';

@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useEffect} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {GenericModal} from '@mattermost/components';
-import type {Channel} from '@mattermost/types/channels';
-import type {Job} from '@mattermost/types/jobs';
-import type {Team} from '@mattermost/types/teams';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import {GenericModal} from '@2chats/components';
+import type {Channel} from '@2chats/types/channels';
+import type {Job} from '@2chats/types/jobs';
+import type {Team} from '@2chats/types/teams';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import * as ChannelActions from 'mattermost-redux/actions/channels';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getTeam} from 'mattermost-redux/selectors/entities/teams';
+import * as ChannelActions from '2chats-redux/actions/channels';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getTeam} from '2chats-redux/selectors/entities/teams';
 
 import AlertBanner from 'components/alert_banner';
 import CodeBlock from 'components/code_block/code_block';

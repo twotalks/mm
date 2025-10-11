@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import {Provider} from 'react-redux';
 
-import type {PluginStatusRedux} from '@mattermost/types/plugins';
+import type {PluginStatusRedux} from '@2chats/types/plugins';
 
 import ConfirmModal from 'components/confirm_modal';
 

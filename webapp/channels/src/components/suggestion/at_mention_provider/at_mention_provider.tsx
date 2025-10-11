@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {defineMessage} from 'react-intl';
 
-import type {Group} from '@mattermost/types/groups';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Group} from '@2chats/types/groups';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {Filters} from 'mattermost-redux/selectors/entities/users';
-import {makeGetProfilesInChannel} from 'mattermost-redux/selectors/entities/users';
-import {makeAddLastViewAtToProfiles} from 'mattermost-redux/selectors/entities/utils';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {getSuggestionsSplitBy, getSuggestionsSplitByMultiple} from 'mattermost-redux/utils/user_utils';
+import type {Filters} from '2chats-redux/selectors/entities/users';
+import {makeGetProfilesInChannel} from '2chats-redux/selectors/entities/users';
+import {makeAddLastViewAtToProfiles} from '2chats-redux/selectors/entities/utils';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {getSuggestionsSplitBy, getSuggestionsSplitByMultiple} from '2chats-redux/utils/user_utils';
 
 import store from 'stores/redux_store';
 

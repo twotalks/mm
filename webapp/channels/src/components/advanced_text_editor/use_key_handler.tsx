@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type React from 'react';
 import {useCallback, useEffect, useRef} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {SchedulingInfo} from '@mattermost/types/schedule_post';
+import type {SchedulingInfo} from '@2chats/types/schedule_post';
 
-import {getBool} from 'mattermost-redux/selectors/entities/preferences';
+import {getBool} from '2chats-redux/selectors/entities/preferences';
 
 import {emitShortcutReactToLastPostFrom, unsetEditingPost} from 'actions/post_actions';
 import {editLatestPost} from 'actions/views/create_comment';

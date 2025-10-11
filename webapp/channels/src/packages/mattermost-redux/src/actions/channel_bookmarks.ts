@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@mattermost/types/channel_bookmarks';
+import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@2chats/types/channel_bookmarks';
 
-import {ChannelBookmarkTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {getChannelBookmark} from 'mattermost-redux/selectors/entities/channel_bookmarks';
-import type {ActionFuncAsync, DispatchFunc} from 'mattermost-redux/types/actions';
+import {ChannelBookmarkTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {getChannelBookmark} from '2chats-redux/selectors/entities/channel_bookmarks';
+import type {ActionFuncAsync, DispatchFunc} from '2chats-redux/types/actions';
 
 import {logError} from './errors';
 import {forceLogoutIfNecessary} from './helpers';

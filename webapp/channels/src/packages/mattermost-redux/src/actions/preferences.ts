@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {PreferenceType} from '@mattermost/types/preferences';
+import type {PreferenceType} from '@2chats/types/preferences';
 
-import {PreferenceTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {getMyPreferences as getMyPreferencesSelector, getThemePreferences} from 'mattermost-redux/selectors/entities/preferences';
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import type {ActionFuncAsync, ThunkActionFunc} from 'mattermost-redux/types/actions';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
+import {PreferenceTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {getMyPreferences as getMyPreferencesSelector, getThemePreferences} from '2chats-redux/selectors/entities/preferences';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import type {ActionFuncAsync, ThunkActionFunc} from '2chats-redux/types/actions';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
 
 import {bindClientFunc} from './helpers';
 

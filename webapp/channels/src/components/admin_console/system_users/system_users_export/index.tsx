@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {ReportDuration} from '@mattermost/types/reports';
-import type {GlobalState} from '@mattermost/types/store';
-import type {UserProfile} from '@mattermost/types/users';
+import {ReportDuration} from '@2chats/types/reports';
+import type {GlobalState} from '@2chats/types/store';
+import type {UserProfile} from '@2chats/types/users';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {Preferences} from 'mattermost-redux/constants';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {get} from 'mattermost-redux/selectors/entities/preferences';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {Preferences} from '2chats-redux/constants';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {get} from '2chats-redux/selectors/entities/preferences';
 
 import {startUsersBatchExport} from 'actions/views/admin';
 import {openModal} from 'actions/views/modals';

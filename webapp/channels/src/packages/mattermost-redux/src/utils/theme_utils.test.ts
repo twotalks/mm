@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import * as ThemeUtils from 'mattermost-redux/utils/theme_utils';
-import {getContrastingSimpleColor} from 'mattermost-redux/utils/theme_utils';
+import * as ThemeUtils from '2chats-redux/utils/theme_utils';
+import {getContrastingSimpleColor} from '2chats-redux/utils/theme_utils';
 
 import {Preferences} from '../constants';
 
@@ -158,16 +158,16 @@ describe('getContrastingSimpleColor', () => {
 
     // Test for more realistic use cases
     it('should return appropriate contrast colors for common UI colors', () => {
-        // Mattermost denim blue
+        // 2CHATS denim blue
         expect(getContrastingSimpleColor('#1e325c')).toBe('#FFFFFF');
 
-        // Mattermost Onyx grey
+        // 2CHATS Onyx grey
         expect(getContrastingSimpleColor('#202228')).toBe('#FFFFFF');
 
-        // Mattermost Indigo blue
+        // 2CHATS Indigo blue
         expect(getContrastingSimpleColor('#151e32')).toBe('#FFFFFF');
 
-        // Mattermost quartz white
+        // 2CHATS quartz white
         expect(getContrastingSimpleColor('#f4f4f6')).toBe('#000000');
     });
 });

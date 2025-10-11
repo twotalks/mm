@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useCallback, useEffect, useMemo} from 'react';
@@ -6,9 +6,9 @@ import AutoSizer from 'react-virtualized-auto-sizer';
 import {FixedSizeList} from 'react-window';
 import InfiniteLoader from 'react-window-infinite-loader';
 
-import type {UserThread} from '@mattermost/types/threads';
+import type {UserThread} from '@2chats/types/threads';
 
-import ThreadsConstants from 'mattermost-redux/constants/threads';
+import ThreadsConstants from '2chats-redux/constants/threads';
 
 import {Constants} from 'utils/constants';
 

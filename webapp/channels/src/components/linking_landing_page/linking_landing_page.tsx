@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {PureComponent} from 'react';
@@ -10,7 +10,7 @@ import ExternalLink from 'components/external_link';
 
 import desktopImg from 'images/deep-linking/deeplinking-desktop-img.png';
 import mobileImg from 'images/deep-linking/deeplinking-mobile-img.png';
-import MattermostLogoSvg from 'images/logo.svg';
+import 2CHATSLogoSvg from 'images/logo.svg';
 import {LandingPreferenceTypes} from 'utils/constants';
 import * as UserAgent from 'utils/user_agent';
 import * as Utils from 'utils/utils';
@@ -45,7 +45,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
             rememberChecked: false,
             redirectPage: false,
             location,
-            nativeLocation: location.replace(/^(https|http)/, 'mattermost'),
+            nativeLocation: location.replace(/^(https|http)/, '2chats'),
             brandImageError: false,
             navigating: false,
         };
@@ -58,7 +58,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
     componentDidMount() {
         Utils.applyTheme(this.props.defaultTheme);
         if (this.checkLandingPreferenceApp()) {
-            this.openMattermostApp();
+            this.open2CHATSApp();
         }
 
         window.addEventListener('beforeunload', this.clearLandingPreferenceIfNotChecked);
@@ -80,7 +80,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
     };
 
     isEmbedded = () => {
-        // this cookie is set by any plugin that facilitates iframe embedding (e.g. mattermost-plugin-msteams-sync).
+        // this cookie is set by any plugin that facilitates iframe embedding (e.g. 2chats-plugin-msteams-sync).
         const cookieName = 'MMEMBED';
         const cookies = document.cookie.split(';');
         for (let i = 0; i < cookies.length; i++) {
@@ -117,7 +117,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
 
         switch (pref) {
         case LandingPreferenceTypes.MATTERMOSTAPP:
-            BrowserStore.setLandingPreferenceToMattermostApp(this.props.siteUrl);
+            BrowserStore.setLandingPreferenceTo2CHATSApp(this.props.siteUrl);
             break;
         case LandingPreferenceTypes.BROWSER:
             BrowserStore.setLandingPreferenceToBrowser(this.props.siteUrl);
@@ -127,7 +127,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
         }
     };
 
-    openMattermostApp = () => {
+    open2CHATSApp = () => {
         this.setPreference(LandingPreferenceTypes.MATTERMOSTAPP);
         this.setState({redirectPage: true});
         window.location.href = this.state.nativeLocation;
@@ -283,7 +283,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
         let openingLink = (
             <FormattedMessage
                 id='get_app.openingLink'
-                defaultMessage='Opening link in Mattermost...'
+                defaultMessage='Opening link in 2CHATS...'
             />
         );
         if (this.props.enableCustomBrand) {
@@ -292,7 +292,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
                     id='get_app.openingLinkWhiteLabel'
                     defaultMessage='Opening link in {appName}...'
                     values={{
-                        appName: this.props.siteName || 'Mattermost',
+                        appName: this.props.siteName || '2CHATS',
                     }}
                 />
             );
@@ -327,7 +327,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
                 id='get_app.ifNothingPrompts'
                 defaultMessage='You can view {siteName} in the desktop app or continue in your web browser.'
                 values={{
-                    siteName: this.props.enableCustomBrand ? '' : ' Mattermost',
+                    siteName: this.props.enableCustomBrand ? '' : ' 2CHATS',
                 }}
             />
         );
@@ -337,7 +337,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
                     id='get_app.ifNothingPromptsMobile'
                     defaultMessage='You can view {siteName} in the mobile app or continue in your web browser.'
                     values={{
-                        siteName: this.props.enableCustomBrand ? '' : ' Mattermost',
+                        siteName: this.props.enableCustomBrand ? '' : ' 2CHATS',
                     }}
                 />
             );
@@ -410,7 +410,7 @@ export default class LinkingLandingPage extends PureComponent<Props, State> {
         let header = (
             <div className='get-app__header'>
                 <img
-                    src={MattermostLogoSvg}
+                    src={2CHATSLogoSvg}
                     className='get-app__logo'
                 />
             </div>

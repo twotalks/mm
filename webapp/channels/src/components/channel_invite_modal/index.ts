@@ -1,22 +1,22 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getTeamStats, getTeamMembersByIds} from 'mattermost-redux/actions/teams';
-import {getProfilesNotInChannel, getProfilesInChannel, searchProfiles} from 'mattermost-redux/actions/users';
-import {Permissions} from 'mattermost-redux/constants';
-import {getRecentProfilesFromDMs, getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {makeGetAllAssociatedGroupsForReference} from 'mattermost-redux/selectors/entities/groups';
-import {getTeammateNameDisplaySetting, isCustomGroupsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {haveICurrentTeamPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeam, getMembersInCurrentTeam, getMembersInTeam, getTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getProfilesNotInCurrentChannel, getProfilesInCurrentChannel, getProfilesNotInCurrentTeam, getProfilesNotInTeam, getUserStatuses, makeGetProfilesNotInChannel, makeGetProfilesInChannel} from 'mattermost-redux/selectors/entities/users';
+import {getTeamStats, getTeamMembersByIds} from '2chats-redux/actions/teams';
+import {getProfilesNotInChannel, getProfilesInChannel, searchProfiles} from '2chats-redux/actions/users';
+import {Permissions} from '2chats-redux/constants';
+import {getRecentProfilesFromDMs, getChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {makeGetAllAssociatedGroupsForReference} from '2chats-redux/selectors/entities/groups';
+import {getTeammateNameDisplaySetting, isCustomGroupsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {haveICurrentTeamPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeam, getMembersInCurrentTeam, getMembersInTeam, getTeam} from '2chats-redux/selectors/entities/teams';
+import {getProfilesNotInCurrentChannel, getProfilesInCurrentChannel, getProfilesNotInCurrentTeam, getProfilesNotInTeam, getUserStatuses, makeGetProfilesNotInChannel, makeGetProfilesInChannel} from '2chats-redux/selectors/entities/users';
 
 import {addUsersToChannel} from 'actions/channel_actions';
 import {loadStatusesForProfilesList} from 'actions/status_actions';

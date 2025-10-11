@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
@@ -8,7 +8,7 @@ import {
     TeamTypes,
     SearchTypes,
     UserTypes,
-} from 'mattermost-redux/action_types';
+} from '2chats-redux/action_types';
 
 import {SidebarSize} from 'components/resizable_sidebar/constants';
 

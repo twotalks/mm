@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {createIntl} from 'react-intl';
 
-import {Preferences} from 'mattermost-redux/constants';
+import {Preferences} from '2chats-redux/constants';
 
 import enMessages from 'i18n/en.json';
-import {makeInitialState} from 'packages/mattermost-redux/test/test_store';
+import {makeInitialState} from 'packages/2chats-redux/test/test_store';
 import {PostListRowListIds, Constants} from 'utils/constants';
 import EmojiMap from 'utils/emoji_map';
 import * as PostUtils from 'utils/post_utils';

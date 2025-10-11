@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import * as EmojiUtils from 'mattermost-redux/utils/emoji_utils';
+import * as EmojiUtils from '2chats-redux/utils/emoji_utils';
 
 import TestHelper from '../../test/test_helper';
 
@@ -100,10 +100,10 @@ describe('EmojiUtils', () => {
             expect(EmojiUtils.getEmojiImageUrl(TestHelper.getSystemEmojiMock({short_names: ['system_emoji_short_names']}))).toBe('/static/emoji/system_emoji_short_names.png');
         });
 
-        test('return correct url for mattermost emoji', () => {
-            expect(EmojiUtils.getEmojiImageUrl(TestHelper.getCustomEmojiMock({id: 'mattermost', category: 'custom'}))).toBe('/static/emoji/mattermost.png');
+        test('return correct url for 2chats emoji', () => {
+            expect(EmojiUtils.getEmojiImageUrl(TestHelper.getCustomEmojiMock({id: '2chats', category: 'custom'}))).toBe('/static/emoji/2chats.png');
 
-            expect(EmojiUtils.getEmojiImageUrl(TestHelper.getCustomEmojiMock({id: 'mattermost'}))).toBe('/static/emoji/mattermost.png');
+            expect(EmojiUtils.getEmojiImageUrl(TestHelper.getCustomEmojiMock({id: '2chats'}))).toBe('/static/emoji/2chats.png');
         });
 
         test('return correct url for custom emojis', () => {

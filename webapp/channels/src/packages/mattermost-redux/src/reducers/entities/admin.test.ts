@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {AdminTypes, UserTypes} from 'mattermost-redux/action_types';
-import PluginState from 'mattermost-redux/constants/plugins';
-import reducer, {convertAnalyticsRowsToStats} from 'mattermost-redux/reducers/entities/admin';
-import deepFreezeAndThrowOnMutation from 'mattermost-redux/utils/deep_freeze';
+import {AdminTypes, UserTypes} from '2chats-redux/action_types';
+import PluginState from '2chats-redux/constants/plugins';
+import reducer, {convertAnalyticsRowsToStats} from '2chats-redux/reducers/entities/admin';
+import deepFreezeAndThrowOnMutation from '2chats-redux/utils/deep_freeze';
 
 type ReducerState = ReturnType<typeof reducer>;
 
@@ -618,13 +618,13 @@ describe('reducers.entities.admin', () => {
                         {
                             primary_key: 'test1',
                             name: 'test1',
-                            mattermost_group_id: null,
+                            2chats_group_id: null,
                             has_syncables: null,
                         },
                         {
                             primary_key: 'test2',
                             name: 'test2',
-                            mattermost_group_id: 'mattermost-id',
+                            2chats_group_id: '2chats-id',
                             has_syncables: true,
                         },
                     ],
@@ -634,13 +634,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -654,13 +654,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -672,13 +672,13 @@ describe('reducers.entities.admin', () => {
                         {
                             primary_key: 'test3',
                             name: 'test3',
-                            mattermost_group_id: null,
+                            2chats_group_id: null,
                             has_syncables: null,
                         },
                         {
                             primary_key: 'test4',
                             name: 'test4',
-                            mattermost_group_id: 'mattermost-id',
+                            2chats_group_id: '2chats-id',
                             has_syncables: false,
                         },
                     ],
@@ -688,13 +688,13 @@ describe('reducers.entities.admin', () => {
                 test3: {
                     primary_key: 'test3',
                     name: 'test3',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test4: {
                     primary_key: 'test4',
                     name: 'test4',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: false,
                 },
             };
@@ -708,13 +708,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -723,7 +723,7 @@ describe('reducers.entities.admin', () => {
                 data: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: 'new-mattermost-id',
+                    2chats_group_id: 'new-2chats-id',
                     has_syncables: false,
                 },
             };
@@ -731,13 +731,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: 'new-mattermost-id',
+                    2chats_group_id: 'new-2chats-id',
                     has_syncables: false,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -751,13 +751,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -769,13 +769,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: undefined,
+                    2chats_group_id: undefined,
                     has_syncables: undefined,
                     failed: false,
                 },
@@ -790,13 +790,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -808,14 +808,14 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                     failed: true,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -829,13 +829,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                 },
             };
@@ -847,13 +847,13 @@ describe('reducers.entities.admin', () => {
                 test1: {
                     primary_key: 'test1',
                     name: 'test1',
-                    mattermost_group_id: null,
+                    2chats_group_id: null,
                     has_syncables: null,
                 },
                 test2: {
                     primary_key: 'test2',
                     name: 'test2',
-                    mattermost_group_id: 'mattermost-id',
+                    2chats_group_id: '2chats-id',
                     has_syncables: true,
                     failed: true,
                 },

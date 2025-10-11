@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getPrevTrialLicense} from 'mattermost-redux/actions/admin';
-import {getCloudSubscription} from 'mattermost-redux/actions/cloud';
-import {checkHadPriorTrial, getCloudCustomer} from 'mattermost-redux/selectors/entities/cloud';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
+import {getPrevTrialLicense} from '2chats-redux/actions/admin';
+import {getCloudSubscription} from '2chats-redux/actions/cloud';
+import {checkHadPriorTrial, getCloudCustomer} from '2chats-redux/selectors/entities/cloud';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
 
 import {openModal} from 'actions/views/modals';
 

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {render, screen, fireEvent} from '@testing-library/react';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import {CheckIcon} from '@mattermost/compass-icons/components';
+import {CheckIcon} from '@2chats/compass-icons/components';
 
 import InfoToast from './info_toast';
 

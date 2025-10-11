@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import fs from 'fs';
 
 import nock from 'nock';
 
-import type {AdminConfig} from '@mattermost/types/config';
-import type {CreateDataRetentionCustomPolicy} from '@mattermost/types/data_retention';
+import type {AdminConfig} from '@2chats/types/config';
+import type {CreateDataRetentionCustomPolicy} from '@2chats/types/data_retention';
 
-import * as Actions from 'mattermost-redux/actions/admin';
-import {Client4} from 'mattermost-redux/client';
+import * as Actions from '2chats-redux/actions/admin';
+import {Client4} from '2chats-redux/client';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';
@@ -89,7 +89,7 @@ describe('Actions.Admin', () => {
             get('/config').
             reply(200, {
                 TeamSettings: {
-                    SiteName: 'Mattermost',
+                    SiteName: '2CHATS',
                 },
             });
 
@@ -109,7 +109,7 @@ describe('Actions.Admin', () => {
         const config = state.entities.admin.config;
         expect(config).toBeTruthy();
         expect(config.TeamSettings).toBeTruthy();
-        expect(config.TeamSettings.SiteName === 'Mattermost').toBeTruthy();
+        expect(config.TeamSettings.SiteName === '2CHATS').toBeTruthy();
     });
 
     it('patchConfig', async () => {
@@ -117,7 +117,7 @@ describe('Actions.Admin', () => {
             get('/config').
             reply(200, {
                 TeamSettings: {
-                    SiteName: 'Mattermost',
+                    SiteName: '2CHATS',
                     TeammateNameDisplay: 'username',
                 },
             });
@@ -129,7 +129,7 @@ describe('Actions.Admin', () => {
         const reply = JSON.parse(JSON.stringify(data));
         const oldSiteName = updated.TeamSettings.SiteName;
         const oldNameDisplay = updated.TeamSettings.TeammateNameDisplay;
-        const testSiteName = 'MattermostReduxTest';
+        const testSiteName = '2CHATSReduxTest';
         updated.TeamSettings.SiteName = testSiteName;
         reply.TeamSettings.SiteName = testSiteName;
 
@@ -382,7 +382,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadBrandImage', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/brand/image').
@@ -464,7 +464,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadPublicSamlCertificate', async () => {
-        const testFileData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testFileData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/saml/certificate/public').
@@ -476,7 +476,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadPrivateSamlCertificate', async () => {
-        const testFileData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testFileData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/saml/certificate/private').
@@ -488,7 +488,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadIdpSamlCertificate', async () => {
-        const testFileData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testFileData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/saml/certificate/idp').
@@ -530,7 +530,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadPublicLdapCertificate', async () => {
-        const testFileData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testFileData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/ldap/certificate/public').
@@ -542,7 +542,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadPrivateLdapCertificate', async () => {
-        const testFileData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testFileData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/ldap/certificate/private').
@@ -594,7 +594,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadLicense', async () => {
-        const testFileData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testFileData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getBaseRoute()).
             post('/license').
@@ -704,7 +704,7 @@ describe('Actions.Admin', () => {
     });
 
     it('uploadPlugin', async () => {
-        const testFileData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testFileData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
         const testPlugin = {id: 'testplugin', webapp: {bundle_path: '/static/somebundle.js'}};
 
         nock(Client4.getBaseRoute()).
@@ -881,8 +881,8 @@ describe('Actions.Admin', () => {
         const ldapGroups = {
             count: 2,
             groups: [
-                {primary_key: 'test1', name: 'test1', mattermost_group_id: null, has_syncables: false},
-                {primary_key: 'test2', name: 'test2', mattermost_group_id: 'mattermost-id', has_syncables: true},
+                {primary_key: 'test1', name: 'test1', 2chats_group_id: null, has_syncables: false},
+                {primary_key: 'test2', name: 'test2', 2chats_group_id: '2chats-id', has_syncables: true},
             ],
         };
 
@@ -958,8 +958,8 @@ describe('Actions.Admin', () => {
         const ldapGroups = {
             count: 2,
             groups: [
-                {primary_key: 'test1', name: 'test1', mattermost_group_id: null, has_syncables: false},
-                {primary_key: 'test2', name: 'test2', mattermost_group_id: 'mattermost-id', has_syncables: true},
+                {primary_key: 'test1', name: 'test1', 2chats_group_id: null, has_syncables: false},
+                {primary_key: 'test2', name: 'test2', 2chats_group_id: '2chats-id', has_syncables: true},
             ],
         };
 
@@ -973,14 +973,14 @@ describe('Actions.Admin', () => {
 
         nock(Client4.getBaseRoute()).
             post(`/ldap/groups/${key}/link`).
-            reply(200, {display_name: 'test1', id: 'new-mattermost-id'});
+            reply(200, {display_name: 'test1', id: 'new-2chats-id'});
 
         await store.dispatch(Actions.linkLdapGroup(key));
 
         const state = store.getState();
         const groups = state.entities.admin.ldapGroups;
         expect(groups[key]).toBeTruthy();
-        expect(groups[key].mattermost_group_id === 'new-mattermost-id').toBeTruthy();
+        expect(groups[key].2chats_group_id === 'new-2chats-id').toBeTruthy();
         expect(groups[key].has_syncables === false).toBeTruthy();
     });
 
@@ -988,8 +988,8 @@ describe('Actions.Admin', () => {
         const ldapGroups = {
             count: 2,
             groups: [
-                {primary_key: 'test1', name: 'test1', mattermost_group_id: null, has_syncables: false},
-                {primary_key: 'test2', name: 'test2', mattermost_group_id: 'mattermost-id', has_syncables: true},
+                {primary_key: 'test1', name: 'test1', 2chats_group_id: null, has_syncables: false},
+                {primary_key: 'test2', name: 'test2', 2chats_group_id: '2chats-id', has_syncables: true},
             ],
         };
 
@@ -1010,7 +1010,7 @@ describe('Actions.Admin', () => {
         const state = store.getState();
         const groups = state.entities.admin.ldapGroups;
         expect(groups[key]).toBeTruthy();
-        expect(groups[key].mattermost_group_id === undefined).toBeTruthy();
+        expect(groups[key].2chats_group_id === undefined).toBeTruthy();
         expect(groups[key].has_syncables === undefined).toBeTruthy();
     });
 

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {patchUser, updateMe} from 'mattermost-redux/actions/users';
+import {patchUser, updateMe} from '2chats-redux/actions/users';
 
 import {getLanguages} from 'i18n/i18n';
 

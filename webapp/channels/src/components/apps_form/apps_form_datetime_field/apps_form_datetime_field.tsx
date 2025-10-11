@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment-timezone';
 import React, {useCallback, useMemo} from 'react';
 import {useSelector} from 'react-redux';
 
-import type {AppField} from '@mattermost/types/apps';
+import type {AppField} from '@2chats/types/apps';
 
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
 
 import DateTimeInput from 'components/datetime_input/datetime_input';
 

@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel} from '@mattermost/types/channels';
+import type {Channel} from '@2chats/types/channels';
 
-import {fetchChannelRemotes} from 'mattermost-redux/actions/shared_channels';
-import {makeGetChannelUnreadCount} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentUserId, getMyChannelMemberships} from 'mattermost-redux/selectors/entities/common';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getInt} from 'mattermost-redux/selectors/entities/preferences';
-import {getRemoteNamesForChannel} from 'mattermost-redux/selectors/entities/shared_channels';
-import {isChannelMuted} from 'mattermost-redux/utils/channel_utils';
+import {fetchChannelRemotes} from '2chats-redux/actions/shared_channels';
+import {makeGetChannelUnreadCount} from '2chats-redux/selectors/entities/channels';
+import {getCurrentUserId, getMyChannelMemberships} from '2chats-redux/selectors/entities/common';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getInt} from '2chats-redux/selectors/entities/preferences';
+import {getRemoteNamesForChannel} from '2chats-redux/selectors/entities/shared_channels';
+import {isChannelMuted} from '2chats-redux/utils/channel_utils';
 
 import {markMostRecentPostInChannelAsUnread, unsetEditingPost} from 'actions/post_actions';
 import {clearChannelSelection, multiSelectChannelAdd, multiSelectChannelTo} from 'actions/views/channel_sidebar';

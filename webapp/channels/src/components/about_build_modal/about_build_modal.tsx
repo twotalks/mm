@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useEffect} from 'react';
 import {Modal} from 'react-bootstrap';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import type {ClientConfig, ClientLicense} from '@mattermost/types/config';
+import type {ClientConfig, ClientLicense} from '@2chats/types/config';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import CopyButton from 'components/copy_button';
 import ExternalLink from 'components/external_link';
 import Nbsp from 'components/html_entities/nbsp';
-import MattermostLogo from 'components/widgets/icons/mattermost_logo';
+import 2CHATSLogo from 'components/widgets/icons/2chats_logo';
 
 import {AboutLinks} from 'utils/constants';
 import {getDesktopVersion, isDesktopApp} from 'utils/user_agent';
@@ -101,13 +101,13 @@ export default function AboutBuildModal(props: Props) {
         <div>
             <FormattedMessage
                 id='about.teamEditionLearn'
-                defaultMessage='Join the Mattermost community at '
+                defaultMessage='Join the 2CHATS community at '
             />
             <ExternalLink
                 location='about_build_modal'
-                href='https://mattermost.com/community/'
+                href='https://2chats.com/community/'
             >
-                {'mattermost.com/community/'}
+                {'2chats.com/community/'}
             </ExternalLink>
         </div>
     );
@@ -136,9 +136,9 @@ export default function AboutBuildModal(props: Props) {
                 />
                 <ExternalLink
                     location='about_build_modal'
-                    href='https://mattermost.com/'
+                    href='https://2chats.com/'
                 >
-                    {'mattermost.com'}
+                    {'2chats.com'}
                 </ExternalLink>
             </div>
         );
@@ -295,7 +295,7 @@ export default function AboutBuildModal(props: Props) {
                     <FormattedMessage
                         id='about.title'
                         values={{
-                            appTitle: config.SiteName || 'Mattermost',
+                            appTitle: config.SiteName || '2CHATS',
                         }}
                         defaultMessage='About {appTitle}'
                     />
@@ -304,12 +304,12 @@ export default function AboutBuildModal(props: Props) {
             <Modal.Body>
                 <div className='about-modal__content'>
                     <div className='about-modal__logo'>
-                        <MattermostLogo/>
+                        <2CHATSLogo/>
                     </div>
                     <div>
                         <h3 className='about-modal__title'>
                             <strong>
-                                {'Mattermost'} {title}
+                                {'2CHATS'} {title}
                             </strong>
                         </h3>
                         <p className='about-modal__subtitle pb-2'>
@@ -351,7 +351,7 @@ export default function AboutBuildModal(props: Props) {
                         <div className='about-modal__copyright'>
                             <FormattedMessage
                                 id='about.copyright'
-                                defaultMessage='Copyright 2015 - {currentYear} Mattermost, Inc. All rights reserved'
+                                defaultMessage='Copyright 2015 - {currentYear} 2CHATS, Inc. All rights reserved'
                                 values={{
                                     currentYear: new Date().getFullYear(),
                                 }}
@@ -368,12 +368,12 @@ export default function AboutBuildModal(props: Props) {
                     <p>
                         <FormattedMessage
                             id='about.notice'
-                            defaultMessage='Mattermost is made possible by the open source software used in our <linkServer>server</linkServer>, <linkDesktop>desktop</linkDesktop> and <linkMobile>mobile</linkMobile> apps.'
+                            defaultMessage='2CHATS is made possible by the open source software used in our <linkServer>server</linkServer>, <linkDesktop>desktop</linkDesktop> and <linkMobile>mobile</linkMobile> apps.'
                             values={{
                                 linkServer: (msg: React.ReactNode) => (
                                     <ExternalLink
                                         location='about_build_modal'
-                                        href='https://github.com/mattermost/mattermost-server/blob/master/NOTICE.txt'
+                                        href='https://github.com/2chats/2chats-server/blob/master/NOTICE.txt'
                                     >
                                         {msg}
                                     </ExternalLink>
@@ -381,7 +381,7 @@ export default function AboutBuildModal(props: Props) {
                                 linkDesktop: (msg: React.ReactNode) => (
                                     <ExternalLink
                                         location='about_build_modal'
-                                        href='https://github.com/mattermost/desktop/blob/master/NOTICE.txt'
+                                        href='https://github.com/2chats/desktop/blob/master/NOTICE.txt'
                                     >
                                         {msg}
                                     </ExternalLink>
@@ -389,7 +389,7 @@ export default function AboutBuildModal(props: Props) {
                                 linkMobile: (msg: React.ReactNode) => (
                                     <ExternalLink
                                         location='about_build_modal'
-                                        href='https://github.com/mattermost/mattermost-mobile/blob/master/NOTICE.txt'
+                                        href='https://github.com/2chats/2chats-mobile/blob/master/NOTICE.txt'
                                     >
                                         {msg}
                                     </ExternalLink>

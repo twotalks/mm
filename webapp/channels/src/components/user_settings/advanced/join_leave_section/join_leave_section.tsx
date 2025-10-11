@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {ReactNode, RefObject} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {PreferencesType, PreferenceType} from '@mattermost/types/preferences';
+import type {PreferencesType, PreferenceType} from '@2chats/types/preferences';
 
-import {Preferences} from 'mattermost-redux/constants';
+import {Preferences} from '2chats-redux/constants';
 
 import SettingItemMax from 'components/setting_item_max';
 import SettingItemMin from 'components/setting_item_min';

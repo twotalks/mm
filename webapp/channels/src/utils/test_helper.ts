@@ -1,27 +1,27 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Bot} from '@mattermost/types/bots';
-import {CategorySorting} from '@mattermost/types/channel_categories';
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
-import type {Channel, ChannelMembership, ChannelNotifyProps, ChannelWithTeamData} from '@mattermost/types/channels';
-import type {Invoice, Product, Subscription, CloudCustomer} from '@mattermost/types/cloud';
-import type {ClientLicense} from '@mattermost/types/config';
-import type {SystemEmoji, CustomEmoji} from '@mattermost/types/emojis';
-import type {FileInfo} from '@mattermost/types/files';
-import type {Group} from '@mattermost/types/groups';
-import type {Command, IncomingWebhook, OutgoingWebhook} from '@mattermost/types/integrations';
-import type {Post} from '@mattermost/types/posts';
-import type {PreferenceType} from '@mattermost/types/preferences';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {Role} from '@mattermost/types/roles';
-import type {Session} from '@mattermost/types/sessions';
-import type {Team, TeamMembership} from '@mattermost/types/teams';
-import {CustomStatusDuration} from '@mattermost/types/users';
-import type {UserProfile, UserAccessToken, UserCustomStatus} from '@mattermost/types/users';
+import type {Bot} from '@2chats/types/bots';
+import {CategorySorting} from '@2chats/types/channel_categories';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
+import type {Channel, ChannelMembership, ChannelNotifyProps, ChannelWithTeamData} from '@2chats/types/channels';
+import type {Invoice, Product, Subscription, CloudCustomer} from '@2chats/types/cloud';
+import type {ClientLicense} from '@2chats/types/config';
+import type {SystemEmoji, CustomEmoji} from '@2chats/types/emojis';
+import type {FileInfo} from '@2chats/types/files';
+import type {Group} from '@2chats/types/groups';
+import type {Command, IncomingWebhook, OutgoingWebhook} from '@2chats/types/integrations';
+import type {Post} from '@2chats/types/posts';
+import type {PreferenceType} from '@2chats/types/preferences';
+import type {Reaction} from '@2chats/types/reactions';
+import type {Role} from '@2chats/types/roles';
+import type {Session} from '@2chats/types/sessions';
+import type {Team, TeamMembership} from '@2chats/types/teams';
+import {CustomStatusDuration} from '@2chats/types/users';
+import type {UserProfile, UserAccessToken, UserCustomStatus} from '@2chats/types/users';
 
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
 
 import type {PostDraft} from 'types/store/draft';
 import type {ProductComponent} from 'types/store/plugins';

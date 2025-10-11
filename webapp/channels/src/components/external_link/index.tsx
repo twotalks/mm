@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-/* eslint-disable @mattermost/use-external-link */
+/* eslint-disable @2chats/use-external-link */
 
 import React, {forwardRef} from 'react';
 

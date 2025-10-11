@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
+import {GenericModal} from '@2chats/components';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
 
 import '../category_modal.scss';
 
@@ -59,7 +59,7 @@ export default function DeleteCategoryModal(props: Props) {
     );
 }
 
-// TODO MM-52680 These strings are properly defined in @mattermost/components, but the i18n tooling currently can't
+// TODO MM-52680 These strings are properly defined in @2chats/components, but the i18n tooling currently can't
 // find them there, so we've had to redefine them here
 defineMessages({
     cancel: {

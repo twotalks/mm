@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ClientLicense, ClientConfig} from '@mattermost/types/config';
-import type {ScheduledPost, ScheduledPostsState} from '@mattermost/types/schedule_post';
-import type {GlobalState} from '@mattermost/types/store';
+import type {ClientLicense, ClientConfig} from '@2chats/types/config';
+import type {ScheduledPost, ScheduledPostsState} from '@2chats/types/schedule_post';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
 
 const emptyList: string[] = [];
 

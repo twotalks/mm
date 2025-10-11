@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useCallback} from 'react';
 import {useIntl} from 'react-intl';
 
-import {ArrowLeftIcon, ArrowRightIcon} from '@mattermost/compass-icons/components';
-import {GenericModal} from '@mattermost/components';
+import {ArrowLeftIcon, ArrowRightIcon} from '@2chats/compass-icons/components';
+import {GenericModal} from '@2chats/components';
 
 import PreviewModalContent from './preview_modal_content';
 import {modalContent} from './preview_modal_content_data';

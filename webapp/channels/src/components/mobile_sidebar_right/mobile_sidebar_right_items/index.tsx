@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
@@ -6,16 +6,16 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getCloudSubscription as selectCloudSubscription, getSubscriptionProduct} from 'mattermost-redux/selectors/entities/cloud';
+import {getCloudSubscription as selectCloudSubscription, getSubscriptionProduct} from '2chats-redux/selectors/entities/cloud';
 import {
     getConfig,
     getLicense,
-} from 'mattermost-redux/selectors/entities/general';
-import {getReportAProblemLink} from 'mattermost-redux/selectors/entities/report_a_problem';
+} from '2chats-redux/selectors/entities/general';
+import {getReportAProblemLink} from '2chats-redux/selectors/entities/report_a_problem';
 import {
     getJoinableTeamIds,
     getCurrentTeam,
-} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/selectors/entities/teams';
 
 import {showMentions, showFlaggedPosts, closeRightHandSide, closeMenu as closeRhsMenu} from 'actions/views/rhs';
 import {getRhsState} from 'selectors/rhs';

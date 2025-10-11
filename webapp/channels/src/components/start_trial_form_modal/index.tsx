@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,8 +7,8 @@ import {Modal, Button} from 'react-bootstrap';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import {getLicenseConfig} from 'mattermost-redux/actions/general';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/common';
+import {getLicenseConfig} from '2chats-redux/actions/general';
+import {getCurrentUser} from '2chats-redux/selectors/entities/common';
 
 import {requestTrialLicense} from 'actions/admin_actions';
 import {validateBusinessEmail} from 'actions/cloud';
@@ -168,7 +168,7 @@ function StartTrialFormModal(props: Props): JSX.Element | null {
                 subtitle = (
                     <FormattedMessage
                         id='admin.license.trial-request.embargoed'
-                        defaultMessage='We were unable to process the request due to limitations for embargoed countries. <link>Learn more in our documentation</link>, or reach out to legal@mattermost.com for questions around export limitations.'
+                        defaultMessage='We were unable to process the request due to limitations for embargoed countries. <link>Learn more in our documentation</link>, or reach out to legal@2chats.com for questions around export limitations.'
                         values={{
                             link: (text) => (
                                 <ExternalLink
@@ -333,11 +333,11 @@ function StartTrialFormModal(props: Props): JSX.Element | null {
                 <div className='disclaimer'>
                     <FormattedMessage
                         id='start_trial_form.disclaimer'
-                        defaultMessage='By selecting Start trial, I agree to the <agreement>Mattermost Software Evaluation Agreement</agreement>, <privacypolicy>Privacy Policy</privacypolicy>, and receiving product emails.'
+                        defaultMessage='By selecting Start trial, I agree to the <agreement>2CHATS Software Evaluation Agreement</agreement>, <privacypolicy>Privacy Policy</privacypolicy>, and receiving product emails.'
                         values={{
                             agreement: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://mattermost.com/software-evaluation-agreement/'
+                                    href='https://2chats.com/software-evaluation-agreement/'
                                     location='start_trial_form_modal'
                                 >
                                     {msg}

@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, injectIntl, type WrappedComponentProps} from 'react-intl';
 
-import type {AnalyticsState} from '@mattermost/types/admin';
-import type {Channel} from '@mattermost/types/channels';
-import type {ClientConfig, ClientLicense} from '@mattermost/types/config';
-import type {PreferenceType} from '@mattermost/types/preferences';
+import type {AnalyticsState} from '@2chats/types/admin';
+import type {Channel} from '@2chats/types/channels';
+import type {ClientConfig, ClientLicense} from '@2chats/types/config';
+import type {PreferenceType} from '@2chats/types/preferences';
 
 import type {Notice} from 'components/system_notice/types';
-import MattermostLogo from 'components/widgets/icons/mattermost_logo';
+import 2CHATSLogo from 'components/widgets/icons/2chats_logo';
 
 import {Preferences} from 'utils/constants';
 
@@ -124,7 +124,7 @@ export class SystemNotice extends React.PureComponent<Props> {
             );
         }
 
-        const icon = notice.icon || <MattermostLogo/>;
+        const icon = notice.icon || <2CHATSLogo/>;
 
         return (
             <div

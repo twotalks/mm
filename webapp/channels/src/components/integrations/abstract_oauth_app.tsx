@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ChangeEvent, FormEvent} from 'react';
@@ -7,10 +7,10 @@ import {FormattedMessage} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {OAuthApp} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
+import type {OAuthApp} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
 
-import {Permissions} from 'mattermost-redux/constants';
+import {Permissions} from '2chats-redux/constants';
 
 import BackstageHeader from 'components/backstage/components/backstage_header';
 import FormError from 'components/form_error';
@@ -295,7 +295,7 @@ export default class AbstractOAuthApp extends React.PureComponent<Props, State> 
                         <div className='form__help'>
                             <FormattedMessage
                                 id='add_oauth_app.trusted.help'
-                                defaultMessage='If true, the OAuth 2.0 application is considered trusted by the Mattermost server and does not require the user to accept authorization. If false, a window opens to ask the user to accept or deny the authorization.'
+                                defaultMessage='If true, the OAuth 2.0 application is considered trusted by the 2CHATS server and does not require the user to accept authorization. If false, a window opens to ask the user to accept or deny the authorization.'
                             />
                         </div>
                     </div>

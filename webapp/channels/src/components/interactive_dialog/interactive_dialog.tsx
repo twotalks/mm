@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {Modal} from 'react-bootstrap';
 import {FormattedMessage} from 'react-intl';
 
-import type {DialogSubmission} from '@mattermost/types/integrations';
+import type {DialogSubmission} from '@2chats/types/integrations';
 
 import {
     checkDialogElementForError,
     checkIfErrorsMatchElements,
-} from 'mattermost-redux/utils/integration_utils';
+} from '2chats-redux/utils/integration_utils';
 
 import SpinnerButton from 'components/spinner_button';
 

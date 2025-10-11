@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -17,7 +17,7 @@ import {allowOnlyUserFromSpecificDomain, inviteUserByEmail, verifyEmailInviteAnd
 describe('Team Settings', () => {
     const sysadmin = getAdminAccount();
     const {username, email, password} = generateRandomUser();
-    const emailDomain = 'sample.mattermost.com';
+    const emailDomain = 'sample.2chats.com';
 
     let testTeam;
     let siteName;
@@ -41,8 +41,8 @@ describe('Team Settings', () => {
         });
     });
 
-    it('MM-T386 Invite new user to closed team with \'Allow only users with a specific email domain to join this team\' set to \'sample.mattermost.com\'', () => {
-        // # Allow only users from 'sample.mattermost.com' domain
+    it('MM-T386 Invite new user to closed team with \'Allow only users with a specific email domain to join this team\' set to \'sample.2chats.com\'', () => {
+        // # Allow only users from 'sample.2chats.com' domain
         allowOnlyUserFromSpecificDomain(emailDomain);
 
         // # Invite user via email

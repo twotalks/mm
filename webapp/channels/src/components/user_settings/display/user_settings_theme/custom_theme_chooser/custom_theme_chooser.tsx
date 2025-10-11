@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {createRef} from 'react';
@@ -6,8 +6,8 @@ import type {ChangeEvent, ClipboardEvent, MouseEvent, RefObject} from 'react';
 import {defineMessages, FormattedMessage, injectIntl} from 'react-intl';
 import type {IntlShape, MessageDescriptor} from 'react-intl';
 
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
-import {setThemeDefaults} from 'mattermost-redux/utils/theme_utils';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
+import {setThemeDefaults} from '2chats-redux/utils/theme_utils';
 
 import WithTooltip from 'components/with_tooltip';
 

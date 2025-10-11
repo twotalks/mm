@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,9 +7,9 @@ import type {ChangeEvent, DragEvent, MouseEvent, TouchEvent, RefObject} from 're
 import {defineMessages, FormattedMessage, injectIntl} from 'react-intl';
 import type {IntlShape} from 'react-intl';
 
-import {PaperclipIcon} from '@mattermost/compass-icons/components';
-import type {ServerError} from '@mattermost/types/errors';
-import type {FileInfo, FileUploadResponse} from '@mattermost/types/files';
+import {PaperclipIcon} from '@2chats/compass-icons/components';
+import type {ServerError} from '@2chats/types/errors';
+import type {FileInfo, FileUploadResponse} from '@2chats/types/files';
 
 import type {UploadFile} from 'actions/file_actions';
 

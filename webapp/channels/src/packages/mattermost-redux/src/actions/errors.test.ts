@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import {logError, LogErrorBarMode, shouldShowErrorBar} from 'mattermost-redux/actions/errors';
-import {Client4} from 'mattermost-redux/client';
+import {logError, LogErrorBarMode, shouldShowErrorBar} from '2chats-redux/actions/errors';
+import {Client4} from '2chats-redux/client';
 
 import TestHelper from '../../test/test_helper';
 import configureStore, {makeInitialState} from '../../test/test_store';

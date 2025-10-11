@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,11 +6,11 @@ import React, {memo, useCallback, useState} from 'react';
 import {defineMessages, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {CheckIcon} from '@mattermost/compass-icons/components';
-import type {Post} from '@mattermost/types/posts';
+import {CheckIcon} from '@2chats/compass-icons/components';
+import type {Post} from '@2chats/types/posts';
 
-import {getPostEditHistory, restorePostVersion} from 'mattermost-redux/actions/posts';
-import {ensureString} from 'mattermost-redux/utils/post_utils';
+import {getPostEditHistory, restorePostVersion} from '2chats-redux/actions/posts';
+import {ensureString} from '2chats-redux/utils/post_utils';
 
 import {removeDraft} from 'actions/views/drafts';
 import {getConnectionId} from 'selectors/general';

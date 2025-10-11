@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import type {Reaction as ReactionType} from '@mattermost/types/reactions';
-import type {GlobalState} from '@mattermost/types/store';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Reaction as ReactionType} from '@2chats/types/reactions';
+import type {GlobalState} from '@2chats/types/store';
+import type {UserProfile} from '@2chats/types/users';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getTeammateNameDisplaySetting} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId, makeGetProfilesForReactions} from 'mattermost-redux/selectors/entities/users';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getTeammateNameDisplaySetting} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId, makeGetProfilesForReactions} from '2chats-redux/selectors/entities/users';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import * as Utils from 'utils/utils';
 

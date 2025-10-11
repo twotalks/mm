@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {Buffer} from 'buffer';
 
 import {LicenseLinks} from './constants';
 
-const baseZendeskFormURL = 'https://support.mattermost.com/hc/en-us/requests/new';
+const baseZendeskFormURL = 'https://support.2chats.com/hc/en-us/requests/new';
 
 export enum ZendeskSupportForm {
     SELF_HOSTED_SUPPORT_FORM = '11184911962004',
@@ -71,7 +71,7 @@ export const buildMMURL = (baseURL: string, firstName: string, lastName: string,
     return mmURL;
 };
 
-export const goToMattermostContactSalesForm = (firstName: string, lastName: string, companyName: string, businessEmail: string, source: string, medium: string) => {
+export const goTo2CHATSContactSalesForm = (firstName: string, lastName: string, companyName: string, businessEmail: string, source: string, medium: string) => {
     const url = buildMMURL(LicenseLinks.CONTACT_SALES, firstName, lastName, companyName, businessEmail, source, medium);
     window.open(url, '_blank');
 };

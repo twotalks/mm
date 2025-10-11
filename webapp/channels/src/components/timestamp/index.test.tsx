@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 
 import type {GlobalState} from 'types/store';
 
@@ -121,7 +121,7 @@ describe('mapStateToProps', () => {
         });
     });
 
-    describe('hour12, hourCycle unsupported', () => {
+    describe('hour12, hourCycle ', () => {
         test('hour12 should be false when using military time', () => {
             const testState = mergeObjects(initialState, {
                 entities: {

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ReactWrapper} from 'enzyme';
@@ -6,11 +6,11 @@ import React from 'react';
 import {Provider} from 'react-redux';
 import {BrowserRouter} from 'react-router-dom';
 
-import type {Group} from '@mattermost/types/groups';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Group} from '@2chats/types/groups';
+import type {UserProfile} from '@2chats/types/users';
 
-import {General} from 'mattermost-redux/constants';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {General} from '2chats-redux/constants';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 import {act} from 'tests/react_testing_utils';

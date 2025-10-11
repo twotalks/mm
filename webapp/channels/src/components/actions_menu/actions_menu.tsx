@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {IntlShape} from 'react-intl';
 import {injectIntl} from 'react-intl';
 
-import type {AppBinding} from '@mattermost/types/apps';
-import type {Post} from '@mattermost/types/posts';
+import type {AppBinding} from '@2chats/types/apps';
+import type {Post} from '@2chats/types/posts';
 
-import {AppCallResponseTypes} from 'mattermost-redux/constants/apps';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {AppCallResponseTypes} from '2chats-redux/constants/apps';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import MarketplaceModal from 'components/plugin_marketplace/marketplace_modal';
 import Menu from 'components/widgets/menu/menu';

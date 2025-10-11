@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ServerError} from '@mattermost/types/errors';
+import type {ServerError} from '@2chats/types/errors';
 
-import {CloudTypes} from 'mattermost-redux/action_types';
-import {getCloudCustomer, getCloudProducts, getCloudSubscription, getInvoices} from 'mattermost-redux/actions/cloud';
-import {Client4} from 'mattermost-redux/client';
-import {getCloudErrors} from 'mattermost-redux/selectors/entities/cloud';
+import {CloudTypes} from '2chats-redux/action_types';
+import {getCloudCustomer, getCloudProducts, getCloudSubscription, getInvoices} from '2chats-redux/actions/cloud';
+import {Client4} from '2chats-redux/client';
+import {getCloudErrors} from '2chats-redux/selectors/entities/cloud';
 
 import type {ActionFunc, ThunkActionFunc} from 'types/store';
 

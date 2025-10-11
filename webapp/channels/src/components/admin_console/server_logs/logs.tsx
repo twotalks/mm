@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import debounce from 'lodash/debounce';
@@ -10,9 +10,9 @@ import type {
     LogLevels,
     LogObject,
     LogServerNames,
-} from '@mattermost/types/admin';
+} from '@2chats/types/admin';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import ExternalLink from 'components/external_link';
 import AdminHeader from 'components/widgets/admin_console/admin_header';

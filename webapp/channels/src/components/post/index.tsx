@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
@@ -6,21 +6,21 @@ import type {ConnectedProps} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Emoji} from '@mattermost/types/emojis';
-import type {Post} from '@mattermost/types/posts';
+import type {Emoji} from '@2chats/types/emojis';
+import type {Post} from '@2chats/types/posts';
 
-import {General} from 'mattermost-redux/constants';
-import {getDirectTeammate} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getPost, makeGetCommentCountForPost, makeIsPostCommentMention, isPostAcknowledgementsEnabled, isPostPriorityEnabled, isPostFlagged} from 'mattermost-redux/selectors/entities/posts';
-import type {UserActivityPost} from 'mattermost-redux/selectors/entities/posts';
+import {General} from '2chats-redux/constants';
+import {getDirectTeammate} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getPost, makeGetCommentCountForPost, makeIsPostCommentMention, isPostAcknowledgementsEnabled, isPostPriorityEnabled, isPostFlagged} from '2chats-redux/selectors/entities/posts';
+import type {UserActivityPost} from '2chats-redux/selectors/entities/posts';
 import {
     get,
     getBool,
     isCollapsedThreadsEnabled,
-} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeam, getTeam, getTeamMemberships} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId, getUser} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeam, getTeam, getTeamMemberships} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId, getUser} from '2chats-redux/selectors/entities/users';
 
 import {markPostAsUnread, emitShortcutReactToLastPostFrom} from 'actions/post_actions';
 import {closeRightHandSide, selectPost, setRhsExpanded, selectPostCard, selectPostFromRightHandSideSearch} from 'actions/views/rhs';

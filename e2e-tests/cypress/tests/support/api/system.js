@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import merge from 'deepmerge';
@@ -10,7 +10,7 @@ import cloudDefaultConfig from './cloud_default_config.json';
 
 // *****************************************************************************
 // System
-// https://api.mattermost.com/#tag/system
+// https://api.2chats.com/#tag/system
 // *****************************************************************************
 
 function hasLicenseForFeature(license, key) {
@@ -87,8 +87,8 @@ Cypress.Commands.add('apiInstallTrialLicense', () => {
 
             // Enriched fields required for trial license as of v10.7
             company_country: 'US',
-            company_name: 'mattermost',
-            contact_email: 'test@mattermost.com',
+            company_name: '2chats',
+            contact_email: 'test@2chats.com',
             company_size: '1-10',
             contact_name: 'John Doe',
         },

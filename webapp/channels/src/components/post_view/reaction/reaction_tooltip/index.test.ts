@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Reaction} from '@mattermost/types/reactions';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Reaction} from '@2chats/types/reactions';
+import type {GlobalState} from '@2chats/types/store';
 
 import {TestHelper} from 'utils/test_helper';
 

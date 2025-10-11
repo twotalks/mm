@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {Client4} from 'mattermost-redux/client';
-import {Permissions} from 'mattermost-redux/constants';
-import {AppCallResponseTypes} from 'mattermost-redux/constants/apps';
-import * as Channels from 'mattermost-redux/selectors/entities/channels';
-import * as Teams from 'mattermost-redux/selectors/entities/teams';
+import {Client4} from '2chats-redux/client';
+import {Permissions} from '2chats-redux/constants';
+import {AppCallResponseTypes} from '2chats-redux/constants/apps';
+import * as Channels from '2chats-redux/selectors/entities/channels';
+import * as Teams from '2chats-redux/selectors/entities/teams';
 
 import * as GlobalActions from 'actions/global_actions';
 
@@ -25,7 +25,7 @@ const initialState = {
     entities: {
         admin: {
             pluginStatuses: {
-                'com.mattermost.apps': {
+                'com.2chats.apps': {
                     state: 2,
                 },
             },

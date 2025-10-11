@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import type {SearchParameter} from '@mattermost/types/search';
+import type {SearchParameter} from '@2chats/types/search';
 
-import * as Actions from 'mattermost-redux/actions/search';
-import {Client4} from 'mattermost-redux/client';
+import * as Actions from '2chats-redux/actions/search';
+import {Client4} from '2chats-redux/client';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';

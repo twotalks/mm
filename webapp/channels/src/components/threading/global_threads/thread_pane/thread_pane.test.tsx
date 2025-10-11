@@ -1,23 +1,23 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {setThreadFollow} from 'mattermost-redux/actions/threads';
+import {setThreadFollow} from '2chats-redux/actions/threads';
 
 import Button from 'components/threading/common/button';
 import FollowButton from 'components/threading/common/follow_button';
 import Header from 'components/widgets/header';
 
-import TestHelper from 'packages/mattermost-redux/test/test_helper';
+import TestHelper from 'packages/2chats-redux/test/test_helper';
 
 import ThreadPane from './thread_pane';
 
-jest.mock('mattermost-redux/actions/threads');
+jest.mock('2chats-redux/actions/threads');
 
 const mockRouting = {
     currentUserId: 'uid',

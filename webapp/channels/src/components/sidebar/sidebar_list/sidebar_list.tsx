@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -10,11 +10,11 @@ import {FormattedMessage, injectIntl, type WrappedComponentProps} from 'react-in
 import {SpringSystem} from 'rebound';
 import type {Spring} from 'rebound';
 
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
-import type {Channel} from '@mattermost/types/channels';
-import type {Team} from '@mattermost/types/teams';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
+import type {Channel} from '@2chats/types/channels';
+import type {Team} from '@2chats/types/teams';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
 import {makeAsyncComponent} from 'components/async_load';
 import Scrollbars from 'components/common/scrollbars';

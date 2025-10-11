@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import * as Actions from 'mattermost-redux/actions/content_flagging';
-import {Client4} from 'mattermost-redux/client';
+import * as Actions from '2chats-redux/actions/content_flagging';
+import {Client4} from '2chats-redux/client';
 
-import TestHelper from 'packages/mattermost-redux/test/test_helper';
-import configureStore from 'packages/mattermost-redux/test/test_store';
+import TestHelper from 'packages/2chats-redux/test/test_helper';
+import configureStore from 'packages/2chats-redux/test/test_store';
 
 describe('Actions.getTeamContentFlaggingStatus', () => {
     const store = configureStore();

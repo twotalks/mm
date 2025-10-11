@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
@@ -12,9 +12,9 @@ import Avatars from './avatars';
 
 import Avatar from '../avatar';
 
-jest.mock('mattermost-redux/actions/users', () => {
+jest.mock('2chats-redux/actions/users', () => {
     return {
-        ...jest.requireActual('mattermost-redux/actions/users'),
+        ...jest.requireActual('2chats-redux/actions/users'),
         getMissingProfilesByIds: jest.fn((ids) => {
             return {
                 type: 'MOCK_GET_MISSING_PROFILES_BY_IDS',

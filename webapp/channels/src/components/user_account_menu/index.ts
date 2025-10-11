@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
@@ -6,11 +6,11 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {Client4} from 'mattermost-redux/client';
-import {Preferences} from 'mattermost-redux/constants';
-import {get} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {getCurrentUser, getStatusForUserId} from 'mattermost-redux/selectors/entities/users';
+import {Client4} from '2chats-redux/client';
+import {Preferences} from '2chats-redux/constants';
+import {get} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {getCurrentUser, getStatusForUserId} from '2chats-redux/selectors/entities/users';
 
 import {openModal} from 'actions/views/modals';
 import {makeGetCustomStatus, isCustomStatusExpired, isCustomStatusEnabled} from 'selectors/views/custom_status';

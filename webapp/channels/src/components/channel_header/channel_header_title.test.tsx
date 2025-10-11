@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
@@ -6,10 +6,10 @@ import React from 'react';
 import {Provider} from 'react-redux';
 import configureStore from 'redux-mock-store';
 
-import {getCurrentChannel} from 'mattermost-redux/selectors/entities/channels';
+import {getCurrentChannel} from '2chats-redux/selectors/entities/channels';
 
-import {fetchChannelRemotes} from 'packages/mattermost-redux/src/actions/shared_channels';
-import {getRemoteNamesForChannel} from 'packages/mattermost-redux/src/selectors/entities/shared_channels';
+import {fetchChannelRemotes} from 'packages/2chats-redux/src/actions/shared_channels';
+import {getRemoteNamesForChannel} from 'packages/2chats-redux/src/selectors/entities/shared_channels';
 
 import ChannelHeaderTitle from './channel_header_title';
 
@@ -45,7 +45,7 @@ jest.mock('selectors/views/channel_sidebar', () => ({
 }));
 
 // Need to mock this for createSelectorCreator
-jest.mock('mattermost-redux/utils/helpers', () => ({
+jest.mock('2chats-redux/utils/helpers', () => ({
     memoizeResult: jest.fn(),
     defaultMemoize: jest.fn(),
     createIdsSelector: jest.fn(),
@@ -53,7 +53,7 @@ jest.mock('mattermost-redux/utils/helpers', () => ({
 }));
 
 // Mock create_selector
-jest.mock('mattermost-redux/selectors/create_selector', () => ({
+jest.mock('2chats-redux/selectors/create_selector', () => ({
     createSelector: jest.fn((...args) => {
         const last = args[args.length - 1];
         return jest.fn(last);
@@ -66,22 +66,22 @@ jest.mock('mattermost-redux/selectors/create_selector', () => ({
     }),
 }));
 
-jest.mock('mattermost-redux/selectors/entities/channels', () => ({
+jest.mock('2chats-redux/selectors/entities/channels', () => ({
     getCurrentChannel: jest.fn(),
     isCurrentChannelFavorite: jest.fn(),
 }));
 
-jest.mock('packages/mattermost-redux/src/selectors/entities/shared_channels', () => ({
+jest.mock('packages/2chats-redux/src/selectors/entities/shared_channels', () => ({
     getRemoteNamesForChannel: jest.fn(),
 }));
 
 // Use a mock name prefix to avoid the Jest variable scoping issue
-jest.mock('packages/mattermost-redux/src/actions/shared_channels', () => ({
+jest.mock('packages/2chats-redux/src/actions/shared_channels', () => ({
     fetchChannelRemotes: jest.fn(() => ({type: 'MOCK_ACTION'})),
 }));
 
 // Also mock for the actual path used in the test
-jest.mock('mattermost-redux/actions/shared_channels', () => ({
+jest.mock('2chats-redux/actions/shared_channels', () => ({
     fetchChannelRemotes: jest.fn(() => ({type: 'MOCK_ACTION'})),
 }));
 

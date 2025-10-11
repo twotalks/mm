@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {
     getAccessControlFields,
     getVisualAST,
     searchUsersForExpression,
-} from 'mattermost-redux/actions/access_control';
+} from '2chats-redux/actions/access_control';
 
 // Mock the redux actions
-jest.mock('mattermost-redux/actions/access_control', () => ({
+jest.mock('2chats-redux/actions/access_control', () => ({
     getAccessControlFields: jest.fn(),
     getVisualAST: jest.fn(),
     searchUsersForExpression: jest.fn(),

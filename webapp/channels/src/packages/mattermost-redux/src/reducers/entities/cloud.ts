@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {Product, Subscription, CloudCustomer, Invoice, Limits} from '@mattermost/types/cloud';
+import type {Product, Subscription, CloudCustomer, Invoice, Limits} from '@2chats/types/cloud';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {CloudTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {CloudTypes} from '2chats-redux/action_types';
 
 export function subscription(state: Subscription | null = null, action: MMReduxAction) {
     switch (action.type) {

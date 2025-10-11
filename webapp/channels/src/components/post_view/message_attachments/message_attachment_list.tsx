@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 
-import type {MessageAttachment as MessageAttachmentType} from '@mattermost/types/message_attachments';
-import type {PostImage} from '@mattermost/types/posts';
+import type {MessageAttachment as MessageAttachmentType} from '@2chats/types/message_attachments';
+import type {PostImage} from '@2chats/types/posts';
 
 import type {TextFormattingOptions} from 'utils/text_formatting';
 

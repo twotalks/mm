@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {notifyMe} from 'actions/notification_actions';
@@ -33,7 +33,7 @@ import Textbox from './textbox';
 // Note: We can't directly use the hook here, but we can create a function that opens the external pricing page
 // For plugins, we'll always try to open the external page and let the browser handle if it's blocked
 const openPricingModalForPlugins = () => {
-    (window as any).open('https://mattermost.com/pricing', '_blank', 'noopener,noreferrer');
+    (window as any).open('https://2chats.com/pricing', '_blank', 'noopener,noreferrer');
 };
 
 interface WindowWithLibraries {

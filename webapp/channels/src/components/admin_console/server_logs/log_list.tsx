@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {ArrowDownIcon, ArrowUpIcon} from '@mattermost/compass-icons/components';
-import type {LogFilter, LogLevelEnum, LogObject} from '@mattermost/types/admin';
-import type {ChannelSearchOpts} from '@mattermost/types/channels';
+import {ArrowDownIcon, ArrowUpIcon} from '@2chats/compass-icons/components';
+import type {LogFilter, LogLevelEnum, LogObject} from '@2chats/types/admin';
+import type {ChannelSearchOpts} from '@2chats/types/channels';
 
 import DataGrid from 'components/admin_console/data_grid/data_grid';
 import type {Row, Column} from 'components/admin_console/data_grid/data_grid';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
@@ -7,10 +7,10 @@ import React, {useCallback, useMemo, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {testingEnabled} from 'mattermost-redux/selectors/entities/general';
-import {generateCurrentTimezoneLabel, getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {testingEnabled} from '2chats-redux/selectors/entities/general';
+import {generateCurrentTimezoneLabel, getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {
     DMUserTimezone,

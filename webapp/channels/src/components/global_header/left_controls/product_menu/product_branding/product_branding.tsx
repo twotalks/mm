@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import styled from 'styled-components';
 
-import glyphMap, {ProductChannelsIcon} from '@mattermost/compass-icons/components';
+import glyphMap, {ProductChannelsIcon} from '@2chats/compass-icons/components';
 
 import {useCurrentProduct} from 'utils/products';
 

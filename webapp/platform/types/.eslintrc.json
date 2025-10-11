@@ -1,6 +1,6 @@
 {
   "root": true,
   "extends": [
-    "plugin:@mattermost/base"
+    "plugin:@2chats/base"
   ]
 }

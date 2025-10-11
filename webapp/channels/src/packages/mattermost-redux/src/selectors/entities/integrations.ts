@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {IncomingWebhook, OutgoingWebhook, Command} from '@mattermost/types/integrations';
-import type {GlobalState} from '@mattermost/types/store';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {IncomingWebhook, OutgoingWebhook, Command} from '@2chats/types/integrations';
+import type {GlobalState} from '@2chats/types/store';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import {appsEnabled} from './apps';
 

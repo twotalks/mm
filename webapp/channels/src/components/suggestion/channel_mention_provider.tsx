@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage, useIntl} from 'react-intl';
 
-import type {Channel} from '@mattermost/types/channels';
+import type {Channel} from '@2chats/types/channels';
 
-import {getMyChannels, getMyChannelMemberships} from 'mattermost-redux/selectors/entities/channels';
-import type {ActionResult} from 'mattermost-redux/types/actions.js';
-import {sortChannelsByTypeAndDisplayName} from 'mattermost-redux/utils/channel_utils';
+import {getMyChannels, getMyChannelMemberships} from '2chats-redux/selectors/entities/channels';
+import type {ActionResult} from '2chats-redux/types/actions.js';
+import {sortChannelsByTypeAndDisplayName} from '2chats-redux/utils/channel_utils';
 
 import store from 'stores/redux_store';
 

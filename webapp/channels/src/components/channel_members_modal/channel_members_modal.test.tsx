@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import {Modal} from 'react-bootstrap';
 
-import type {ChannelType} from '@mattermost/types/channels';
+import type {ChannelType} from '@2chats/types/channels';
 
 import ChannelInviteModal from 'components/channel_invite_modal';
 

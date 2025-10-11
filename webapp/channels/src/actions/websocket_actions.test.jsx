@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {CloudTypes} from 'mattermost-redux/action_types';
-import {fetchMyCategories} from 'mattermost-redux/actions/channel_categories';
-import {fetchAllMyTeamsChannels} from 'mattermost-redux/actions/channels';
-import {getCustomProfileAttributeFields} from 'mattermost-redux/actions/general';
-import {getGroup} from 'mattermost-redux/actions/groups';
+import {CloudTypes} from '2chats-redux/action_types';
+import {fetchMyCategories} from '2chats-redux/actions/channel_categories';
+import {fetchAllMyTeamsChannels} from '2chats-redux/actions/channels';
+import {getCustomProfileAttributeFields} from '2chats-redux/actions/general';
+import {getGroup} from '2chats-redux/actions/groups';
 import {
     getPostThreads,
     receivedNewPost,
-} from 'mattermost-redux/actions/posts';
-import {batchFetchStatusesProfilesGroupsFromPosts} from 'mattermost-redux/actions/status_profile_polling';
-import {getUser} from 'mattermost-redux/actions/users';
-import {getCustomProfileAttributes} from 'mattermost-redux/selectors/entities/general';
-import {getStatusForUserId, getUser as stateUser} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/actions/posts';
+import {batchFetchStatusesProfilesGroupsFromPosts} from '2chats-redux/actions/status_profile_polling';
+import {getUser} from '2chats-redux/actions/users';
+import {getCustomProfileAttributes} from '2chats-redux/selectors/entities/general';
+import {getStatusForUserId, getUser as stateUser} from '2chats-redux/selectors/entities/users';
 
 import {handleNewPost} from 'actions/post_actions';
 import {syncPostsInChannel} from 'actions/views/channel';
@@ -21,7 +21,7 @@ import {closeRightHandSide} from 'actions/views/rhs';
 import realConfigureStore from 'store';
 import store from 'stores/redux_store';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import configureStore from 'tests/test_store';
 import {getHistory} from 'utils/browser_history';
 import Constants, {SocketEvents, ActionTypes, UserStatuses} from 'utils/constants';
@@ -49,39 +49,39 @@ import {
     handleCustomAttributesDeleted,
 } from './websocket_actions';
 
-jest.mock('mattermost-redux/actions/posts', () => ({
-    ...jest.requireActual('mattermost-redux/actions/posts'),
+jest.mock('2chats-redux/actions/posts', () => ({
+    ...jest.requireActual('2chats-redux/actions/posts'),
     getPostThreads: jest.fn(() => ({type: 'GET_THREADS_FOR_POSTS'})),
     getMentionsAndStatusesForPosts: jest.fn(),
 }));
 
-jest.mock('mattermost-redux/actions/channel_categories', () => ({
-    ...jest.requireActual('mattermost-redux/actions/channel_categories'),
+jest.mock('2chats-redux/actions/channel_categories', () => ({
+    ...jest.requireActual('2chats-redux/actions/channel_categories'),
     fetchMyCategories: jest.fn(),
 }));
 
-jest.mock('mattermost-redux/actions/status_profile_polling', () => ({
-    ...jest.requireActual('mattermost-redux/actions/status_profile_polling'),
+jest.mock('2chats-redux/actions/status_profile_polling', () => ({
+    ...jest.requireActual('2chats-redux/actions/status_profile_polling'),
     batchFetchStatusesProfilesGroupsFromPosts: jest.fn(() => ({type: ''})),
 }));
 
-jest.mock('mattermost-redux/actions/general', () => ({
-    ...jest.requireActual('mattermost-redux/actions/general'),
+jest.mock('2chats-redux/actions/general', () => ({
+    ...jest.requireActual('2chats-redux/actions/general'),
     getCustomProfileAttributeFields: jest.fn(() => ({type: 'CUSTOM_PROFILE_ATTRIBUTE_FIELDS_RECEIVED'})),
 }));
 
-jest.mock('mattermost-redux/actions/groups', () => ({
-    ...jest.requireActual('mattermost-redux/actions/groups'),
+jest.mock('2chats-redux/actions/groups', () => ({
+    ...jest.requireActual('2chats-redux/actions/groups'),
     getGroup: jest.fn(() => ({type: 'RECEIVED_GROUP'})),
 }));
 
-jest.mock('mattermost-redux/actions/users', () => ({
+jest.mock('2chats-redux/actions/users', () => ({
     getMissingProfilesByIds: jest.fn(() => ({type: 'GET_MISSING_PROFILES_BY_IDS'})),
     getStatusesByIds: jest.fn(() => ({type: 'GET_STATUSES_BY_IDS'})),
     getUser: jest.fn(() => ({type: 'GET_STATUSES_BY_IDS'})),
 }));
 
-jest.mock('mattermost-redux/actions/channels', () => ({
+jest.mock('2chats-redux/actions/channels', () => ({
     getChannelStats: jest.fn(() => ({type: 'GET_CHANNEL_STATS'})),
     fetchAllMyChannelMembers: jest.fn(() => ({type: 'FETCH_ALL_MY_CHANNEL_MEMBERS'})),
     fetchAllMyTeamsChannels: jest.fn(),
@@ -968,7 +968,7 @@ describe('handlePluginEnabled/handlePluginDisabled', () => {
     describe('handlePluginEnabled', () => {
         const baseManifest = {
             name: 'Demo Plugin',
-            description: 'This plugin demonstrates the capabilities of a Mattermost plugin.',
+            description: 'This plugin demonstrates the capabilities of a 2CHATS plugin.',
             version: '0.2.0',
             min_server_version: '5.12.0',
             server: {
@@ -997,7 +997,7 @@ describe('handlePluginEnabled/handlePluginDisabled', () => {
         test('when a plugin is enabled', () => {
             const manifest = {
                 ...baseManifest,
-                id: 'com.mattermost.demo-plugin',
+                id: 'com.2chats.demo-plugin',
             };
             const initialize = jest.fn();
             window.plugins = {
@@ -1054,7 +1054,7 @@ describe('handlePluginEnabled/handlePluginDisabled', () => {
         test('when a plugin is upgraded', () => {
             const manifest = {
                 ...baseManifest,
-                id: 'com.mattermost.demo-2-plugin',
+                id: 'com.2chats.demo-2-plugin',
             };
             const initialize = jest.fn();
             window.plugins = {
@@ -1148,7 +1148,7 @@ describe('handlePluginEnabled/handlePluginDisabled', () => {
     describe('handlePluginDisabled', () => {
         const baseManifest = {
             name: 'Demo Plugin',
-            description: 'This plugin demonstrates the capabilities of a Mattermost plugin.',
+            description: 'This plugin demonstrates the capabilities of a 2CHATS plugin.',
             version: '0.2.0',
             min_server_version: '5.12.0',
             server: {
@@ -1177,7 +1177,7 @@ describe('handlePluginEnabled/handlePluginDisabled', () => {
         test('when a plugin is disabled', () => {
             const manifest = {
                 ...baseManifest,
-                id: 'com.mattermost.demo-3-plugin',
+                id: 'com.2chats.demo-3-plugin',
             };
             const initialize = jest.fn();
             window.plugins = {

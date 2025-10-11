@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState} from 'react';
 import {Modal} from 'react-bootstrap';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import {InformationOutlineIcon} from '@mattermost/compass-icons/components';
-import type {AllowedIPRange} from '@mattermost/types/config';
+import {InformationOutlineIcon} from '@2chats/compass-icons/components';
+import type {AllowedIPRange} from '@2chats/types/config';
 
 import ExternalLink from 'components/external_link';
 import type {CustomMessageInputType} from 'components/widgets/inputs/input/input';
@@ -111,7 +111,7 @@ export default function IPFilteringAddOrEditModal({onExited, onSave, existingRan
                                 values={{
                                     link: (msg) => (
                                         <ExternalLink
-                                            href='https://mattermost.com/pl/cloud-ip-filtering'
+                                            href='https://2chats.com/pl/cloud-ip-filtering'
                                             location={'ip_filtering_add_edit_rule_modal'}
                                         >
                                             {msg}

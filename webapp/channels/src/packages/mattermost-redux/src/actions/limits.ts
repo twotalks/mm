@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {ServerLimits} from '@mattermost/types/limits';
+import type {ServerError} from '@2chats/types/errors';
+import type {ServerLimits} from '@2chats/types/limits';
 
-import {LimitsTypes} from 'mattermost-redux/action_types';
-import {logError} from 'mattermost-redux/actions/errors';
-import {forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {Client4} from 'mattermost-redux/client';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {LimitsTypes} from '2chats-redux/action_types';
+import {logError} from '2chats-redux/actions/errors';
+import {forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {Client4} from '2chats-redux/client';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 export function getServerLimits(): ActionFuncAsync<ServerLimits> {
     return async (dispatch, getState) => {

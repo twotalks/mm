@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 
-import type {Post, PostPreviewMetadata} from '@mattermost/types/posts';
-import type {PropertyValue} from '@mattermost/types/properties';
+import type {Post, PostPreviewMetadata} from '@2chats/types/posts';
+import type {PropertyValue} from '@2chats/types/properties';
 
 import {useTeam} from 'components/common/hooks/use_team';
 import {useChannel} from 'components/common/hooks/useChannel';

@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen, fireEvent} from '@testing-library/react';
 import React from 'react';
 
-import type {AppField} from '@mattermost/types/apps';
+import type {AppField} from '@2chats/types/apps';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 
 import AppsFormDateField from './apps_form_date_field';
 
-jest.mock('mattermost-redux/selectors/entities/timezone', () => ({
+jest.mock('2chats-redux/selectors/entities/timezone', () => ({
     getCurrentTimezone: jest.fn().mockReturnValue('America/New_York'),
 }));
 

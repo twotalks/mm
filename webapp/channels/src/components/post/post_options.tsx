@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classnames from 'classnames';
@@ -6,11 +6,11 @@ import React, {useCallback, useEffect, useRef, useState} from 'react';
 import type {ReactNode} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {Emoji} from '@mattermost/types/emojis';
-import type {Post} from '@mattermost/types/posts';
+import type {Emoji} from '@2chats/types/emojis';
+import type {Post} from '@2chats/types/posts';
 
-import {Posts} from 'mattermost-redux/constants/index';
-import {isPostEphemeral} from 'mattermost-redux/utils/post_utils';
+import {Posts} from '2chats-redux/constants/index';
+import {isPostEphemeral} from '2chats-redux/utils/post_utils';
 
 import ActionsMenu from 'components/actions_menu';
 import CommentIcon from 'components/common/comment_icon';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEmpty from 'lodash/isEmpty';
@@ -8,13 +8,13 @@ import {withRouter} from 'react-router-dom';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getFirstAdminSetupComplete} from 'mattermost-redux/actions/general';
-import {getProfiles} from 'mattermost-redux/actions/users';
-import {isCurrentLicenseCloud} from 'mattermost-redux/selectors/entities/cloud';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getTheme} from 'mattermost-redux/selectors/entities/preferences';
-import {getTeam} from 'mattermost-redux/selectors/entities/teams';
-import {shouldShowTermsOfService, getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {getFirstAdminSetupComplete} from '2chats-redux/actions/general';
+import {getProfiles} from '2chats-redux/actions/users';
+import {isCurrentLicenseCloud} from '2chats-redux/selectors/entities/cloud';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getTheme} from '2chats-redux/selectors/entities/preferences';
+import {getTeam} from '2chats-redux/selectors/entities/teams';
+import {shouldShowTermsOfService, getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {loadRecentlyUsedCustomEmojis, migrateRecentEmojis} from 'actions/emoji_actions';
 import {isDevModeEnabled} from 'selectors/general';

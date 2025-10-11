@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppBinding} from '@mattermost/types/apps';
+import type {AppBinding} from '@2chats/types/apps';
 
-import {AppsTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {getChannel, getCurrentChannelId} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {AppsTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {getChannel, getCurrentChannelId} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {bindClientFunc} from './helpers';
 

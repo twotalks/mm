@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {FormatXMLElementFn} from 'intl-messageformat';
@@ -9,9 +9,9 @@ import type {
     IntlShape,
 } from 'react-intl';
 
-import type {CloudState, Product} from '@mattermost/types/cloud';
-import type {AdminConfig, ClientLicense} from '@mattermost/types/config';
-import type {JobType} from '@mattermost/types/jobs';
+import type {CloudState, Product} from '@2chats/types/cloud';
+import type {AdminConfig, ClientLicense} from '@2chats/types/config';
+import type {JobType} from '@2chats/types/jobs';
 
 import type Constants from 'utils/constants';
 

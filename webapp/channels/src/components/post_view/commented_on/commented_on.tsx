@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useMemo} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {isMessageAttachmentArray} from '@mattermost/types/message_attachments';
+import {isMessageAttachmentArray} from '@2chats/types/message_attachments';
 
-import {ensureString} from 'mattermost-redux/utils/post_utils';
+import {ensureString} from '2chats-redux/utils/post_utils';
 
 import {usePost} from 'components/common/hooks/usePost';
 import {useUser} from 'components/common/hooks/useUser';

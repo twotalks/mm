@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {fetchAndCompareVersion} from './updates';
 
 import {ItemStatus} from '../dashboard.type';
 
-jest.mock('mattermost-redux/client', () => ({
+jest.mock('2chats-redux/client', () => ({
     Client4: {
         getBaseRoute: jest.fn(() => 'http://localhost/api/v4'),
     },

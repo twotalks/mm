@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useSelector} from 'react-redux';
 
-import type {FeatureFlags} from '@mattermost/types/config';
-import type {GlobalState} from '@mattermost/types/store';
+import type {FeatureFlags} from '@2chats/types/config';
+import type {GlobalState} from '@2chats/types/store';
 
-import {getFeatureFlagValue} from 'mattermost-redux/selectors/entities/general';
+import {getFeatureFlagValue} from '2chats-redux/selectors/entities/general';
 
 /**
  * Hook to get the value of a specific feature flag from the Redux store

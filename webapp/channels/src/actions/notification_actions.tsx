@@ -1,25 +1,25 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
-import {isMessageAttachmentArray} from '@mattermost/types/message_attachments';
-import type {Post} from '@mattermost/types/posts';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
+import {isMessageAttachmentArray} from '@2chats/types/message_attachments';
+import type {Post} from '@2chats/types/posts';
+import type {UserProfile} from '@2chats/types/users';
 
-import {logError} from 'mattermost-redux/actions/errors';
-import {Client4} from 'mattermost-redux/client';
-import {getCurrentChannel, getMyChannelMember, makeGetChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
+import {logError} from '2chats-redux/actions/errors';
+import {Client4} from '2chats-redux/client';
+import {getCurrentChannel, getMyChannelMember, makeGetChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
 import {
     getTeammateNameDisplaySetting,
     isCollapsedThreadsEnabled,
-} from 'mattermost-redux/selectors/entities/preferences';
-import {getAllUserMentionKeys} from 'mattermost-redux/selectors/entities/search';
-import {getCurrentUserId, getCurrentUser, getStatusForUserId, getUser} from 'mattermost-redux/selectors/entities/users';
-import {isChannelMuted} from 'mattermost-redux/utils/channel_utils';
-import {ensureString, isSystemMessage, isUserAddedInChannel} from 'mattermost-redux/utils/post_utils';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+} from '2chats-redux/selectors/entities/preferences';
+import {getAllUserMentionKeys} from '2chats-redux/selectors/entities/search';
+import {getCurrentUserId, getCurrentUser, getStatusForUserId, getUser} from '2chats-redux/selectors/entities/users';
+import {isChannelMuted} from '2chats-redux/utils/channel_utils';
+import {ensureString, isSystemMessage, isUserAddedInChannel} from '2chats-redux/utils/post_utils';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 import {getChannelURL, getPermalinkURL} from 'selectors/urls';
 import {isThreadOpen} from 'selectors/views/threads';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
@@ -28,7 +28,7 @@ const SendTestNotificationNotice = ({
     const [buttonState, setButtonState] = useState<ButtonState>('idle');
     const isSending = useRef(false);
     const timeout = useRef<NodeJS.Timeout>();
-    const [externalLink] = useExternalLink('https://mattermost.com/pl/troubleshoot-notifications');
+    const [externalLink] = useExternalLink('https://2chats.com/pl/troubleshoot-notifications');
 
     const onGoToNotificationDocumentation = useCallback(() => {
         window.open(externalLink);

@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {Role} from '@mattermost/types/roles';
+import type {Role} from '@2chats/types/roles';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {RoleTypes, UserTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {RoleTypes, UserTypes} from '2chats-redux/action_types';
 
 function pending(state: Set<string> = new Set(), action: MMReduxAction) {
     switch (action.type) {

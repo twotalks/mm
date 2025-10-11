@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import Permissions from 'mattermost-redux/constants/permissions';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getAssociatedGroupsForReference} from 'mattermost-redux/selectors/entities/groups';
-import {makeGetProfilesForThread} from 'mattermost-redux/selectors/entities/posts';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import Permissions from '2chats-redux/constants/permissions';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getAssociatedGroupsForReference} from '2chats-redux/selectors/entities/groups';
+import {makeGetProfilesForThread} from '2chats-redux/selectors/entities/posts';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {autocompleteChannels} from 'actions/channel_actions';
 import {autocompleteUsersInChannel} from 'actions/views/channel';

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {Channel} from '@mattermost/types/channels';
-import {CollapsedThreads} from '@mattermost/types/config';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel} from '@2chats/types/channels';
+import {CollapsedThreads} from '@2chats/types/config';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {General, Preferences} from 'mattermost-redux/constants';
+import {General, Preferences} from '2chats-redux/constants';
 
 import {renderWithContext, screen} from 'tests/react_testing_utils';
 import mockStore from 'tests/test_store';
@@ -25,8 +25,8 @@ const latestPost = TestHelper.getPostMock({
     create_at: Date.now(),
 });
 
-jest.mock('mattermost-redux/client', () => {
-    const original = jest.requireActual('mattermost-redux/client');
+jest.mock('2chats-redux/client', () => {
+    const original = jest.requireActual('2chats-redux/client');
 
     return {
         ...original,
@@ -37,8 +37,8 @@ jest.mock('mattermost-redux/client', () => {
     };
 });
 
-jest.mock('mattermost-redux/actions/channels', () => ({
-    ...jest.requireActual('mattermost-redux/actions/channels'),
+jest.mock('2chats-redux/actions/channels', () => ({
+    ...jest.requireActual('2chats-redux/actions/channels'),
     searchAllChannels: () => jest.fn().mockResolvedValue(Promise.resolve({
         data: [{
             id: 'channel_other_user1',

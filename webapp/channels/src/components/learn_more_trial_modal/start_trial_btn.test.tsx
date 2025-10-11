@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -11,8 +11,8 @@ import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 import {act} from 'tests/react_testing_utils';
 import mockStore from 'tests/test_store';
 
-jest.mock('mattermost-redux/actions/general', () => ({
-    ...jest.requireActual('mattermost-redux/actions/general'),
+jest.mock('2chats-redux/actions/general', () => ({
+    ...jest.requireActual('2chats-redux/actions/general'),
     getLicenseConfig: () => ({type: 'adsf'}),
 }));
 

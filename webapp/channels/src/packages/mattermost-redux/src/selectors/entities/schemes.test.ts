@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel} from '@mattermost/types/channels';
-import type {Scheme} from '@mattermost/types/schemes';
-import type {Team} from '@mattermost/types/teams';
+import type {Channel} from '@2chats/types/channels';
+import type {Scheme} from '@2chats/types/schemes';
+import type {Team} from '@2chats/types/teams';
 
-import {ScopeTypes} from 'mattermost-redux/constants/schemes';
-import * as Selectors from 'mattermost-redux/selectors/entities/schemes';
-import deepFreezeAndThrowOnMutation from 'mattermost-redux/utils/deep_freeze';
+import {ScopeTypes} from '2chats-redux/constants/schemes';
+import * as Selectors from '2chats-redux/selectors/entities/schemes';
+import deepFreezeAndThrowOnMutation from '2chats-redux/utils/deep_freeze';
 
 import TestHelper from '../../../test/test_helper';
 

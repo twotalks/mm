@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {FormatNumberOptions} from 'react-intl';
 
-import type {CloudUsage, Limits} from '@mattermost/types/cloud';
+import type {CloudUsage, Limits} from '@2chats/types/cloud';
 
 import {FileSizes} from './file_utils';
 

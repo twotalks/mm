@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, injectIntl} from 'react-intl';
 import type {WrappedComponentProps} from 'react-intl';
 
-import type {Team, TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Team, TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {isGuest, isAdmin, isSystemAdmin} from 'mattermost-redux/utils/user_utils';
+import type {isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {isGuest, isAdmin, isSystemAdmin} from '2chats-redux/utils/user_utils';
 
 import ConfirmModal from 'components/confirm_modal';
 import * as Menu from 'components/menu';
@@ -204,7 +204,7 @@ class TeamMembersDropdown extends React.PureComponent<Props, State> {
                 <div>
                     <FormattedMessage
                         id='team_members_dropdown.confirmDemoteDescription'
-                        defaultMessage="If you demote yourself from the System Admin role and there is not another user with System Admin privileges, you'll need to re-assign a System Admin by accessing the Mattermost server through a terminal and running the following command."
+                        defaultMessage="If you demote yourself from the System Admin role and there is not another user with System Admin privileges, you'll need to re-assign a System Admin by accessing the 2CHATS server through a terminal and running the following command."
                     />
                     <br/>
                     <br/>

@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import {GenericModal} from '@mattermost/components';
-import type {Feedback} from '@mattermost/types/cloud';
+import {GenericModal} from '@2chats/components';
+import type {Feedback} from '@2chats/types/cloud';
 
 import {closeModal} from 'actions/views/modals';
 

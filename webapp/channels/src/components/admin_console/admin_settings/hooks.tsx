@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useCallback, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {AdminConfig} from '@mattermost/types/config';
+import type {AdminConfig} from '@2chats/types/config';
 
-import {patchConfig} from 'mattermost-redux/actions/admin';
-import {getConfig, getEnvironmentConfig} from 'mattermost-redux/selectors/entities/admin';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {patchConfig} from '2chats-redux/actions/admin';
+import {getConfig, getEnvironmentConfig} from '2chats-redux/selectors/entities/admin';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 
 import {setNavigationBlocked} from 'actions/admin_actions';
 

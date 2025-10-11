@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Store} from 'redux';
 import {onCLS, onFCP, onINP, onLCP} from 'web-vitals/attribution';
 import type {INPMetricWithAttribution, LCPMetricWithAttribution, Metric} from 'web-vitals/attribution';
 
-import type {Client4} from '@mattermost/client';
+import type {Client4} from '@2chats/client';
 
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import type {DesktopAppAPI} from 'utils/desktop_api';
 

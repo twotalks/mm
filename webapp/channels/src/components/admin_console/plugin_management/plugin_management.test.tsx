@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import PluginState from 'mattermost-redux/constants/plugins';
+import PluginState from '2chats-redux/constants/plugins';
 
 import PluginManagement from 'components/admin_console/plugin_management/plugin_management';
 

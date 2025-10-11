@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import debounce from 'lodash/debounce';
@@ -6,10 +6,10 @@ import React, {useCallback, useEffect, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useHistory} from 'react-router-dom';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel} from '@2chats/types/channels';
+import type {UserProfile} from '@2chats/types/users';
 
-import {ProfilesInChannelSortBy} from 'mattermost-redux/actions/users';
+import {ProfilesInChannelSortBy} from '2chats-redux/actions/users';
 
 import AlertBanner from 'components/alert_banner';
 import ChannelInviteModal from 'components/channel_invite_modal';
@@ -287,7 +287,7 @@ export default function ChannelMembersRHS({
                         }, {
                             link: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://docs.mattermost.com/welcome/about-user-roles.html#channel-admin'
+                                    href='https://docs.2chats.com/welcome/about-user-roles.html#channel-admin'
                                     location='channel_members_rhs'
                                 >
                                     {msg}

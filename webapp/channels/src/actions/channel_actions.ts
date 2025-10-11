@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
+import type {UserProfile} from '@2chats/types/users';
 
-import {PreferenceTypes} from 'mattermost-redux/action_types';
-import * as ChannelActions from 'mattermost-redux/actions/channels';
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {getChannelByName, getUnreadChannelIds, getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeamUrl, getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {PreferenceTypes} from '2chats-redux/action_types';
+import * as ChannelActions from '2chats-redux/actions/channels';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {getChannelByName, getUnreadChannelIds, getChannel} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeamUrl, getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {loadNewDMIfNeeded, loadNewGMIfNeeded, loadProfilesForSidebar} from 'actions/user_actions';
 

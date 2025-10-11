@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 import type {Placement} from 'tippy.js';
 
-import type {PunchOutCoordsHeightAndWidth} from '@mattermost/components';
-import {TourTip} from '@mattermost/components';
+import type {PunchOutCoordsHeightAndWidth} from '@2chats/components';
+import {TourTip} from '@2chats/components';
 
 import {useTourTipManager} from './tour_manager';
 import {getLastStep} from './utils';
 
-// TODO MM-51399 These strings are properly defined in @mattermost/components, but the i18n tooling currently can't
+// TODO MM-51399 These strings are properly defined in @2chats/components, but the i18n tooling currently can't
 // find them there, so we've had to redefine them here
 defineMessages({
     optOut: {

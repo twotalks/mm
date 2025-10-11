@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEmpty from 'lodash/isEmpty';
 
-import type {Emoji, EmojiCategory, SystemEmoji} from '@mattermost/types/emojis';
+import type {Emoji, EmojiCategory, SystemEmoji} from '@2chats/types/emojis';
 
-import {isSystemEmoji} from 'mattermost-redux/utils/emoji_utils';
+import {isSystemEmoji} from '2chats-redux/utils/emoji_utils';
 
 import {
     EMOJI_PER_ROW,

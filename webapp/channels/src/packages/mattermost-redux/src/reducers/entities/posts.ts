@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {
@@ -10,19 +10,19 @@ import type {
     PostAcknowledgement,
     PostEmbed,
     PostPreviewMetadata,
-} from '@mattermost/types/posts';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {UserProfile} from '@mattermost/types/users';
+} from '@2chats/types/posts';
+import type {Reaction} from '@2chats/types/reactions';
+import type {UserProfile} from '@2chats/types/users';
 import type {
     RelationOneToOne,
     IDMappedObjects,
     RelationOneToMany,
-} from '@mattermost/types/utilities';
+} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {ChannelTypes, PostTypes, UserTypes, ThreadTypes, CloudTypes, LimitsTypes} from 'mattermost-redux/action_types';
-import {Posts} from 'mattermost-redux/constants';
-import {comparePosts, isPermalink, shouldUpdatePost} from 'mattermost-redux/utils/post_utils';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {ChannelTypes, PostTypes, UserTypes, ThreadTypes, CloudTypes, LimitsTypes} from '2chats-redux/action_types';
+import {Posts} from '2chats-redux/constants';
+import {comparePosts, isPermalink, shouldUpdatePost} from '2chats-redux/utils/post_utils';
 
 export function removeUnneededMetadata(post: Post) {
     if (!post.metadata) {

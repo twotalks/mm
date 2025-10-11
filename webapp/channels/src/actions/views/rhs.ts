@@ -1,27 +1,27 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import debounce from 'lodash/debounce';
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {SearchTypes} from 'mattermost-redux/action_types';
-import {getChannel} from 'mattermost-redux/actions/channels';
-import {getPostsByIds, getPost as fetchPost} from 'mattermost-redux/actions/posts';
+import {SearchTypes} from '2chats-redux/action_types';
+import {getChannel} from '2chats-redux/actions/channels';
+import {getPostsByIds, getPost as fetchPost} from '2chats-redux/actions/posts';
 import {
     clearSearch,
     getFlaggedPosts,
     getPinnedPosts,
     searchPostsWithParams,
     searchFilesWithParams,
-} from 'mattermost-redux/actions/search';
-import {getCurrentChannelId, getCurrentChannelNameForSearchShortcut, getChannel as getChannelSelector} from 'mattermost-redux/selectors/entities/channels';
-import {getLatestInteractablePostId, getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {getCurrentUserMentionKeys} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/actions/search';
+import {getCurrentChannelId, getCurrentChannelNameForSearchShortcut, getChannel as getChannelSelector} from '2chats-redux/selectors/entities/channels';
+import {getLatestInteractablePostId, getPost} from '2chats-redux/selectors/entities/posts';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {getCurrentUserMentionKeys} from '2chats-redux/selectors/entities/users';
 
 import {
     getSearchType,

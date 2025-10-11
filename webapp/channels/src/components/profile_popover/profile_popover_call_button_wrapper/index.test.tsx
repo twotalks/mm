@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen, render} from '@testing-library/react';
@@ -13,13 +13,13 @@ import CallButton, {isUserInCall} from './index';
 describe('isUserInCall', () => {
     test('missing state', () => {
         expect(isUserInCall({
-            'plugins-com.mattermost.calls': {},
+            'plugins-com.2chats.calls': {},
         } as any, 'userA', 'channelID')).toBe(false);
     });
 
     test('call state missing', () => {
         expect(isUserInCall({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions: {
                     channelID: null,
                 },
@@ -29,7 +29,7 @@ describe('isUserInCall', () => {
 
     test('user not in call', () => {
         expect(isUserInCall({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions: {
                     channelID: {
                         sessionB: {
@@ -43,7 +43,7 @@ describe('isUserInCall', () => {
 
     test('user in call', () => {
         expect(isUserInCall({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions: {
                     channelID: {
                         sessionB: {
@@ -76,7 +76,7 @@ describe('CallButton', () => {
 
     test('should not render when calls are disabled', () => {
         const store = mockStore({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 enabled: false,
             },
             entities: {
@@ -105,8 +105,8 @@ describe('CallButton', () => {
             },
             plugins: {
                 plugins: {
-                    'com.mattermost.calls': {
-                        id: 'com.mattermost.calls',
+                    'com.2chats.calls': {
+                        id: 'com.2chats.calls',
                         version: '1.0.0',
                     },
                 },
@@ -124,7 +124,7 @@ describe('CallButton', () => {
 
     test('should render for admin even in test mode', () => {
         const store = mockStore({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 enabled: true,
                 config: {
                     DefaultEnabled: false,
@@ -158,15 +158,15 @@ describe('CallButton', () => {
             },
             plugins: {
                 plugins: {
-                    'com.mattermost.calls': {
-                        id: 'com.mattermost.calls',
+                    'com.2chats.calls': {
+                        id: 'com.2chats.calls',
                         version: '1.0.0',
                     },
                 },
                 components: {
                     CallButton: [{
                         id: 'CallButton',
-                        plugin_id: 'com.mattermost.calls',
+                        plugin_id: 'com.2chats.calls',
                         button: PluginComponent,
                     }],
                 },
@@ -189,7 +189,7 @@ describe('CallButton', () => {
 
     test('should render when calls are enabled and not in test mode', () => {
         const store = mockStore({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 enabled: true,
                 config: {
                     DefaultEnabled: true,
@@ -225,15 +225,15 @@ describe('CallButton', () => {
             },
             plugins: {
                 plugins: {
-                    'com.mattermost.calls': {
-                        id: 'com.mattermost.calls',
+                    'com.2chats.calls': {
+                        id: 'com.2chats.calls',
                         version: '1.0.0',
                     },
                 },
                 components: {
                     CallButton: [{
                         id: 'CallButton',
-                        plugin_id: 'com.mattermost.calls',
+                        plugin_id: 'com.2chats.calls',
                         button: PluginComponent,
                     }],
                 },
@@ -256,7 +256,7 @@ describe('CallButton', () => {
 
     test('should render when channel is explicitly enabled regardless of test mode', () => {
         const store = mockStore({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 enabled: true,
                 config: {
                     DefaultEnabled: false,
@@ -294,15 +294,15 @@ describe('CallButton', () => {
             },
             plugins: {
                 plugins: {
-                    'com.mattermost.calls': {
-                        id: 'com.mattermost.calls',
+                    'com.2chats.calls': {
+                        id: 'com.2chats.calls',
                         version: '1.0.0',
                     },
                 },
                 components: {
                     CallButton: [{
                         id: 'CallButton',
-                        plugin_id: 'com.mattermost.calls',
+                        plugin_id: 'com.2chats.calls',
                         button: PluginComponent,
                     }],
                 },
@@ -325,7 +325,7 @@ describe('CallButton', () => {
 
     test('should not render when channel is explicitly disabled', () => {
         const store = mockStore({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 enabled: true,
                 config: {
                     DefaultEnabled: true,
@@ -362,8 +362,8 @@ describe('CallButton', () => {
             },
             plugins: {
                 plugins: {
-                    'com.mattermost.calls': {
-                        id: 'com.mattermost.calls',
+                    'com.2chats.calls': {
+                        id: 'com.2chats.calls',
                         version: '1.0.0',
                     },
                 },
@@ -381,7 +381,7 @@ describe('CallButton', () => {
 
     test('should disable button when there is an ongoing call', () => {
         const store = mockStore({
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 enabled: true,
                 config: {
                     DefaultEnabled: true,
@@ -421,8 +421,8 @@ describe('CallButton', () => {
             },
             plugins: {
                 plugins: {
-                    'com.mattermost.calls': {
-                        id: 'com.mattermost.calls',
+                    'com.2chats.calls': {
+                        id: 'com.2chats.calls',
                         version: '1.0.0',
                     },
                 },

@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // *****************************************************************************
 // Data Retention
-// https://api.mattermost.com/#tag/data-retention
+// https://api.2chats.com/#tag/data-retention
 // *****************************************************************************
 
 /**

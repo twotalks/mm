@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {editRole} from 'mattermost-redux/actions/roles';
-import {updateUserRoles} from 'mattermost-redux/actions/users';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getRolesById} from 'mattermost-redux/selectors/entities/roles';
+import {editRole} from '2chats-redux/actions/roles';
+import {updateUserRoles} from '2chats-redux/actions/users';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {getRolesById} from '2chats-redux/selectors/entities/roles';
 
 import {setNavigationBlocked} from 'actions/admin_actions.jsx';
 

@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {Modal} from 'react-bootstrap';
 import {FormattedMessage} from 'react-intl';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import * as UserUtils from 'mattermost-redux/utils/user_utils';
+import * as UserUtils from '2chats-redux/utils/user_utils';
 
 import Constants from 'utils/constants';
 import {isKeyPressed} from 'utils/keyboard';

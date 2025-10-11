@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import memoize from 'memoize-one';
@@ -6,12 +6,12 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel, ChannelSearchOpts, ChannelWithTeamData} from '@mattermost/types/channels';
+import type {Channel, ChannelSearchOpts, ChannelWithTeamData} from '@2chats/types/channels';
 
-import {searchAccessControlPolicyChannels as searchChannels} from 'mattermost-redux/actions/access_control';
-import {searchChannelsInheritsPolicy, makeGetChannelsInAccessControlPolicy} from 'mattermost-redux/selectors/entities/access_control';
-import {filterChannelList} from 'mattermost-redux/selectors/entities/channels';
-import {filterChannelsMatchingTerm, channelListToMap} from 'mattermost-redux/utils/channel_utils';
+import {searchAccessControlPolicyChannels as searchChannels} from '2chats-redux/actions/access_control';
+import {searchChannelsInheritsPolicy, makeGetChannelsInAccessControlPolicy} from '2chats-redux/selectors/entities/access_control';
+import {filterChannelList} from '2chats-redux/selectors/entities/channels';
+import {filterChannelsMatchingTerm, channelListToMap} from '2chats-redux/utils/channel_utils';
 
 import {setChannelListSearch, setChannelListFilters} from 'actions/views/search';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,8 +6,8 @@ import React, {useCallback} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import ChevronDownIcon from '@mattermost/compass-icons/components/chevron-down';
-import type {SchedulingInfo} from '@mattermost/types/schedule_post';
+import ChevronDownIcon from '@2chats/compass-icons/components/chevron-down';
+import type {SchedulingInfo} from '@2chats/types/schedule_post';
 
 import {openModal} from 'actions/views/modals';
 

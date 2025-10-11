@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useMemo} from 'react';
 import {FormattedMessage, defineMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {getCurrentUserLocale} from 'mattermost-redux/selectors/entities/i18n';
-import {getPostHistoryLimitBannerPreferences} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser, isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {getCurrentUserLocale} from '2chats-redux/selectors/entities/i18n';
+import {getPostHistoryLimitBannerPreferences} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser, isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import AnnouncementBar from 'components/announcement_bar/default_announcement_bar';
 import useGetServerLimits from 'components/common/hooks/useGetServerLimits';

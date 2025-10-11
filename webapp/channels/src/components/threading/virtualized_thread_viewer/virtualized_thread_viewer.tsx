@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {PureComponent} from 'react';
 import type {RefObject} from 'react';
 import AutoSizer from 'react-virtualized-auto-sizer';
 
-import type {Post} from '@mattermost/types/posts';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Post} from '@2chats/types/posts';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Posts} from 'mattermost-redux/constants';
-import {getNewMessagesIndex, isDateLine, isStartOfNewMessages, isCreateComment} from 'mattermost-redux/utils/post_list';
+import {Posts} from '2chats-redux/constants';
+import {getNewMessagesIndex, isDateLine, isStartOfNewMessages, isCreateComment} from '2chats-redux/utils/post_list';
 
 import type {OnScrollArgs, OnItemsRenderedArgs} from 'components/dynamic_virtualized_list';
 import {DynamicVirtualizedList} from 'components/dynamic_virtualized_list';

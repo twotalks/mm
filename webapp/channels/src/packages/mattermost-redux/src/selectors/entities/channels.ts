@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import max from 'lodash/max';
@@ -12,45 +12,45 @@ import type {
     ChannelModeration,
     ChannelSearchOpts,
     ChannelStats,
-} from '@mattermost/types/channels';
-import type {GlobalState} from '@mattermost/types/store';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile, UsersState} from '@mattermost/types/users';
+} from '@2chats/types/channels';
+import type {GlobalState} from '@2chats/types/store';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile, UsersState} from '@2chats/types/users';
 import type {
     IDMappedObjects,
     RelationOneToManyUnique,
     RelationOneToOne,
-} from '@mattermost/types/utilities';
+} from '@2chats/types/utilities';
 
-import {General, Permissions, Preferences} from 'mattermost-redux/constants';
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getDataRetentionCustomPolicy} from 'mattermost-redux/selectors/entities/admin';
-import {getCategoryInTeamByType} from 'mattermost-redux/selectors/entities/channel_categories';
+import {General, Permissions, Preferences} from '2chats-redux/constants';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getDataRetentionCustomPolicy} from '2chats-redux/selectors/entities/admin';
+import {getCategoryInTeamByType} from '2chats-redux/selectors/entities/channel_categories';
 import {
     getCurrentChannelId as getCurrentChannelIdInternal,
     getCurrentUser,
     getMyChannelMemberships as getMyChannelMembershipsInternal,
     getMyCurrentChannelMembership as getMyCurrentChannelMembershipInternal,
     getUsers,
-} from 'mattermost-redux/selectors/entities/common';
+} from '2chats-redux/selectors/entities/common';
 import {
     getTeammateNameDisplaySetting,
     isCollapsedThreadsEnabled,
-} from 'mattermost-redux/selectors/entities/preferences';
+} from '2chats-redux/selectors/entities/preferences';
 import {
     haveIChannelPermission,
     haveICurrentChannelPermission,
     haveITeamPermission,
-} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId, getMyTeams} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId, getMyTeams} from '2chats-redux/selectors/entities/teams';
 import {
     getCurrentUserId,
     getStatusForUserId,
     getUser,
     getUserIdsInChannels,
     isCurrentUserSystemAdmin,
-} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/users';
 import {
     calculateUnreadCount,
     completeDirectChannelDisplayName,
@@ -64,13 +64,13 @@ import {
     isDirectChannel,
     newCompleteDirectChannelInfo,
     sortChannelsByDisplayName,
-} from 'mattermost-redux/utils/channel_utils';
-import {createIdsSelector} from 'mattermost-redux/utils/helpers';
+} from '2chats-redux/utils/channel_utils';
+import {createIdsSelector} from '2chats-redux/utils/helpers';
 
 import {isPostPriorityEnabled} from './posts';
 import {getThreadCounts, getThreadCountsIncludingDirect} from './threads';
 
-// Re-define these types to ensure that these are typed correctly when mattermost-redux is published
+// Re-define these types to ensure that these are typed correctly when 2chats-redux is published
 export const getCurrentChannelId: (state: GlobalState) => string = getCurrentChannelIdInternal;
 export const getMyChannelMemberships: (state: GlobalState) => RelationOneToOne<Channel, ChannelMembership> = getMyChannelMembershipsInternal;
 export const getMyCurrentChannelMembership: (state: GlobalState) => ChannelMembership | undefined = getMyCurrentChannelMembershipInternal;

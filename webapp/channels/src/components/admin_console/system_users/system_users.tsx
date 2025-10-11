@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {PaginationState, SortingState, VisibilityState, ColumnDef, CellContext, OnChangeFn} from '@tanstack/react-table';
@@ -8,9 +8,9 @@ import {useIntl, FormattedMessage, defineMessages} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';
 import {useHistory} from 'react-router-dom';
 
-import type {ServerError} from '@mattermost/types/errors';
-import {CursorPaginationDirection} from '@mattermost/types/reports';
-import type {ReportDuration, UserReport} from '@mattermost/types/reports';
+import type {ServerError} from '@2chats/types/errors';
+import {CursorPaginationDirection} from '@2chats/types/reports';
+import type {ReportDuration, UserReport} from '@2chats/types/reports';
 
 import {AdminConsoleListTable, ElapsedDurationCell, PAGE_SIZES, LoadingStates} from 'components/admin_console/list_table';
 import type {TableMeta} from 'components/admin_console/list_table';

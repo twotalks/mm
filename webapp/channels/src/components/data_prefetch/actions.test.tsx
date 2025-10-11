@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
 import {TestHelper} from 'utils/test_helper';
 

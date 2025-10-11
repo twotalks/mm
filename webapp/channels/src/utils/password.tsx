@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {IntlShape} from 'react-intl';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
-import type {PasswordConfig} from 'mattermost-redux/selectors/entities/general';
+import type {PasswordConfig} from '2chats-redux/selectors/entities/general';
 
 import Constants from 'utils/constants';
 

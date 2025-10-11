@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Group} from '@mattermost/types/groups';
-import {GroupSource, PluginGroupSourcePrefix} from '@mattermost/types/groups';
+import type {Group} from '@2chats/types/groups';
+import {GroupSource, PluginGroupSourcePrefix} from '@2chats/types/groups';
 
 import {getSuggestionsSplitBy, getSuggestionsSplitByMultiple} from './user_utils';
 

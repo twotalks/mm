@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {fireEvent, screen} from '@testing-library/react';
@@ -23,7 +23,7 @@ describe('components/TeamSettings/OpenInvite', () => {
         expect(title).toBeInTheDocument();
         const externalLink = screen.getByText('Learn More');
         expect(externalLink).toBeInTheDocument();
-        expect(externalLink).toHaveAttribute('href', 'https://mattermost.com/pl/default-ldap-group-constrained-team-channel.html?utm_source=mattermost&utm_medium=in-product&utm_content=open_invite&uid=&sid=&edition=team&server_version=');
+        expect(externalLink).toHaveAttribute('href', 'https://2chats.com/pl/default-ldap-group-constrained-team-channel.html?utm_source=2chats&utm_medium=in-product&utm_content=open_invite&uid=&sid=&edition=team&server_version=');
     });
 
     test('should render the checkbox when the team is not constrained and not checked', () => {

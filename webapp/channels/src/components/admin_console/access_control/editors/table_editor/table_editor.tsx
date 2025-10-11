@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useEffect, useCallback} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import type {AccessControlVisualAST} from '@mattermost/types/access_control';
-import type {UserPropertyField} from '@mattermost/types/properties';
+import type {AccessControlVisualAST} from '@2chats/types/access_control';
+import type {UserPropertyField} from '@2chats/types/properties';
 
-import {searchUsersForExpression} from 'mattermost-redux/actions/access_control';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {searchUsersForExpression} from '2chats-redux/actions/access_control';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import AttributeSelectorMenu from './attribute_selector_menu';
 import OperatorSelectorMenu from './operator_selector_menu';

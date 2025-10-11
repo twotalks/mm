@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useMemo} from 'react';
 import {useSelector} from 'react-redux';
 
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import type {GlobalState} from 'types/store';
 
@@ -28,7 +28,7 @@ export function useExternalLink(href: string, location: string = '', overwriteQu
     const isCloud = useSelector((state: GlobalState) => getLicense(state)?.Cloud === 'true');
 
     return useMemo(() => {
-        if (!href?.includes('mattermost.com') || href?.startsWith('mailto:')) {
+        if (!href?.includes('2chats.com') || href?.startsWith('mailto:')) {
             return [href, {}];
         }
 
@@ -52,7 +52,7 @@ export function useExternalLink(href: string, location: string = '', overwriteQu
         const existingURLSearchParams = parsedUrl.searchParams;
         const existingQueryParamsObj = Object.fromEntries(existingURLSearchParams.entries());
         const queryParams = {
-            utm_source: 'mattermost',
+            utm_source: '2chats',
             utm_medium: utmMedium,
             utm_content: location,
             uid: userId,

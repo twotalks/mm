@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {General} from 'mattermost-redux/constants';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {General} from '2chats-redux/constants';
 
 import {fireEvent, renderWithContext, screen} from 'tests/react_testing_utils';
 import {Preferences} from 'utils/constants';
@@ -22,7 +22,7 @@ jest.mock('react-redux', () => ({
     useDispatch: jest.fn().mockReturnValue(() => {}),
 }));
 
-jest.mock('mattermost-redux/actions/preferences', () => ({
+jest.mock('2chats-redux/actions/preferences', () => ({
     savePreferences: jest.fn(),
 }));
 
@@ -40,7 +40,7 @@ const mockUseGetServerLimits = require('components/common/hooks/useGetServerLimi
 const mockUseOpenPricingModal = require('components/common/hooks/useOpenPricingModal').default;
 const mockSavePreferences = savePreferences as jest.MockedFunction<typeof savePreferences>;
 
-const email = 'test@mattermost.com';
+const email = 'test@2chats.com';
 const licenseId = generateId();
 const currentUserId = 'current_user';
 const postHistoryLimit = 10000;

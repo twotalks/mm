@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {Modal} from 'react-bootstrap';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import {InformationOutlineIcon} from '@mattermost/compass-icons/components';
+import {InformationOutlineIcon} from '@2chats/compass-icons/components';
 
 import ExternalLink from 'components/external_link';
 
@@ -53,7 +53,7 @@ export default function SaveConfirmationModal({onExited, onConfirm, title, subti
                                         customerportal: (msg) => (
                                             <ExternalLink
                                                 location='save_confirmation_modal'
-                                                href='https://customers.mattermost.com/console/ip_filtering'
+                                                href='https://customers.2chats.com/console/ip_filtering'
                                             >
                                                 {msg}
                                             </ExternalLink>),

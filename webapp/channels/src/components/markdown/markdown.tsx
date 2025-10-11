@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {PostImage, PostType} from '@mattermost/types/posts';
+import type {PostImage, PostType} from '@2chats/types/posts';
 
-import type {HighlightWithoutNotificationKey} from 'mattermost-redux/selectors/entities/users';
+import type {HighlightWithoutNotificationKey} from '2chats-redux/selectors/entities/users';
 
 import PostEditedIndicator from 'components/post_view/post_edited_indicator';
 

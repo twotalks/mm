@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {Client4} from 'mattermost-redux/client';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {get} from 'mattermost-redux/selectors/entities/preferences';
-import {getUser, getStatusForUserId} from 'mattermost-redux/selectors/entities/users';
-import {ensureString} from 'mattermost-redux/utils/post_utils';
+import {Client4} from '2chats-redux/client';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {get} from '2chats-redux/selectors/entities/preferences';
+import {getUser, getStatusForUserId} from '2chats-redux/selectors/entities/users';
+import {ensureString} from '2chats-redux/utils/post_utils';
 
 import {Preferences} from 'utils/constants';
 

@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Post, PostOrderBlock} from '@mattermost/types/posts';
+import type {Post, PostOrderBlock} from '@2chats/types/posts';
 
 import {
     ChannelTypes,
@@ -9,10 +9,10 @@ import {
     ThreadTypes,
     CloudTypes,
     LimitsTypes,
-} from 'mattermost-redux/action_types';
-import {Posts} from 'mattermost-redux/constants';
-import * as reducers from 'mattermost-redux/reducers/entities/posts';
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
+} from '2chats-redux/action_types';
+import {Posts} from '2chats-redux/constants';
+import * as reducers from '2chats-redux/reducers/entities/posts';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
 
 import {TestHelper} from 'utils/test_helper';
 

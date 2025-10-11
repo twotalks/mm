@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {MessageDescriptor} from 'react-intl';
 import {defineMessage} from 'react-intl';
 import {connect} from 'react-redux';
 
-import type {PluginRedux, PluginSetting, PluginSettingSection} from '@mattermost/types/plugins';
-import type {GlobalState} from '@mattermost/types/store';
+import type {PluginRedux, PluginSetting, PluginSettingSection} from '@2chats/types/plugins';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {appsFeatureFlagEnabled} from 'mattermost-redux/selectors/entities/apps';
-import {isCurrentLicenseCloud} from 'mattermost-redux/selectors/entities/cloud';
-import {getRoles} from 'mattermost-redux/selectors/entities/roles';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {appsFeatureFlagEnabled} from '2chats-redux/selectors/entities/apps';
+import {isCurrentLicenseCloud} from '2chats-redux/selectors/entities/cloud';
+import {getRoles} from '2chats-redux/selectors/entities/roles';
 
 import {getAdminConsoleCustomComponents, getAdminConsoleCustomSections} from 'selectors/admin_console';
 

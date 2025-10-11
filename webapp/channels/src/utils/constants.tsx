@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
@@ -9,12 +9,12 @@ import githubCSS from 'highlight.js/styles/github.css';
 import monokaiCSS from 'highlight.js/styles/monokai.css';
 import {defineMessage, defineMessages} from 'react-intl';
 
-import {CustomStatusDuration} from '@mattermost/types/users';
+import {CustomStatusDuration} from '@2chats/types/users';
 
-import {Preferences as ReduxPreferences} from 'mattermost-redux/constants';
-import Permissions from 'mattermost-redux/constants/permissions';
-import keyMirror from 'mattermost-redux/utils/key_mirror';
-import * as PostListUtils from 'mattermost-redux/utils/post_list';
+import {Preferences as ReduxPreferences} from '2chats-redux/constants';
+import Permissions from '2chats-redux/constants/permissions';
+import keyMirror from '2chats-redux/utils/key_mirror';
+import * as PostListUtils from '2chats-redux/utils/post_list';
 
 import audioIcon from 'images/icons/audio.svg';
 import codeIcon from 'images/icons/code.svg';
@@ -182,10 +182,10 @@ export const suitePluginIds = {
     playbooks: 'playbooks',
     focalboard: 'focalboard',
 
-    apps: 'com.mattermost.apps',
-    calls: 'com.mattermost.calls',
-    nps: 'com.mattermost.nps',
-    channelExport: 'com.mattermost.plugin-channel-export',
+    apps: 'com.2chats.apps',
+    calls: 'com.2chats.calls',
+    nps: 'com.2chats.nps',
+    channelExport: 'com.2chats.plugin-channel-export',
 };
 
 export const ActionTypes = keyMirror({
@@ -535,19 +535,19 @@ export const SelfHostedProducts = {
     ENTERPRISE: 'enterprise',
 };
 
-export const MattermostFeatures = {
-    GUEST_ACCOUNTS: 'mattermost.feature.guest_accounts',
-    CUSTOM_USER_GROUPS: 'mattermost.feature.custom_user_groups',
-    CREATE_MULTIPLE_TEAMS: 'mattermost.feature.create_multiple_teams',
-    START_CALL: 'mattermost.feature.start_call',
-    PLAYBOOKS_RETRO: 'mattermost.feature.playbooks_retro',
-    UNLIMITED_MESSAGES: 'mattermost.feature.unlimited_messages',
-    UNLIMITED_FILE_STORAGE: 'mattermost.feature.unlimited_file_storage',
-    ALL_PROFESSIONAL_FEATURES: 'mattermost.feature.all_professional',
-    ALL_ENTERPRISE_FEATURES: 'mattermost.feature.all_enterprise',
-    UPGRADE_DOWNGRADED_WORKSPACE: 'mattermost.feature.upgrade_downgraded_workspace',
-    PLUGIN_FEATURE: 'mattermost.feature.plugin',
-    HIGHLIGHT_WITHOUT_NOTIFICATION: 'mattermost.feature.highlight_without_notification',
+export const 2CHATSFeatures = {
+    GUEST_ACCOUNTS: '2chats.feature.guest_accounts',
+    CUSTOM_USER_GROUPS: '2chats.feature.custom_user_groups',
+    CREATE_MULTIPLE_TEAMS: '2chats.feature.create_multiple_teams',
+    START_CALL: '2chats.feature.start_call',
+    PLAYBOOKS_RETRO: '2chats.feature.playbooks_retro',
+    UNLIMITED_MESSAGES: '2chats.feature.unlimited_messages',
+    UNLIMITED_FILE_STORAGE: '2chats.feature.unlimited_file_storage',
+    ALL_PROFESSIONAL_FEATURES: '2chats.feature.all_professional',
+    ALL_ENTERPRISE_FEATURES: '2chats.feature.all_enterprise',
+    UPGRADE_DOWNGRADED_WORKSPACE: '2chats.feature.upgrade_downgraded_workspace',
+    PLUGIN_FEATURE: '2chats.feature.plugin',
+    HIGHLIGHT_WITHOUT_NOTIFICATION: '2chats.feature.highlight_without_notification',
 };
 
 export enum LicenseSkus {
@@ -681,9 +681,9 @@ export const SocketEvents = {
     USER_ACTIVATION_STATUS_CHANGED: 'user_activation_status_change',
     CLOUD_PAYMENT_STATUS_UPDATED: 'cloud_payment_status_updated',
     CLOUD_SUBSCRIPTION_CHANGED: 'cloud_subscription_changed',
-    APPS_FRAMEWORK_REFRESH_BINDINGS: 'custom_com.mattermost.apps_refresh_bindings',
-    APPS_FRAMEWORK_PLUGIN_ENABLED: 'custom_com.mattermost.apps_plugin_enabled',
-    APPS_FRAMEWORK_PLUGIN_DISABLED: 'custom_com.mattermost.apps_plugin_disabled',
+    APPS_FRAMEWORK_REFRESH_BINDINGS: 'custom_com.2chats.apps_refresh_bindings',
+    APPS_FRAMEWORK_PLUGIN_ENABLED: 'custom_com.2chats.apps_plugin_enabled',
+    APPS_FRAMEWORK_PLUGIN_DISABLED: 'custom_com.2chats.apps_plugin_disabled',
     FIRST_ADMIN_VISIT_MARKETPLACE_STATUS_RECEIVED: 'first_admin_visit_marketplace_status_received',
     THREAD_UPDATED: 'thread_updated',
     THREAD_FOLLOW_CHANGED: 'thread_follow_changed',
@@ -890,7 +890,7 @@ export const StoragePrefixes = {
 };
 
 export const LandingPreferenceTypes = {
-    MATTERMOSTAPP: 'mattermostapp',
+    MATTERMOSTAPP: '2chatsapp',
     BROWSER: 'browser',
 };
 
@@ -977,7 +977,7 @@ defineMessages({
     },
     socketError: {
         id: 'channel_loader.socketError',
-        defaultMessage: 'Please check connection, Mattermost unreachable. If issue persists, ask administrator to [check WebSocket port](!https://docs.mattermost.com/install/troubleshooting.html#please-check-connection-mattermost-unreachable-if-issue-persists-ask-administrator-to-check-websocket-port).',
+        defaultMessage: 'Please check connection, 2CHATS unreachable. If issue persists, ask administrator to [check WebSocket port](!https://docs.2chats.com/install/troubleshooting.html#please-check-connection-2chats-unreachable-if-issue-persists-ask-administrator-to-check-websocket-port).',
     },
     trialLicenseExpiring: {
         id: 'announcement_bar.error.trial_license_expiring',
@@ -1003,7 +1003,7 @@ export const FileTypes = {
     PATCH: 'patch',
     SVG: 'svg',
     OTHER: 'other',
-    LICENSE_EXTENSION: '.mattermost-license',
+    LICENSE_EXTENSION: '.2chats-license',
 };
 
 export const NotificationLevels = {
@@ -1091,96 +1091,96 @@ export const DraggingStateTypes = {
 };
 
 export const AboutLinks = {
-    TERMS_OF_SERVICE: 'https://mattermost.com/pl/terms-of-use/',
-    PRIVACY_POLICY: 'https://mattermost.com/pl/privacy-policy/',
+    TERMS_OF_SERVICE: 'https://2chats.com/pl/terms-of-use/',
+    PRIVACY_POLICY: 'https://2chats.com/pl/privacy-policy/',
 };
 
 export const CloudLinks = {
-    BILLING_DOCS: 'https://docs.mattermost.com/pl/cloud-billing',
-    PRICING: 'https://mattermost.com/pl/pricing/',
-    PRORATED_PAYMENT: 'https://mattermost.com/pl/mattermost-cloud-prorate-documentation',
-    DEPLOYMENT_OPTIONS: 'https://mattermost.com/deploy/',
-    DOWNLOAD_UPDATE: 'https://mattermost.com/deploy/',
-    CLOUD_SIGNUP_PAGE: 'https://mattermost.com/sign-up/',
-    SELF_HOSTED_SIGNUP: 'https://customers.mattermost.com/signup',
-    DELINQUENCY_DOCS: 'https://docs.mattermost.com/about/cloud-subscriptions.html#failed-or-late-payments',
-    SELF_HOSTED_PRICING: 'https://mattermost.com/pl/pricing/#self-hosted',
+    BILLING_DOCS: 'https://docs.2chats.com/pl/cloud-billing',
+    PRICING: 'https://2chats.com/pl/pricing/',
+    PRORATED_PAYMENT: 'https://2chats.com/pl/2chats-cloud-prorate-documentation',
+    DEPLOYMENT_OPTIONS: 'https://2chats.com/deploy/',
+    DOWNLOAD_UPDATE: 'https://2chats.com/deploy/',
+    CLOUD_SIGNUP_PAGE: 'https://2chats.com/sign-up/',
+    SELF_HOSTED_SIGNUP: 'https://customers.2chats.com/signup',
+    DELINQUENCY_DOCS: 'https://docs.2chats.com/about/cloud-subscriptions.html#failed-or-late-payments',
+    SELF_HOSTED_PRICING: 'https://2chats.com/pl/pricing/#self-hosted',
 };
 
 export const HostedCustomerLinks = {
-    BILLING_DOCS: 'https://mattermost.com/pl/how-self-hosted-billing-works',
-    SELF_HOSTED_BILLING: 'https://mattermost.com/pl/self-hosted-billing',
-    TERMS_AND_CONDITIONS: 'https://mattermost.com/enterprise-edition-terms/',
-    SECURITY_UPDATES: 'https://mattermost.com/security-updates/',
-    DOWNLOAD: 'https://mattermost.com/download',
-    NEWSLETTER_UNSUBSCRIBE_LINK: 'https://forms.mattermost.com/UnsubscribePage.html',
+    BILLING_DOCS: 'https://2chats.com/pl/how-self-hosted-billing-works',
+    SELF_HOSTED_BILLING: 'https://2chats.com/pl/self-hosted-billing',
+    TERMS_AND_CONDITIONS: 'https://2chats.com/enterprise-edition-terms/',
+    SECURITY_UPDATES: 'https://2chats.com/security-updates/',
+    DOWNLOAD: 'https://2chats.com/download',
+    NEWSLETTER_UNSUBSCRIBE_LINK: 'https://forms.2chats.com/UnsubscribePage.html',
     PRIVACY: AboutLinks.PRIVACY_POLICY,
 };
 
 export const DocLinks = {
-    ABOUT_TEAMS: 'https://docs.mattermost.com/welcome/about-teams.html#team-url',
-    ADVANCED_LOGGING: 'https://mattermost.com/pl/advanced-logging',
-    CONFIGURE_DOCUMENT_CONTENT_SEARCH: 'https://mattermost.com/pl/configure-document-content-search',
-    CONFIGURE_AD_LDAP_QUERY_TIMEOUT: 'https://mattermost.com/pl/configure-ad-ldap-query-timeout',
-    CONFIGURE_OVERRIDE_SAML_BIND_DATA_WITH_LDAP: 'https://mattermost.com/pl/configure-override-saml-bind-data-with-ldap',
-    COMPILANCE_EXPORT: 'https://mattermost.com/pl/compliance-export',
-    COMPILANCE_MONITORING: 'https://mattermost.com/pl/compliance-monitoring',
-    DATA_RETENTION_POLICY: 'https://mattermost.com/pl/data-retention-policy',
-    DEFAULT_LDAP_GROUP_SYNC: 'https://mattermost.com/pl/default-ldap-group-sync',
-    DESKTOP_MANAGED_RESOURCES: 'https://mattermost.com/pl/desktop-managed-resources',
-    ELASTICSEARCH: 'https://mattermost.com/pl/setup-elasticsearch',
-    ENABLE_HARDENED_MODE: 'https://mattermost.com/pl/enable-hardened-mode',
-    FORMAT_MESSAGES: 'https://mattermost.com/pl/format-messages',
-    FILE_STORAGE: 'https://mattermost.com/pl/configure-file-storage',
-    GUEST_ACCOUNTS: 'https://docs.mattermost.com/onboard/guest-accounts.html',
-    HIGH_AVAILABILITY_CLUSTER: 'https://mattermost.com/pl/high-availability-cluster',
-    IN_PRODUCT_NOTICES: 'https://mattermost.com/pl/in-product-notices',
-    MULTI_FACTOR_AUTH: 'https://mattermost.com/pl/multi-factor-authentication',
-    ONBOARD_ADVANCED_PERMISSIONS: 'https://mattermost.com/pl/advanced-permissions',
-    ONBOARD_LDAP: 'https://mattermost.com/pl/setup-ldap',
+    ABOUT_TEAMS: 'https://docs.2chats.com/welcome/about-teams.html#team-url',
+    ADVANCED_LOGGING: 'https://2chats.com/pl/advanced-logging',
+    CONFIGURE_DOCUMENT_CONTENT_SEARCH: 'https://2chats.com/pl/configure-document-content-search',
+    CONFIGURE_AD_LDAP_QUERY_TIMEOUT: 'https://2chats.com/pl/configure-ad-ldap-query-timeout',
+    CONFIGURE_OVERRIDE_SAML_BIND_DATA_WITH_LDAP: 'https://2chats.com/pl/configure-override-saml-bind-data-with-ldap',
+    COMPILANCE_EXPORT: 'https://2chats.com/pl/compliance-export',
+    COMPILANCE_MONITORING: 'https://2chats.com/pl/compliance-monitoring',
+    DATA_RETENTION_POLICY: 'https://2chats.com/pl/data-retention-policy',
+    DEFAULT_LDAP_GROUP_SYNC: 'https://2chats.com/pl/default-ldap-group-sync',
+    DESKTOP_MANAGED_RESOURCES: 'https://2chats.com/pl/desktop-managed-resources',
+    ELASTICSEARCH: 'https://2chats.com/pl/setup-elasticsearch',
+    ENABLE_HARDENED_MODE: 'https://2chats.com/pl/enable-hardened-mode',
+    FORMAT_MESSAGES: 'https://2chats.com/pl/format-messages',
+    FILE_STORAGE: 'https://2chats.com/pl/configure-file-storage',
+    GUEST_ACCOUNTS: 'https://docs.2chats.com/onboard/guest-accounts.html',
+    HIGH_AVAILABILITY_CLUSTER: 'https://2chats.com/pl/high-availability-cluster',
+    IN_PRODUCT_NOTICES: 'https://2chats.com/pl/in-product-notices',
+    MULTI_FACTOR_AUTH: 'https://2chats.com/pl/multi-factor-authentication',
+    ONBOARD_ADVANCED_PERMISSIONS: 'https://2chats.com/pl/advanced-permissions',
+    ONBOARD_LDAP: 'https://2chats.com/pl/setup-ldap',
     SELF_HOSTED_BILLING: HostedCustomerLinks.SELF_HOSTED_BILLING,
-    SESSION_LENGTHS: 'https://mattermost.com/pl/configure-session-lengths',
-    SETUP_IMAGE_PROXY: 'https://mattermost.com/pl/setup-image-proxy',
-    SETUP_LDAP: 'https://mattermost.com/pl/setup-ldap',
-    SETUP_PERFORMANCE_MONITORING: 'https://mattermost.com/pl/setup-performance-monitoring',
-    SETUP_PUSH_NOTIFICATIONS: 'https://mattermost.com/pl/setup-push-notifications',
-    SETUP_SAML: 'https://docs.mattermost.com/pl/setup-saml',
-    SHARE_LINKS_TO_MESSAGES: 'https://mattermost.com/pl/share-links-to-messages',
-    SITE_URL: 'https://mattermost.com/pl/configure-site-url',
-    SSL_CERTIFICATE: 'https://mattermost.com/pl/setup-ssl-client-certificate',
-    TRUE_UP_REVIEW: 'https://mattermost.com/pl/true-up-documentation',
-    TRUSTED_CONNECTION: 'https://mattermost.com/pl/default-allow-untrusted-internal-connections',
-    UPGRADE_SERVER: 'https://mattermost.com/pl/upgrade-mattermost',
+    SESSION_LENGTHS: 'https://2chats.com/pl/configure-session-lengths',
+    SETUP_IMAGE_PROXY: 'https://2chats.com/pl/setup-image-proxy',
+    SETUP_LDAP: 'https://2chats.com/pl/setup-ldap',
+    SETUP_PERFORMANCE_MONITORING: 'https://2chats.com/pl/setup-performance-monitoring',
+    SETUP_PUSH_NOTIFICATIONS: 'https://2chats.com/pl/setup-push-notifications',
+    SETUP_SAML: 'https://docs.2chats.com/pl/setup-saml',
+    SHARE_LINKS_TO_MESSAGES: 'https://2chats.com/pl/share-links-to-messages',
+    SITE_URL: 'https://2chats.com/pl/configure-site-url',
+    SSL_CERTIFICATE: 'https://2chats.com/pl/setup-ssl-client-certificate',
+    TRUE_UP_REVIEW: 'https://2chats.com/pl/true-up-documentation',
+    TRUSTED_CONNECTION: 'https://2chats.com/pl/default-allow-untrusted-internal-connections',
+    UPGRADE_SERVER: 'https://2chats.com/pl/upgrade-2chats',
 };
 
 export const DeveloperLinks = {
-    CUSTOM_SLASH_COMMANDS: 'https://mattermost.com/pl/custom-slash-commands',
-    ENABLE_OAUTH2: 'https://mattermost.com/pl/enable-oauth',
-    INCOMING_WEBHOOKS: 'https://mattermost.com/pl/incoming-webhooks',
-    OUTGOING_WEBHOOKS: 'https://mattermost.com/pl/outgoing-webhooks',
-    INTERACTIVE_MESSAGES: 'https://mattermost.com/pl/interactive-messages',
-    INTERACTIVE_DIALOGS: 'https://mattermost.com/pl/interactive-dialogs',
-    PERSONAL_ACCESS_TOKENS: 'https://mattermost.com/pl/personal-access-tokens',
-    PLUGIN_SIGNING: 'https://mattermost.com/pl/sign-plugins',
-    PLUGINS: 'https://mattermost.com/pl/plugins',
-    SETUP_CUSTOM_SLASH_COMMANDS: 'https://mattermost.com/pl/setup-custom-slash-commands',
-    SETUP_INCOMING_WEBHOOKS: 'https://mattermost.com/pl/setup-incoming-webhooks',
-    SETUP_OAUTH2: 'https://mattermost.com/pl/setup-oauth-2.0',
-    SETUP_OUTGOING_WEBHOOKS: 'https://mattermost.com/pl/setup-outgoing-webhooks',
+    CUSTOM_SLASH_COMMANDS: 'https://2chats.com/pl/custom-slash-commands',
+    ENABLE_OAUTH2: 'https://2chats.com/pl/enable-oauth',
+    INCOMING_WEBHOOKS: 'https://2chats.com/pl/incoming-webhooks',
+    OUTGOING_WEBHOOKS: 'https://2chats.com/pl/outgoing-webhooks',
+    INTERACTIVE_MESSAGES: 'https://2chats.com/pl/interactive-messages',
+    INTERACTIVE_DIALOGS: 'https://2chats.com/pl/interactive-dialogs',
+    PERSONAL_ACCESS_TOKENS: 'https://2chats.com/pl/personal-access-tokens',
+    PLUGIN_SIGNING: 'https://2chats.com/pl/sign-plugins',
+    PLUGINS: 'https://2chats.com/pl/plugins',
+    SETUP_CUSTOM_SLASH_COMMANDS: 'https://2chats.com/pl/setup-custom-slash-commands',
+    SETUP_INCOMING_WEBHOOKS: 'https://2chats.com/pl/setup-incoming-webhooks',
+    SETUP_OAUTH2: 'https://2chats.com/pl/setup-oauth-2.0',
+    SETUP_OUTGOING_WEBHOOKS: 'https://2chats.com/pl/setup-outgoing-webhooks',
 };
 
 export const LicenseLinks = {
-    CONTACT_SALES: 'https://mattermost.com/contact-sales/',
-    ENTRY_LIMITS_INFO: 'https://mattermost.com/pl/mattermost-entry-limits',
-    TRIAL_INFO_LINK: 'https://mattermost.com/trial',
-    EMBARGOED_COUNTRIES: 'https://mattermost.com/pl/limitations-for-embargoed-countries',
-    SOFTWARE_SERVICES_LICENSE_AGREEMENT: 'https://mattermost.com/pl/software-and-services-license-agreement',
+    CONTACT_SALES: 'https://2chats.com/contact-sales/',
+    ENTRY_LIMITS_INFO: 'https://2chats.com/pl/2chats-entry-limits',
+    TRIAL_INFO_LINK: 'https://2chats.com/trial',
+    EMBARGOED_COUNTRIES: 'https://2chats.com/pl/limitations-for-embargoed-countries',
+    SOFTWARE_SERVICES_LICENSE_AGREEMENT: 'https://2chats.com/pl/software-and-services-license-agreement',
     SOFTWARE_SERVICES_LICENSE_AGREEMENT_TEXT: 'Software Services and License Agreement',
-    UNSUPPORTED: 'https://mattermost.com/pricing/',
-    UNSUPPORTED_UPGRADE_LINK: 'https://docs.mattermost.com/administration-guide/upgrade/enterprise-install-upgrade.html#upgrading-to-enterprise-edition-from-mattermost-team-edition',
+    UNSUPPORTED: 'https://2chats.com/pricing/',
+    UNSUPPORTED_UPGRADE_LINK: 'https://docs.2chats.com/administration-guide/upgrade/enterprise-install-upgrade.html#upgrading-to-enterprise-edition-from-2chats-team-edition',
 };
 
-export const MattermostLink = 'https://mattermost.com/';
+export const 2CHATSLink = 'https://2chats.com/';
 
 export const BillingSchemes = {
     FLAT_FEE: 'flat_fee',
@@ -1533,10 +1533,10 @@ export const Constants = {
         POST: 5,
     },
 
-    // This is the same limit set https://github.com/mattermost/mattermost-server/blob/master/model/config.go#L105
+    // This is the same limit set https://github.com/2chats/2chats-server/blob/master/model/config.go#L105
     MAXIMUM_LOGIN_ATTEMPTS_DEFAULT: 10,
 
-    // This is the same limit set https://github.com/mattermost/mattermost-server/blob/master/api4/team.go#L23
+    // This is the same limit set https://github.com/2chats/2chats-server/blob/master/api4/team.go#L23
     MAX_ADD_MEMBERS_BATCH: 256,
 
     SPECIAL_MENTIONS: ['all', 'channel', 'here'],
@@ -2065,9 +2065,9 @@ export const Constants = {
     EMOJI_PATH: '/static/emoji',
     RECENT_EMOJI_KEY: 'recentEmojis',
     DEFAULT_WEBHOOK_LOGO: logoWebhook,
-    MHPNS_US: 'https://push.mattermost.com',
-    MHPNS_DE: 'https://hpns-de.mattermost.com',
-    MTPNS: 'https://push-test.mattermost.com',
+    MHPNS_US: 'https://push.2chats.com',
+    MHPNS_DE: 'https://hpns-de.2chats.com',
+    MTPNS: 'https://push-test.2chats.com',
     MAX_PREV_MSGS: 100,
     POST_COLLAPSE_TIMEOUT: 1000 * 60 * 5, // five minutes
     SAVE_DRAFT_TIMEOUT: 500,

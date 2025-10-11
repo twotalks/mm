@@ -1,27 +1,27 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
-import {CategorySorting} from '@mattermost/types/channel_categories';
-import type {Channel} from '@mattermost/types/channels';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
+import {CategorySorting} from '@2chats/types/channel_categories';
+import type {Channel} from '@2chats/types/channels';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
+import {createSelector} from '2chats-redux/selectors/create_selector';
 import {
     makeGetCategoriesForTeam,
     makeGetChannelsByCategory,
     makeGetChannelIdsForCategory,
-} from 'mattermost-redux/selectors/entities/channel_categories';
+} from '2chats-redux/selectors/entities/channel_categories';
 import {
     getAllChannels,
     getCurrentChannelId,
     getMyChannelMemberships,
     getUnreadChannelIds,
     sortUnreadChannels,
-} from 'mattermost-redux/selectors/entities/channels';
-import {shouldShowUnreadsCategory, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {memoizeResult} from 'mattermost-redux/utils/helpers';
+} from '2chats-redux/selectors/entities/channels';
+import {shouldShowUnreadsCategory, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {memoizeResult} from '2chats-redux/utils/helpers';
 
 import type {DraggingState, GlobalState} from 'types/store';
 

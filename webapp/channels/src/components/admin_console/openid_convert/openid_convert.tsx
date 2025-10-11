@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useState} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {AdminConfig} from '@mattermost/types/config';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {AdminConfig} from '@2chats/types/config';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import type {BaseProps} from 'components/admin_console/old_admin_settings';
 import ExternalLink from 'components/external_link';
@@ -95,7 +95,7 @@ const OpenIdConvert = ({
                     <ExternalLink
                         className='btn-secondary'
                         location='openid_convert'
-                        href='https://www.mattermost.com/default-openid-docs'
+                        href='https://www.2chats.com/default-openid-docs'
                         data-testid='openIdLearnMore'
                     >
                         <FormattedMessage

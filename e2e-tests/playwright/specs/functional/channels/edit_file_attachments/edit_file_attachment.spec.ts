@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {Page} from '@playwright/test';
 
-import {expect, test} from '@mattermost/playwright-lib';
+import {expect, test} from '@2chats/playwright-lib';
 
 test('MM-T5654_1 should be able to add attachments while editing a post', async ({pw}) => {
     const originalMessage = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit';
@@ -80,7 +80,7 @@ test('MM-T5654_2 should be able to add attachments while editing a threaded post
     await channelsPage.postDotMenu.editMenuItem.click();
     await channelsPage.sidebarRight.postEdit.toBeVisible();
     await channelsPage.sidebarRight.postEdit.writeMessage('Edited reply message with files');
-    await channelsPage.sidebarRight.postEdit.addFiles(['sample_text_file.txt', 'mattermost.png']);
+    await channelsPage.sidebarRight.postEdit.addFiles(['sample_text_file.txt', '2chats.png']);
     await pw.wait(pw.duration.half_sec);
     await channelsPage.sidebarRight.postEdit.sendMessage();
     await pw.wait(pw.duration.half_sec);
@@ -88,7 +88,7 @@ test('MM-T5654_2 should be able to add attachments while editing a threaded post
     await updatedReplyPost.toBeVisible();
     await updatedReplyPost.toContainText('Edited reply message with files');
     await updatedReplyPost.toContainText('sample_text_file.txt');
-    await updatedReplyPost.toContainText('mattermost.png');
+    await updatedReplyPost.toContainText('2chats.png');
 
     // now we'll remove the files
     await updatedReplyPost.hover();
@@ -100,7 +100,7 @@ test('MM-T5654_2 should be able to add attachments while editing a threaded post
     await channelsPage.sidebarRight.postEdit.toBeVisible();
     await channelsPage.sidebarRight.postEdit.removeFile('sample_text_file.txt');
     await pw.wait(pw.duration.half_sec);
-    await channelsPage.sidebarRight.postEdit.removeFile('mattermost.png');
+    await channelsPage.sidebarRight.postEdit.removeFile('2chats.png');
     await pw.wait(pw.duration.half_sec);
     await channelsPage.sidebarRight.postEdit.sendMessage();
 
@@ -108,7 +108,7 @@ test('MM-T5654_2 should be able to add attachments while editing a threaded post
     await updatedReplyPost.toBeVisible();
     await updatedReplyPost.toContainText('Edited reply message with files');
     expect(updatedReplyPost).not.toContain('sample_text_file.txt');
-    expect(updatedReplyPost).not.toContain('mattermost.png');
+    expect(updatedReplyPost).not.toContain('2chats.png');
 });
 
 test('MM-T5654_3 should be able to edit post message originally containing files', async ({pw}) => {
@@ -173,14 +173,14 @@ test('MM-T5654_4 should be able to add files when editing a post', async ({pw}) 
     await channelsPage.postDotMenu.toBeVisible();
     await channelsPage.postDotMenu.editMenuItem.click();
     await channelsPage.centerView.postEdit.toBeVisible();
-    await channelsPage.centerView.postEdit.addFiles(['mattermost.png', 'archive.zip']);
+    await channelsPage.centerView.postEdit.addFiles(['2chats.png', 'archive.zip']);
     await channelsPage.centerView.postEdit.sendMessage();
 
     const secondUpdatedPost = await channelsPage.getLastPost();
     await secondUpdatedPost.toBeVisible();
     await secondUpdatedPost.toContainText('Edited message');
     await secondUpdatedPost.toContainText('sample_text_file.txt');
-    await secondUpdatedPost.toContainText('mattermost.png');
+    await secondUpdatedPost.toContainText('2chats.png');
     await secondUpdatedPost.toContainText('archive.zip');
 });
 
@@ -192,13 +192,13 @@ test('MM-5654_5 should be able to remove attachments while editing a post', asyn
 
     await channelsPage.goto();
     await channelsPage.toBeVisible();
-    await channelsPage.postMessage(originalMessage, ['sample_text_file.txt', 'mattermost.png', 'archive.zip']);
+    await channelsPage.postMessage(originalMessage, ['sample_text_file.txt', '2chats.png', 'archive.zip']);
 
     const post = await channelsPage.getLastPost();
     await post.toBeVisible();
     await post.toContainText(originalMessage);
     await post.toContainText('sample_text_file.txt');
-    await post.toContainText('mattermost.png');
+    await post.toContainText('2chats.png');
     await post.toContainText('archive.zip');
 
     await post.hover();
@@ -215,7 +215,7 @@ test('MM-5654_5 should be able to remove attachments while editing a post', asyn
     const updatedPost = await channelsPage.getLastPost();
     await updatedPost.toBeVisible();
     await updatedPost.toContainText(originalMessage);
-    await updatedPost.toContainText('mattermost.png');
+    await updatedPost.toContainText('2chats.png');
     await updatedPost.toContainText('archive.zip');
     expect(updatedPost).not.toContain('archive.zip');
 });
@@ -262,13 +262,13 @@ test('MM-T5655_2 should be able to remove all files when editing a post', async 
 
     await channelsPage.goto();
     await channelsPage.toBeVisible();
-    await channelsPage.postMessage(originalMessage, ['sample_text_file.txt', 'mattermost.png', 'archive.zip']);
+    await channelsPage.postMessage(originalMessage, ['sample_text_file.txt', '2chats.png', 'archive.zip']);
 
     const post = await channelsPage.getLastPost();
     await post.toBeVisible();
     await post.toContainText(originalMessage);
     await post.toContainText('sample_text_file.txt');
-    await post.toContainText('mattermost.png');
+    await post.toContainText('2chats.png');
     await post.toContainText('archive.zip');
 
     await post.hover();
@@ -280,7 +280,7 @@ test('MM-T5655_2 should be able to remove all files when editing a post', async 
     await channelsPage.postDotMenu.editMenuItem.click();
     await channelsPage.centerView.postEdit.toBeVisible();
     await channelsPage.centerView.postEdit.removeFile('sample_text_file.txt');
-    await channelsPage.centerView.postEdit.removeFile('mattermost.png');
+    await channelsPage.centerView.postEdit.removeFile('2chats.png');
     await channelsPage.centerView.postEdit.removeFile('archive.zip');
     await channelsPage.centerView.postEdit.sendMessage();
 
@@ -288,7 +288,7 @@ test('MM-T5655_2 should be able to remove all files when editing a post', async 
     await updatedPost.toBeVisible();
     await updatedPost.toContainText(originalMessage);
     expect(updatedPost).not.toContain('archive.zip');
-    expect(updatedPost).not.toContain('mattermost.png');
+    expect(updatedPost).not.toContain('2chats.png');
     expect(updatedPost).not.toContain('sample_text_file.txt');
 });
 

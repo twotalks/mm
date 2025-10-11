@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {Team, TeamSearchOpts, TeamsWithCount} from '@mattermost/types/teams';
+import type {Team, TeamSearchOpts, TeamsWithCount} from '@2chats/types/teams';
 
-import {debounce} from 'mattermost-redux/actions/helpers';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {debounce} from '2chats-redux/actions/helpers';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import DataGrid from 'components/admin_console/data_grid/data_grid';
 import type {Column} from 'components/admin_console/data_grid/data_grid';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable no-console, no-process-env */
@@ -129,8 +129,8 @@ var config = {
             './src',
         ],
         alias: {
-            'mattermost-redux/test': 'packages/mattermost-redux/test',
-            'mattermost-redux': 'packages/mattermost-redux/src',
+            '2chats-redux/test': 'packages/2chats-redux/test',
+            '2chats-redux': 'packages/2chats-redux/src',
             '@mui/styled-engine': '@mui/styled-engine-sc',
 
             // This alias restricts single version of styled components across all packages
@@ -203,10 +203,10 @@ var config = {
         // Generate manifest.json, honouring any configured publicPath. This also handles injecting
         // <link rel="apple-touch-icon" ... /> and <meta name="apple-*" ... /> tags into root.html.
         new WebpackPwaManifest({
-            name: 'Mattermost',
-            short_name: 'Mattermost',
+            name: '2CHATS',
+            short_name: '2CHATS',
             start_url: '..',
-            description: 'Mattermost is an open source, self-hosted Slack-alternative',
+            description: '2CHATS is an open source, self-hosted Slack-alternative',
             background_color: '#ffffff',
             inject: true,
             ios: true,
@@ -352,7 +352,7 @@ async function initializeModuleFederation() {
     const {remotes} = await getRemoteContainers();
 
     const moduleFederationPluginOptions = {
-        name: 'mattermost_webapp',
+        name: '2chats_webapp',
         remotes,
         shared: [
 
@@ -362,8 +362,8 @@ async function initializeModuleFederation() {
             // Other containers will use these shared modules if their required versions match. If they don't match, the
             // version packaged with the container will be used.
             makeSharedModules([
-                '@mattermost/client',
-                '@mattermost/types',
+                '@2chats/client',
+                '@2chats/types',
                 'luxon',
             ], false),
 

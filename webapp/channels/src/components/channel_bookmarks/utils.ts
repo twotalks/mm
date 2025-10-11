@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useEffect, useMemo, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Channel} from '@2chats/types/channels';
+import type {GlobalState} from '@2chats/types/store';
 
-import {Permissions} from 'mattermost-redux/constants';
-import {getChannelBookmarks} from 'mattermost-redux/selectors/entities/channel_bookmarks';
-import {getChannel, getMyChannelMember} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getFeatureFlagValue, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {insertWithoutDuplicates} from 'mattermost-redux/utils/array_utils';
+import {Permissions} from '2chats-redux/constants';
+import {getChannelBookmarks} from '2chats-redux/selectors/entities/channel_bookmarks';
+import {getChannel, getMyChannelMember} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getFeatureFlagValue, getLicense} from '2chats-redux/selectors/entities/general';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {insertWithoutDuplicates} from '2chats-redux/utils/array_utils';
 
 import {fetchChannelBookmarks, reorderBookmark} from 'actions/channel_bookmarks';
 import {loadCustomEmojisIfNeeded} from 'actions/emoji_actions';

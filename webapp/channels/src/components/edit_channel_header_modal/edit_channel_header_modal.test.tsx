@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 
-import type {Channel, ChannelType} from '@mattermost/types/channels';
+import type {Channel, ChannelType} from '@2chats/types/channels';
 
 import {EditChannelHeaderModal} from 'components/edit_channel_header_modal/edit_channel_header_modal';
 import type {EditChannelHeaderModal as EditChannelHeaderModalClass} from 'components/edit_channel_header_modal/edit_channel_header_modal';

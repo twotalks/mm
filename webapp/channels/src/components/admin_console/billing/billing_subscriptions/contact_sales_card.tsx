@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -14,7 +14,7 @@ import {CloudLinks, CloudProducts} from 'utils/constants';
 type Props = {
     isFreeTrial: boolean;
     subscriptionPlan: string | undefined;
-    onUpgradeMattermostCloud: () => void;
+    onUpgrade2CHATSCloud: () => void;
 }
 
 const ContactSalesCard = (props: Props) => {
@@ -22,7 +22,7 @@ const ContactSalesCard = (props: Props) => {
     const {
         isFreeTrial,
         subscriptionPlan,
-        onUpgradeMattermostCloud,
+        onUpgrade2CHATSCloud,
     } = props;
     let title;
     let description;
@@ -56,13 +56,13 @@ const ContactSalesCard = (props: Props) => {
         title = (
             <FormattedMessage
                 id='admin.billing.subscription.privateCloudCard.cloudEnterprise.title'
-                defaultMessage='Looking to rollout Mattermost for your entire organization? '
+                defaultMessage='Looking to rollout 2CHATS for your entire organization? '
             />
         );
         description = (
             <FormattedMessage
                 id='admin.billing.subscription.privateCloudCard.cloudEnterprise.description'
-                defaultMessage="At Mattermost, we work with you and your organization to meet your needs throughout the product. If you're considering a wider rollout, talk to us."
+                defaultMessage="At 2CHATS, we work with you and your organization to meet your needs throughout the product. If you're considering a wider rollout, talk to us."
             />
         );
     } else {
@@ -100,13 +100,13 @@ const ContactSalesCard = (props: Props) => {
             title = (
                 <FormattedMessage
                     id='admin.billing.subscription.privateCloudCard.cloudEnterprise.title'
-                    defaultMessage='Looking to rollout Mattermost for your entire organization? '
+                    defaultMessage='Looking to rollout 2CHATS for your entire organization? '
                 />
             );
             description = (
                 <FormattedMessage
                     id='admin.billing.subscription.privateCloudCard.cloudEnterprise.description'
-                    defaultMessage="At Mattermost, we work with you and your organization to meet your needs throughout the product. If you're considering a wider rollout, talk to us."
+                    defaultMessage="At 2CHATS, we work with you and your organization to meet your needs throughout the product. If you're considering a wider rollout, talk to us."
                 />
             );
             break;
@@ -155,7 +155,7 @@ const ContactSalesCard = (props: Props) => {
                         type='button'
                         onClick={() => {
                             if (subscriptionPlan === CloudProducts.STARTER) {
-                                onUpgradeMattermostCloud();
+                                onUpgrade2CHATSCloud();
                             } else {
                                 openSalesLink();
                             }

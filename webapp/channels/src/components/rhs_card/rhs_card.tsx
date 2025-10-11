@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import deepEqual from 'fast-deep-equal';
@@ -7,9 +7,9 @@ import type {ReactNode} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {ensureString} from 'mattermost-redux/utils/post_utils';
+import {ensureString} from '2chats-redux/utils/post_utils';
 
 import {emitCloseRightHandSide} from 'actions/global_actions';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,7 +6,7 @@ import React, {useState, useEffect} from 'react';
 import type {MessageDescriptor} from 'react-intl';
 import {useIntl} from 'react-intl';
 
-import {CloseCircleIcon} from '@mattermost/compass-icons/components';
+import {CloseCircleIcon} from '@2chats/compass-icons/components';
 
 import WithTooltip from 'components/with_tooltip';
 

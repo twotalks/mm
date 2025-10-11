@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {Bot as BotType} from '@mattermost/types/bots';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile, UserAccessToken} from '@mattermost/types/users';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {Bot as BotType} from '@2chats/types/bots';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile, UserAccessToken} from '@2chats/types/users';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import BackstageList from 'components/backstage/components/backstage_list';
 import ExternalLink from 'components/external_link';
@@ -247,11 +247,11 @@ export default class Bots extends React.PureComponent<Props, State> {
                     <>
                         <FormattedMessage
                             id='bots.manage.help1'
-                            defaultMessage='Use {botAccounts} to integrate with Mattermost through plugins or the API. Bot accounts are available to everyone on your server. '
+                            defaultMessage='Use {botAccounts} to integrate with 2CHATS through plugins or the API. Bot accounts are available to everyone on your server. '
                             values={{
                                 botAccounts: (
                                     <ExternalLink
-                                        href='https://mattermost.com/pl/default-bot-accounts'
+                                        href='https://2chats.com/pl/default-bot-accounts'
                                         location='bots'
                                     >
                                         <FormattedMessage

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import type {PropertyValue} from '@mattermost/types/properties';
+import type {PropertyValue} from '@2chats/types/properties';
 
 import {useTeam} from 'components/common/hooks/use_team';
 import {TeamIcon} from 'components/widgets/team_icon/team_icon';

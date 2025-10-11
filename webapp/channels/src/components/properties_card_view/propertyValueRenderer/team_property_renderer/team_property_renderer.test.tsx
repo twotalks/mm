@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen} from '@testing-library/react';
 import React from 'react';
 
-import type {PropertyValue} from '@mattermost/types/properties';
-import type {Team} from '@mattermost/types/teams';
+import type {PropertyValue} from '@2chats/types/properties';
+import type {Team} from '@2chats/types/teams';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';

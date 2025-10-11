@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {createMemoryHistory} from 'history';
@@ -6,7 +6,7 @@ import React from 'react';
 import type {RouteComponentProps} from 'react-router-dom';
 import {Redirect} from 'react-router-dom';
 
-import {getFirstAdminSetupComplete as getFirstAdminSetupCompleteAction} from 'mattermost-redux/actions/general';
+import {getFirstAdminSetupComplete as getFirstAdminSetupCompleteAction} from '2chats-redux/actions/general';
 
 import * as GlobalActions from 'actions/global_actions';
 
@@ -19,7 +19,7 @@ jest.mock('actions/global_actions', () => ({
     redirectUserToDefaultTeam: jest.fn(),
 }));
 
-jest.mock('mattermost-redux/actions/general', () => ({
+jest.mock('2chats-redux/actions/general', () => ({
     getFirstAdminSetupComplete: jest.fn(() =>
         Promise.resolve({
             data: true,

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const MobileSecurityFeatureDiscovery = () => {
             minimumSKURequiredForFeature={LicenseSkus.Enterprise}
             title={defineMessage({
                 id: 'admin.mobile_security_feature_discovery.title',
-                defaultMessage: 'Enhance mobile app security with Mattermost Enterprise',
+                defaultMessage: 'Enhance mobile app security with 2CHATS Enterprise',
             })}
             copy={defineMessage({
                 id: 'admin.mobile_security_feature_discovery.copy',
                 defaultMessage: 'Enable advanced security features like biometric authentication, screen capture prevention, and jailbreak/root detection for your mobile users.',
             })}
-            learnMoreURL='https://docs.mattermost.com/configure/environment-configuration-settings.html#mobile-security'
+            learnMoreURL='https://docs.2chats.com/configure/environment-configuration-settings.html#mobile-security'
             featureDiscoveryImage={
                 <MobileSecuritySVG
                     width={294}

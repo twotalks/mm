@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -9,9 +9,9 @@
 
 // Group: @channels @enterprise @system_console @compliance_export @not_cloud
 
-// Requires "mattermost-minio" docker instance to be accessible at http://localhost:9000
-// and a bucket named "mattermost-test". Bucket can be created manually in the UI or by:
-// ``docker exec mattermost-minio sh -c 'mkdir -p /data/mattermost-test'``
+// Requires "2chats-minio" docker instance to be accessible at http://localhost:9000
+// and a bucket named "2chats-test". Bucket can be created manually in the UI or by:
+// ``docker exec 2chats-minio sh -c 'mkdir -p /data/2chats-test'``
 
 import * as TIMEOUTS from '../../../../../fixtures/timeouts';
 

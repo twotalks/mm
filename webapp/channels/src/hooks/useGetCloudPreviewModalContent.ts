@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useEffect, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {PreviewModalContentData} from '@mattermost/types/cloud';
+import type {PreviewModalContentData} from '@2chats/types/cloud';
 
-import {getCloudSubscription} from 'mattermost-redux/selectors/entities/cloud';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {getCloudSubscription} from '2chats-redux/selectors/entities/cloud';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 
 import {getCloudPreviewModalData} from 'actions/cloud';
 

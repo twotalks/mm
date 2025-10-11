@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import type {Draft as ServerDraft} from '@mattermost/types/drafts';
-import type {FileInfo} from '@mattermost/types/files';
-import type {PostMetadata, PostPriorityMetadata} from '@mattermost/types/posts';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Draft as ServerDraft} from '@2chats/types/drafts';
+import type {FileInfo} from '@2chats/types/files';
+import type {PostMetadata, PostPriorityMetadata} from '@2chats/types/posts';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Client4} from 'mattermost-redux/client';
-import {syncedDraftsAreAllowedAndEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {Client4} from '2chats-redux/client';
+import {syncedDraftsAreAllowedAndEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {setGlobalItem} from 'actions/storage';
 import {makeGetDrafts} from 'selectors/drafts';

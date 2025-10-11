@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useCallback, useEffect, useRef, useMemo} from 'react';
@@ -6,18 +6,18 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import type {RouterProps} from 'react-router-dom';
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
-import {GeneralTypes} from 'mattermost-redux/action_types';
-import {getFirstAdminSetupComplete as getFirstAdminSetupCompleteAction} from 'mattermost-redux/actions/general';
-import {sendEmailInvitesToTeamGracefully} from 'mattermost-redux/actions/teams';
-import {Client4} from 'mattermost-redux/client';
-import {General} from 'mattermost-redux/constants';
-import {getFirstAdminSetupComplete, getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getIsOnboardingFlowEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeam, getMyTeams} from 'mattermost-redux/selectors/entities/teams';
-import {isFirstAdmin} from 'mattermost-redux/selectors/entities/users';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {GeneralTypes} from '2chats-redux/action_types';
+import {getFirstAdminSetupComplete as getFirstAdminSetupCompleteAction} from '2chats-redux/actions/general';
+import {sendEmailInvitesToTeamGracefully} from '2chats-redux/actions/teams';
+import {Client4} from '2chats-redux/client';
+import {General} from '2chats-redux/constants';
+import {getFirstAdminSetupComplete, getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getIsOnboardingFlowEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeam, getMyTeams} from '2chats-redux/selectors/entities/teams';
+import {isFirstAdmin} from '2chats-redux/selectors/entities/users';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import LogoSvg from 'components/common/svg_images_components/logo_dark_blue_svg';
 

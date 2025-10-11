@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /** @type {import('jest').Config} */
@@ -12,19 +12,19 @@ const config = {
     ],
     coveragePathIgnorePatterns: [
         '/node_modules/',
-        'mattermost-redux/src/selectors/create_selector',
+        '2chats-redux/src/selectors/create_selector',
     ],
     coverageReporters: ['lcov', 'text-summary'],
     fakeTimers: {
         doNotFake: ['performance'],
     },
     moduleNameMapper: {
-        '^@mattermost/(components)$': '<rootDir>/../platform/$1/src',
-        '^@mattermost/(client)$': '<rootDir>/../platform/$1/src',
-        '^@mattermost/(types)/(.*)$': '<rootDir>/../platform/$1/src/$2',
-        '^mattermost-redux/test/(.*)$':
-            '<rootDir>/src/packages/mattermost-redux/test/$1',
-        '^mattermost-redux/(.*)$': '<rootDir>/src/packages/mattermost-redux/src/$1',
+        '^@2chats/(components)$': '<rootDir>/../platform/$1/src',
+        '^@2chats/(client)$': '<rootDir>/../platform/$1/src',
+        '^@2chats/(types)/(.*)$': '<rootDir>/../platform/$1/src/$2',
+        '^2chats-redux/test/(.*)$':
+            '<rootDir>/src/packages/2chats-redux/test/$1',
+        '^2chats-redux/(.*)$': '<rootDir>/src/packages/2chats-redux/src/$1',
         '^.+\\.(jpg|jpeg|png|apng|gif|eot|otf|webp|svg|ttf|woff|woff2|mp4|webm|wav|mp3|m4a|aac|oga)$':
             '<rootDir>/src/tests/image_url_mock.json',
         '^.+\\.(css|less|scss)$': 'identity-obj-proxy',
@@ -37,7 +37,7 @@ const config = {
         ['jest-junit', {outputDirectory: 'build', outputName: 'test-results.xml'}],
     ],
     transformIgnorePatterns: [
-        'node_modules/(?!react-native|react-router|pdfjs-dist|p-queue|p-timeout|@mattermost/compass-icons|cidr-regex|ip-regex|serialize-error)',
+        'node_modules/(?!react-native|react-router|pdfjs-dist|p-queue|p-timeout|@2chats/compass-icons|cidr-regex|ip-regex|serialize-error)',
     ],
     transform: {
         '^.+\\.(js|jsx|ts|tsx|mjs)$': 'babel-jest',

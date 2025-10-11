@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {General} from 'mattermost-redux/constants';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {General} from '2chats-redux/constants';
 
 import {
     fireEvent,
@@ -26,7 +26,7 @@ jest.mock('react-redux', () => ({
     useDispatch: jest.fn().mockReturnValue(() => {}),
 }));
 
-jest.mock('mattermost-redux/actions/preferences', () => ({
+jest.mock('2chats-redux/actions/preferences', () => ({
     savePreferences: jest.fn(),
 }));
 
@@ -72,7 +72,7 @@ describe('components/invitation_modal/overage_users_banner_notice', () => {
                     ExpiresAt: '1620335443650',
                     SkuShortName: 'Enterprise',
                     Name: 'LicenseName',
-                    Company: 'Mattermost Inc.',
+                    Company: '2CHATS Inc.',
                     Users: String(seatsPurchased),
                     Id: licenseId,
                 },
@@ -222,7 +222,7 @@ describe('components/invitation_modal/overage_users_banner_notice', () => {
         expect(screen.getByRole('link')).toHaveAttribute(
             'href',
             LicenseLinks.CONTACT_SALES +
-                '?utm_source=mattermost&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
+                '?utm_source=2chats&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
         );
     });
 
@@ -323,7 +323,7 @@ describe('components/invitation_modal/overage_users_banner_notice', () => {
         expect(screen.getByRole('link')).toHaveAttribute(
             'href',
             LicenseLinks.CONTACT_SALES +
-                '?utm_source=mattermost&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
+                '?utm_source=2chats&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
         );
     });
 

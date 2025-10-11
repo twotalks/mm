@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {render, screen, fireEvent} from '@testing-library/react';
 import React from 'react';
 import {IntlProvider} from 'react-intl';
 
-import type {ContentFlaggingNotificationSettings} from '@mattermost/types/config';
+import type {ContentFlaggingNotificationSettings} from '@2chats/types/config';
 
 import type {SystemConsoleCustomSettingsComponentProps} from 'components/admin_console/schema_admin_settings';
 

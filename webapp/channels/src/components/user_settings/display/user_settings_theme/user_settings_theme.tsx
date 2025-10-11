@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {RefObject} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
 
 import ExternalLink from 'components/external_link';
 import SettingItemMax from 'components/setting_item_max';
@@ -228,7 +228,7 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
                         <br/>
                         <ExternalLink
                             id='otherThemes'
-                            href='http://docs.mattermost.com/help/settings/theme-colors.html#custom-theme-examples'
+                            href='http://docs.2chats.com/help/settings/theme-colors.html#custom-theme-examples'
                             location='user_settings_theme'
                         >
                             <FormattedMessage

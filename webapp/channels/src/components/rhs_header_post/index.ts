@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ComponentProps} from 'react';
 import {connect} from 'react-redux';
 
-import {setThreadFollow} from 'mattermost-redux/actions/threads';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getInt, isCollapsedThreadsEnabled, onboardingTourTipsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId, getCurrentRelativeTeamUrl} from 'mattermost-redux/selectors/entities/teams';
-import {makeGetThreadOrSynthetic} from 'mattermost-redux/selectors/entities/threads';
-import {getCurrentUserId, getCurrentUserMentionKeys} from 'mattermost-redux/selectors/entities/users';
+import {setThreadFollow} from '2chats-redux/actions/threads';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {getInt, isCollapsedThreadsEnabled, onboardingTourTipsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId, getCurrentRelativeTeamUrl} from '2chats-redux/selectors/entities/teams';
+import {makeGetThreadOrSynthetic} from '2chats-redux/selectors/entities/threads';
+import {getCurrentUserId, getCurrentUserMentionKeys} from '2chats-redux/selectors/entities/users';
 
 import {
     setRhsExpanded,

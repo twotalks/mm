@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {fireEvent, screen} from '@testing-library/react';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import Preferences from 'mattermost-redux/constants/preferences';
-import {DATE_LINE} from 'mattermost-redux/utils/post_list';
+import Preferences from '2chats-redux/constants/preferences';
+import {DATE_LINE} from '2chats-redux/utils/post_list';
 
 import {HINT_TOAST_TESTID} from 'components/hint-toast/hint_toast';
 import {SCROLL_TO_BOTTOM_DISMISS_BUTTON_TESTID, SCROLL_TO_BOTTOM_TOAST_TESTID} from 'components/scroll_to_bottom_toast/scroll_to_bottom_toast';

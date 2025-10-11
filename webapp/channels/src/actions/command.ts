@@ -1,21 +1,21 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppCallResponse} from '@mattermost/types/apps';
-import type {CommandArgs, CommandResponse} from '@mattermost/types/integrations';
+import type {AppCallResponse} from '@2chats/types/apps';
+import type {CommandArgs, CommandResponse} from '@2chats/types/integrations';
 
-import {IntegrationTypes} from 'mattermost-redux/action_types';
-import {unfavoriteChannel} from 'mattermost-redux/actions/channels';
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {Client4} from 'mattermost-redux/client';
-import {Permissions} from 'mattermost-redux/constants';
-import {AppCallResponseTypes} from 'mattermost-redux/constants/apps';
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
-import {getCurrentChannel, getRedirectChannelNameForTeam, isFavoriteChannel} from 'mattermost-redux/selectors/entities/channels';
-import {isMarketplaceEnabled} from 'mattermost-redux/selectors/entities/general';
-import {haveICurrentTeamPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentRelativeTeamUrl, getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {IntegrationTypes} from '2chats-redux/action_types';
+import {unfavoriteChannel} from '2chats-redux/actions/channels';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {Client4} from '2chats-redux/client';
+import {Permissions} from '2chats-redux/constants';
+import {AppCallResponseTypes} from '2chats-redux/constants/apps';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
+import {getCurrentChannel, getRedirectChannelNameForTeam, isFavoriteChannel} from '2chats-redux/selectors/entities/channels';
+import {isMarketplaceEnabled} from '2chats-redux/selectors/entities/general';
+import {haveICurrentTeamPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentRelativeTeamUrl, getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import * as GlobalActions from 'actions/global_actions';
 import * as PostActions from 'actions/post_actions';

@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {GlobalState} from '@mattermost/types/store';
-import type {Typing} from '@mattermost/types/typing';
-import type {UserProfile} from '@mattermost/types/users';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {GlobalState} from '@2chats/types/store';
+import type {Typing} from '@2chats/types/typing';
+import type {UserProfile} from '@2chats/types/users';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getUsers} from 'mattermost-redux/selectors/entities/common';
-import {getTeammateNameDisplaySetting} from 'mattermost-redux/selectors/entities/preferences';
-import {displayUsername} from 'mattermost-redux/utils/user_utils';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getUsers} from '2chats-redux/selectors/entities/common';
+import {getTeammateNameDisplaySetting} from '2chats-redux/selectors/entities/preferences';
+import {displayUsername} from '2chats-redux/utils/user_utils';
 
 const getUsersTypingImpl = (profiles: IDMappedObjects<UserProfile>, teammateNameDisplay: string, channelId: string, parentPostId: string, typing: Typing): string[] => {
     const id = channelId + parentPostId;

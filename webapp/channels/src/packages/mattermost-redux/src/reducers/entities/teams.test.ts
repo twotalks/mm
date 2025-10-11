@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {TeamTypes, AdminTypes} from 'mattermost-redux/action_types';
-import teamsReducer from 'mattermost-redux/reducers/entities/teams';
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
+import {TeamTypes, AdminTypes} from '2chats-redux/action_types';
+import teamsReducer from '2chats-redux/reducers/entities/teams';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
 
 type ReducerState = ReturnType<typeof teamsReducer>;
 

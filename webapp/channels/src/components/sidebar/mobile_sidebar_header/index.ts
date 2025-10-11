@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
 import {connect} from 'react-redux';
 
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import {openModal} from 'actions/views/modals';
 

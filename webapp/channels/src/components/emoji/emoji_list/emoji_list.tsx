@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {ChangeEvent, ChangeEventHandler} from 'react';
 import {defineMessage, FormattedMessage} from 'react-intl';
 
-import type {CustomEmoji} from '@mattermost/types/emojis';
+import type {CustomEmoji} from '@2chats/types/emojis';
 
-import {deleteCustomEmoji} from 'mattermost-redux/actions/emojis';
-import {Emoji} from 'mattermost-redux/constants';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {deleteCustomEmoji} from '2chats-redux/actions/emojis';
+import {Emoji} from '2chats-redux/constants';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import EmojiListItem from 'components/emoji/emoji_list_item';
 import LoadingScreen from 'components/loading_screen';

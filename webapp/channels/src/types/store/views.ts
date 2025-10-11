@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel} from '@mattermost/types/channels';
-import type {MarketplaceApp, MarketplacePlugin} from '@mattermost/types/marketplace';
-import type {CursorPaginationDirection, ReportDuration} from '@mattermost/types/reports';
-import type {Team} from '@mattermost/types/teams';
-import type {UserThread} from '@mattermost/types/threads';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {Channel} from '@2chats/types/channels';
+import type {MarketplaceApp, MarketplacePlugin} from '@2chats/types/marketplace';
+import type {CursorPaginationDirection, ReportDuration} from '@2chats/types/reports';
+import type {Team} from '@2chats/types/teams';
+import type {UserThread} from '@2chats/types/threads';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
 import type {I18nState} from './i18n';
 import type {LhsViewState} from './lhs';

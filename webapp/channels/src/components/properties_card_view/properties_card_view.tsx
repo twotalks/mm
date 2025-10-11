@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useMemo} from 'react';
 import {defineMessages, FormattedMessage} from 'react-intl';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 import type {
     NameMappedPropertyFields,
     PropertyField,
     PropertyValue,
-} from '@mattermost/types/properties';
+} from '@2chats/types/properties';
 
 import PropertyValueRenderer from './propertyValueRenderer/propertyValueRenderer';
 

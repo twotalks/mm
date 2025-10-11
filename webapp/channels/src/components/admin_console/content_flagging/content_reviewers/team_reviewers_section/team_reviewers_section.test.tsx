@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen, fireEvent, waitFor} from '@testing-library/react';
 import React from 'react';
 
-import type {TeamReviewerSetting} from '@mattermost/types/config';
-import type {Team} from '@mattermost/types/teams';
+import type {TeamReviewerSetting} from '@2chats/types/config';
+import type {Team} from '@2chats/types/teams';
 
-import {searchTeams} from 'mattermost-redux/actions/teams';
+import {searchTeams} from '2chats-redux/actions/teams';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
 
 import TeamReviewersSection from './team_reviewers_section';
 
-jest.mock('mattermost-redux/actions/teams', () => ({
+jest.mock('2chats-redux/actions/teams', () => ({
     searchTeams: jest.fn(),
 }));
 

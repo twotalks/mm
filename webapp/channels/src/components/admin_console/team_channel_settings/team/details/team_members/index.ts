@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getTeamStats as loadTeamStats} from 'mattermost-redux/actions/teams';
-import {getFilteredUsersStats} from 'mattermost-redux/actions/users';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getMembersInTeams, getTeamStats, getTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getProfilesInTeam, searchProfilesInTeam, filterProfiles, getFilteredUsersStats as selectFilteredUsersStats} from 'mattermost-redux/selectors/entities/users';
-import {filterProfilesStartingWithTerm, profileListToMap} from 'mattermost-redux/utils/user_utils';
+import {getTeamStats as loadTeamStats} from '2chats-redux/actions/teams';
+import {getFilteredUsersStats} from '2chats-redux/actions/users';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getMembersInTeams, getTeamStats, getTeam} from '2chats-redux/selectors/entities/teams';
+import {getProfilesInTeam, searchProfilesInTeam, filterProfiles, getFilteredUsersStats as selectFilteredUsersStats} from '2chats-redux/selectors/entities/users';
+import {filterProfilesStartingWithTerm, profileListToMap} from '2chats-redux/utils/user_utils';
 
 import {loadProfilesAndReloadTeamMembers, searchProfilesAndTeamMembers} from 'actions/user_actions';
 import {setUserGridSearch, setUserGridFilters} from 'actions/views/search';

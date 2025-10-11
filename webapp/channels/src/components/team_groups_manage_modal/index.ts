@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {getGroupsAssociatedToTeam, unlinkGroupSyncable, patchGroupSyncable} from 'mattermost-redux/actions/groups';
-import {getMyTeamMembers} from 'mattermost-redux/actions/teams';
+import {getGroupsAssociatedToTeam, unlinkGroupSyncable, patchGroupSyncable} from '2chats-redux/actions/groups';
+import {getMyTeamMembers} from '2chats-redux/actions/teams';
 
 import {closeModal, openModal} from 'actions/views/modals';
 

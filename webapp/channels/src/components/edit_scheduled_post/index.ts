@@ -1,21 +1,21 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
 
-import {addMessageIntoHistory} from 'mattermost-redux/actions/posts';
-import {updateScheduledPost} from 'mattermost-redux/actions/scheduled_posts';
-import {Preferences, Permissions} from 'mattermost-redux/constants';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getBool} from 'mattermost-redux/selectors/entities/preferences';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId, isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+import {addMessageIntoHistory} from '2chats-redux/actions/posts';
+import {updateScheduledPost} from '2chats-redux/actions/scheduled_posts';
+import {Preferences, Permissions} from '2chats-redux/constants';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getBool} from '2chats-redux/selectors/entities/preferences';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId, isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import {runMessageWillBeUpdatedHooks} from 'actions/hooks';
 import {unsetEditingPost} from 'actions/post_actions';

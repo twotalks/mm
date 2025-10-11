@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 
-import type {OAuthApp} from '@mattermost/types/integrations';
-import type {UserProfile} from '@mattermost/types/users';
+import type {OAuthApp} from '@2chats/types/integrations';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {PasswordConfig} from 'mattermost-redux/selectors/entities/general';
+import type {PasswordConfig} from '2chats-redux/selectors/entities/general';
 
 import type {MockIntl} from 'tests/helpers/intl-test-helper';
 import Constants from 'utils/constants';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -15,9 +15,9 @@ import {ModalIdentifiers} from 'utils/constants';
 
 import type {PropsFromRedux} from './index';
 
-const mattermostUserGuideLink = 'https://docs.mattermost.com/guides/use-mattermost.html';
-const trainingResourcesLink = 'https://academy.mattermost.com/';
-const askTheCommunityUrl = 'https://mattermost.com/pl/default-ask-mattermost-community/';
+const 2chatsUserGuideLink = 'https://docs.2chats.com/guides/use-2chats.html';
+const trainingResourcesLink = 'https://academy.2chats.com/';
+const askTheCommunityUrl = 'https://2chats.com/pl/default-ask-2chats-community/';
 
 type Props = WrappedComponentProps & PropsFromRedux;
 
@@ -68,10 +68,10 @@ class UserGuideDropdown extends React.PureComponent<Props, State> {
         return (
             <Menu.Group>
                 <Menu.ItemExternalLink
-                    id='mattermostUserGuideLink'
+                    id='2chatsUserGuideLink'
                     iconClassName='icon-file-text-outline'
-                    url={mattermostUserGuideLink}
-                    text={intl.formatMessage({id: 'userGuideHelp.mattermostUserGuide', defaultMessage: 'Mattermost user guide'})}
+                    url={2chatsUserGuideLink}
+                    text={intl.formatMessage({id: 'userGuideHelp.2chatsUserGuide', defaultMessage: '2CHATS user guide'})}
                 />
                 {this.props.helpLink && (
                     <Menu.ItemExternalLink

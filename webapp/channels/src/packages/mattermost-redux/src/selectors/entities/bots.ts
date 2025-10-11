@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Bot} from '@mattermost/types/bots';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Bot} from '@2chats/types/bots';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getUsers} from 'mattermost-redux/selectors/entities/common';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getUsers} from '2chats-redux/selectors/entities/common';
 
-export const ExternalBotAccountNames: string[] = ['mattermost-advisor'];
+export const ExternalBotAccountNames: string[] = ['2chats-advisor'];
 
 export function getBotAccounts(state: GlobalState) {
     return state.entities.bots.accounts;

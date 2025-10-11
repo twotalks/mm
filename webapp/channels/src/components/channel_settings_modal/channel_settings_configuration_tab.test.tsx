@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen} from '@testing-library/react';
@@ -11,7 +11,7 @@ import {TestHelper} from 'utils/test_helper';
 import ChannelSettingsConfigurationTab from './channel_settings_configuration_tab';
 
 // Mock the redux actions and selectors
-jest.mock('mattermost-redux/actions/channels', () => ({
+jest.mock('2chats-redux/actions/channels', () => ({
     patchChannel: jest.fn(),
 }));
 
@@ -152,7 +152,7 @@ describe('ChannelSettingsConfigurationTab', () => {
     });
 
     it('should call patchChannel with updated values when Save is clicked', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsConfigurationTab {...baseProps}/>);
@@ -278,7 +278,7 @@ describe('ChannelSettingsConfigurationTab', () => {
     });
 
     it('should show error when banner color is empty but banner is enabled', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsConfigurationTab {...baseProps}/>);
@@ -301,7 +301,7 @@ describe('ChannelSettingsConfigurationTab', () => {
     });
 
     it('should save valid colors in hex format', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsConfigurationTab {...baseProps}/>);
@@ -331,7 +331,7 @@ describe('ChannelSettingsConfigurationTab', () => {
     });
 
     it('only valid colors will make the save changes panel visible', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
         patchChannel.mockClear(); // Clear any previous calls
 
@@ -383,7 +383,7 @@ describe('ChannelSettingsConfigurationTab', () => {
     });
 
     it('should trim whitespace from banner text and color when saving', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsConfigurationTab {...{...baseProps, channel: mockChannelWithBanner}}/>);

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedDate, FormattedMessage, FormattedNumber, defineMessages} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import {CheckCircleOutlineIcon} from '@mattermost/compass-icons/components';
-import type {Invoice, InvoiceLineItem, Product} from '@mattermost/types/cloud';
+import {CheckCircleOutlineIcon} from '@2chats/compass-icons/components';
+import type {Invoice, InvoiceLineItem, Product} from '@2chats/types/cloud';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import {openModal} from 'actions/views/modals';
 
@@ -71,14 +71,14 @@ type FreeTrialProps = {
 export const FreeTrial = ({daysLeftOnTrial}: FreeTrialProps) => {
     const [openSalesLink] = useOpenSalesLink();
     return (
-        <div className='UpgradeMattermostCloud'>
-            <div className='UpgradeMattermostCloud__image'>
+        <div className='Upgrade2CHATSCloud'>
+            <div className='Upgrade2CHATSCloud__image'>
                 <UpgradeSvg
                     height={167}
                     width={234}
                 />
             </div>
-            <div className='UpgradeMattermostCloud__title'>
+            <div className='Upgrade2CHATSCloud__title'>
                 {daysLeftOnTrial > TrialPeriodDays.TRIAL_1_DAY &&
                     <FormattedMessage
                         id='admin.billing.subscription.freeTrial.title'
@@ -92,7 +92,7 @@ export const FreeTrial = ({daysLeftOnTrial}: FreeTrialProps) => {
                     />
                 }
             </div>
-            <div className='UpgradeMattermostCloud__description'>
+            <div className='Upgrade2CHATSCloud__description'>
                 {daysLeftOnTrial > TrialPeriodDays.TRIAL_WARNING_THRESHOLD &&
                     <FormattedMessage
                         id='admin.billing.subscription.freeTrial.description'
@@ -117,7 +117,7 @@ export const FreeTrial = ({daysLeftOnTrial}: FreeTrialProps) => {
             <button
                 type='button'
                 onClick={() => openSalesLink()}
-                className='UpgradeMattermostCloud__upgradeButton btn btn-primary'
+                className='Upgrade2CHATSCloud__upgradeButton btn btn-primary'
             >
                 <FormattedMessage
                     id='admin.billing.subscription.privateCloudCard.contactSales'

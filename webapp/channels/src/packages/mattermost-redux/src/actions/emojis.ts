@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {CustomEmoji} from '@mattermost/types/emojis';
-import type {GlobalState} from '@mattermost/types/store';
+import type {CustomEmoji} from '@2chats/types/emojis';
+import type {GlobalState} from '@2chats/types/store';
 
-import {EmojiTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {getCustomEmojisByName as selectCustomEmojisByName} from 'mattermost-redux/selectors/entities/emojis';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
-import {parseEmojiNamesFromText} from 'mattermost-redux/utils/emoji_utils';
+import {EmojiTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {getCustomEmojisByName as selectCustomEmojisByName} from '2chats-redux/selectors/entities/emojis';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
+import {parseEmojiNamesFromText} from '2chats-redux/utils/emoji_utils';
 
 import {logError} from './errors';
 import {bindClientFunc, forceLogoutIfNecessary} from './helpers';

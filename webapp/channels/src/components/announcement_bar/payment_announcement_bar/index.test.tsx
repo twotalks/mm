@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import * as cloudActions from 'mattermost-redux/actions/cloud';
+import * as cloudActions from '2chats-redux/actions/cloud';
 
 import {renderWithContext, screen} from 'tests/react_testing_utils';
 import {CloudProducts} from 'utils/constants';
 
 import PaymentAnnouncementBar from './';
 
-jest.mock('mattermost-redux/actions/cloud', () => {
-    const original = jest.requireActual('mattermost-redux/actions/cloud');
+jest.mock('2chats-redux/actions/cloud', () => {
+    const original = jest.requireActual('2chats-redux/actions/cloud');
     return {
         ...original,
         __esModule: true,

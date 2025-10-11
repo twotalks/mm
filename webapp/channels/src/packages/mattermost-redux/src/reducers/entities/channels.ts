@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEqual from 'lodash/isEqual';
@@ -13,20 +13,20 @@ import type {
     ChannelMemberCountsByGroup,
     ServerChannel,
     ChannelsState,
-} from '@mattermost/types/channels';
-import type {Group} from '@mattermost/types/groups';
-import type {Team} from '@mattermost/types/teams';
+} from '@2chats/types/channels';
+import type {Group} from '@2chats/types/groups';
+import type {Team} from '@2chats/types/teams';
 import type {
     RelationOneToManyUnique,
     RelationOneToOne,
     IDMappedObjects,
-} from '@mattermost/types/utilities';
+} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {AdminTypes, ChannelTypes, UserTypes, SchemeTypes, GroupTypes, PostTypes} from 'mattermost-redux/action_types';
-import {General} from 'mattermost-redux/constants';
-import {MarkUnread} from 'mattermost-redux/constants/channels';
-import {channelListToMap, splitRoles} from 'mattermost-redux/utils/channel_utils';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {AdminTypes, ChannelTypes, UserTypes, SchemeTypes, GroupTypes, PostTypes} from '2chats-redux/action_types';
+import {General} from '2chats-redux/constants';
+import {MarkUnread} from '2chats-redux/constants/channels';
+import {channelListToMap, splitRoles} from '2chats-redux/utils/channel_utils';
 
 import messageCounts from './channels/message_counts';
 
@@ -483,8 +483,8 @@ function receiveChannelMember(state: RelationOneToOne<Channel, ChannelMembership
         return state;
     }
 
-    // https://github.com/mattermost/mattermost-webapp/pull/10589 and
-    // https://github.com/mattermost/mattermost-webapp/pull/11094
+    // https://github.com/2chats/2chats-webapp/pull/10589 and
+    // https://github.com/2chats/2chats-webapp/pull/11094
     if (existingChannelMember &&
         updatedChannelMember.last_viewed_at < existingChannelMember.last_viewed_at &&
         updatedChannelMember.last_update_at <= existingChannelMember.last_update_at) {

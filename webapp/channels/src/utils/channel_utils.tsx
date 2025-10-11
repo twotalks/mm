@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel, ChannelType} from '@mattermost/types/channels';
-import type {Team} from '@mattermost/types/teams';
+import type {Channel, ChannelType} from '@2chats/types/channels';
+import type {Team} from '@2chats/types/teams';
 
-import {TeamTypes} from 'mattermost-redux/action_types';
-import {removeUserFromTeam} from 'mattermost-redux/actions/teams';
-import Permissions from 'mattermost-redux/constants/permissions';
-import {getRedirectChannelNameForTeam} from 'mattermost-redux/selectors/entities/channels';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {TeamTypes} from '2chats-redux/action_types';
+import {removeUserFromTeam} from '2chats-redux/actions/teams';
+import Permissions from '2chats-redux/constants/permissions';
+import {getRedirectChannelNameForTeam} from '2chats-redux/selectors/entities/channels';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {openModal} from 'actions/views/modals';
 import LocalStorageStore from 'stores/local_storage_store';

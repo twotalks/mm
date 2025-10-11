@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act} from '@testing-library/react';
 import React from 'react';
 
-import type {AppField} from '@mattermost/types/apps';
+import type {AppField} from '@2chats/types/apps';
 
-import {AppFieldTypes} from 'mattermost-redux/constants/apps';
+import {AppFieldTypes} from '2chats-redux/constants/apps';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 

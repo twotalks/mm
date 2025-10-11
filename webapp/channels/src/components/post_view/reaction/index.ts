@@ -1,22 +1,22 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Emoji as EmojiType} from '@mattermost/types/emojis';
-import type {Post} from '@mattermost/types/posts';
-import type {Reaction as ReactionType} from '@mattermost/types/reactions';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Emoji as EmojiType} from '@2chats/types/emojis';
+import type {Post} from '@2chats/types/posts';
+import type {Reaction as ReactionType} from '@2chats/types/reactions';
+import type {GlobalState} from '@2chats/types/store';
 
-import {removeReaction} from 'mattermost-redux/actions/posts';
-import {getMissingProfilesByIds} from 'mattermost-redux/actions/users';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getCustomEmojisByName} from 'mattermost-redux/selectors/entities/emojis';
-import {canAddReactions, canRemoveReactions} from 'mattermost-redux/selectors/entities/reactions';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import {getEmojiImageUrl} from 'mattermost-redux/utils/emoji_utils';
+import {removeReaction} from '2chats-redux/actions/posts';
+import {getMissingProfilesByIds} from '2chats-redux/actions/users';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getCustomEmojisByName} from '2chats-redux/selectors/entities/emojis';
+import {canAddReactions, canRemoveReactions} from '2chats-redux/selectors/entities/reactions';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import {getEmojiImageUrl} from '2chats-redux/utils/emoji_utils';
 
 import {addReaction} from 'actions/post_actions';
 

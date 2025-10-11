@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act, screen, fireEvent} from '@testing-library/react';
@@ -16,7 +16,7 @@ jest.mock('components/with_tooltip', () => ({
 }));
 
 // Mock the CloseCircleIcon component to avoid ref issues
-jest.mock('@mattermost/compass-icons/components', () => ({
+jest.mock('@2chats/compass-icons/components', () => ({
     CloseCircleIcon: () => <div data-testid='close-circle-icon'/>,
 }));
 

@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import store from 'stores/redux_store';
 
-import {makeInitialState} from 'packages/mattermost-redux/test/test_store';
+import {makeInitialState} from 'packages/2chats-redux/test/test_store';
 import EmojiMap from 'utils/emoji_map';
 import * as Markdown from 'utils/markdown';
 import * as TextFormatting from 'utils/text_formatting';

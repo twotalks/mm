@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
@@ -16,15 +16,15 @@ import {
     MessagePlusOutlineIcon,
     PlusIcon,
     MonitorAccountIcon,
-} from '@mattermost/compass-icons/components';
-import type {Team} from '@mattermost/types/teams';
+} from '@2chats/compass-icons/components';
+import type {Team} from '@2chats/types/teams';
 
-import {Permissions} from 'mattermost-redux/constants';
-import {getCloudSubscription, getSubscriptionProduct} from 'mattermost-redux/selectors/entities/cloud';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {haveICurrentTeamPermission} from 'mattermost-redux/selectors/entities/roles';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles_helpers';
-import {getJoinableTeamIds} from 'mattermost-redux/selectors/entities/teams';
+import {Permissions} from '2chats-redux/constants';
+import {getCloudSubscription, getSubscriptionProduct} from '2chats-redux/selectors/entities/cloud';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {haveICurrentTeamPermission} from '2chats-redux/selectors/entities/roles';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles_helpers';
+import {getJoinableTeamIds} from '2chats-redux/selectors/entities/teams';
 
 import {openModal} from 'actions/views/modals';
 import {getMainMenuPluginComponents} from 'selectors/plugins';
@@ -40,7 +40,7 @@ import TeamSettingsModal from 'components/team_settings_modal';
 import RestrictedIndicator from 'components/widgets/menu/menu_items/restricted_indicator';
 
 import {FREEMIUM_TO_ENTERPRISE_TRIAL_LENGTH_DAYS} from 'utils/cloud_utils';
-import {LicenseSkus, ModalIdentifiers, MattermostFeatures, CloudProducts} from 'utils/constants';
+import {LicenseSkus, ModalIdentifiers, 2CHATSFeatures, CloudProducts} from 'utils/constants';
 import {isCloudLicense} from 'utils/license_utils';
 
 import type {GlobalState} from 'types/store';
@@ -418,7 +418,7 @@ function RestrictedIndicatorForCreateTeam({isFreeTrial}: {isFreeTrial: boolean})
 
     return (
         <RestrictedIndicator
-            feature={MattermostFeatures.CREATE_MULTIPLE_TEAMS}
+            feature={2CHATSFeatures.CREATE_MULTIPLE_TEAMS}
             minimumPlanRequiredForFeature={LicenseSkus.Professional}
             blocked={!isFreeTrial}
             tooltipMessage={formatMessage({
@@ -457,7 +457,7 @@ function RestrictedIndicatorForCreateTeam({isFreeTrial}: {isFreeTrial: boolean})
     );
 }
 
-const MATTERMOST_ACADEMY_TEAM_TRAINING_LINK = 'https://mattermost.com/pl/mattermost-academy-team-training';
+const MATTERMOST_ACADEMY_TEAM_TRAINING_LINK = 'https://2chats.com/pl/2chats-academy-team-training';
 
 function LearnAboutTeamsMenuItem() {
     const handleClick = useCallback(() => {

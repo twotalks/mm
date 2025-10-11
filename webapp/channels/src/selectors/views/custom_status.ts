@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment-timezone';
 
-import type {UserCustomStatus} from '@mattermost/types/users';
-import {CustomStatusDuration} from '@mattermost/types/users';
+import type {UserCustomStatus} from '@2chats/types/users';
+import {CustomStatusDuration} from '@2chats/types/users';
 
-import {Preferences} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {get} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {getCurrentUser, getUser} from 'mattermost-redux/selectors/entities/users';
+import {Preferences} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {get} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {getCurrentUser, getUser} from '2chats-redux/selectors/entities/users';
 
 import {getEmojiMap} from 'selectors/emojis';
 

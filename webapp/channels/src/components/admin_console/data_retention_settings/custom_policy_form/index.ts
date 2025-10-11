@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
@@ -14,9 +14,9 @@ import {
     removeDataRetentionCustomPolicyTeams,
     addDataRetentionCustomPolicyChannels,
     removeDataRetentionCustomPolicyChannels,
-} from 'mattermost-redux/actions/admin';
-import {getDataRetentionCustomPolicy} from 'mattermost-redux/selectors/entities/admin';
-import {getTeamsInPolicy} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/actions/admin';
+import {getDataRetentionCustomPolicy} from '2chats-redux/selectors/entities/admin';
+import {getTeamsInPolicy} from '2chats-redux/selectors/entities/teams';
 
 import {setNavigationBlocked} from 'actions/admin_actions.jsx';
 

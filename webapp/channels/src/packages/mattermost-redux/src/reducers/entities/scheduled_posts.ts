@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {ScheduledPost, ScheduledPostsState} from '@mattermost/types/schedule_post';
+import type {ScheduledPost, ScheduledPostsState} from '@2chats/types/schedule_post';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {ScheduledPostTypes, UserTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {ScheduledPostTypes, UserTypes} from '2chats-redux/action_types';
 
 function byId(state: ScheduledPostsState['byId'] = {}, action: MMReduxAction) {
     switch (action.type) {

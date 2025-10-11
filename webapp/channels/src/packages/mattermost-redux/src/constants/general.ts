@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 export default {
@@ -8,7 +8,7 @@ export default {
     PAGE_SIZE_MAXIMUM: 200,
     LOGS_PAGE_SIZE_DEFAULT: 10000,
     AUDITS_CHUNK_SIZE: 100,
-    PROFILE_CHUNK_SIZE: 100, // WARN: Do not change this without changing the cache key on server side as well. See https://github.com/mattermost/mattermost/pull/26391.
+    PROFILE_CHUNK_SIZE: 100, // WARN: Do not change this without changing the cache key on server side as well. See https://github.com/2chats/2chats/pull/26391.
     CHANNELS_CHUNK_SIZE: 50,
     TEAMS_CHUNK_SIZE: 50,
     JOBS_CHUNK_SIZE: 50,
@@ -68,7 +68,7 @@ export default {
     MIN_USERS_IN_GM: 3,
     MAX_GROUP_CHANNELS_FOR_PROFILES: 50,
     DEFAULT_LOCALE: 'en',
-    DEFAULT_AUTOLINKED_URL_SCHEMES: ['http', 'https', 'ftp', 'mailto', 'tel', 'mattermost'],
+    DEFAULT_AUTOLINKED_URL_SCHEMES: ['http', 'https', 'ftp', 'mailto', 'tel', '2chats'],
     DISABLED: 'disabled',
     DEFAULT_ON: 'default_on',
     DEFAULT_OFF: 'default_off',

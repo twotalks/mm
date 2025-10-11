@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {LimitsTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {LimitsTypes} from '2chats-redux/action_types';
 
 function serverLimits(state = {}, action: MMReduxAction) {
     switch (action.type) {

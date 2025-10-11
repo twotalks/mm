@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {Emoji} from '@mattermost/types/emojis';
-import type {Post} from '@mattermost/types/posts';
-import type {Reaction as ReactionType} from '@mattermost/types/reactions';
+import type {Emoji} from '@2chats/types/emojis';
+import type {Post} from '@2chats/types/posts';
+import type {Reaction as ReactionType} from '@2chats/types/reactions';
 
-import {getEmojiName} from 'mattermost-redux/utils/emoji_utils';
+import {getEmojiName} from '2chats-redux/utils/emoji_utils';
 
 import Reaction from 'components/post_view/reaction';
 

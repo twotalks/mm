@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -9,14 +9,14 @@ import {useIntl} from 'react-intl';
 import {useSelector, useDispatch, shallowEqual} from 'react-redux';
 import {Link, useRouteMatch} from 'react-router-dom';
 
-import {getThreadCounts, getThreadsForCurrentTeam} from 'mattermost-redux/actions/threads';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
+import {getThreadCounts, getThreadsForCurrentTeam} from '2chats-redux/actions/threads';
+import {getPost} from '2chats-redux/selectors/entities/posts';
 import {
     getThreadOrderInCurrentTeam,
     getUnreadThreadOrderInCurrentTeam,
     getThreadCountsInCurrentTeam,
     getThread,
-} from 'mattermost-redux/selectors/entities/threads';
+} from '2chats-redux/selectors/entities/threads';
 
 import {clearLastUnreadChannel} from 'actions/global_actions';
 import {loadProfilesForSidebar} from 'actions/user_actions';

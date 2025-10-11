@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act} from '@testing-library/react';
 
-import type {UserPropertyField, UserPropertyFieldPatch} from '@mattermost/types/properties';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {UserPropertyField, UserPropertyFieldPatch} from '@2chats/types/properties';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {Client4} from 'mattermost-redux/client';
-import {generateId} from 'mattermost-redux/utils/helpers';
+import {Client4} from '2chats-redux/client';
+import {generateId} from '2chats-redux/utils/helpers';
 
 import {renderHookWithContext, waitFor} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';

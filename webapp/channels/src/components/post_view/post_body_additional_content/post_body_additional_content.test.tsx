@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -9,9 +9,9 @@ import type {
     PostEmbed,
     PostImage,
     PostMetadata,
-} from '@mattermost/types/posts';
+} from '@2chats/types/posts';
 
-import {getEmbedFromMetadata} from 'mattermost-redux/utils/post_utils';
+import {getEmbedFromMetadata} from '2chats-redux/utils/post_utils';
 
 import MessageAttachmentList from 'components/post_view/message_attachments/message_attachment_list';
 import PostAttachmentOpenGraph from 'components/post_view/post_attachment_opengraph';
@@ -21,8 +21,8 @@ import YoutubeVideo from 'components/youtube_video';
 import PostBodyAdditionalContent from './post_body_additional_content';
 import type {Props} from './post_body_additional_content';
 
-jest.mock('mattermost-redux/utils/post_utils', () => {
-    const actual = jest.requireActual('mattermost-redux/utils/post_utils');
+jest.mock('2chats-redux/utils/post_utils', () => {
+    const actual = jest.requireActual('2chats-redux/utils/post_utils');
     return {
         ...actual,
         getEmbedFromMetadata: jest.fn(actual.getEmbedFromMetadata),
@@ -374,7 +374,7 @@ describe('PostBodyAdditionalContent', () => {
     });
 
     describe('with a permalinklink', () => {
-        const permalinkUrl = 'https://community.mattermost.com/core/pl/123456789';
+        const permalinkUrl = 'https://community.2chats.com/core/pl/123456789';
 
         const permalinkBaseProps = {
             ...baseProps,

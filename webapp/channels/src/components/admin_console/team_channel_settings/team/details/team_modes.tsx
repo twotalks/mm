@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -38,7 +38,7 @@ const SyncGroupsToggle = ({syncChecked, allAllowedChecked, allowedDomainsChecked
                 values={{
                     link: (msg) => (
                         <ExternalLink
-                            href='https://www.mattermost.com/pl/default-ldap-group-constrained-team-channel.html'
+                            href='https://www.2chats.com/pl/default-ldap-group-constrained-team-channel.html'
                             location='team_modes'
                         >
                             {msg}
@@ -103,7 +103,7 @@ const AllowedDomainsToggle = ({syncChecked, allAllowedChecked, allowedDomainsChe
                 <input
                     type='text'
                     value={allowedDomains}
-                    placeholder='mattermost.com'
+                    placeholder='2chats.com'
                     className='form-control'
                     onChange={(e) => onToggle(syncChecked, allAllowedChecked, allowedDomainsChecked, e.currentTarget.value)}
                     disabled={isDisabled}

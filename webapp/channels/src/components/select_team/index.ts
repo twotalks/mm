@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {loadRolesIfNeeded} from 'mattermost-redux/actions/roles';
-import {getTeams} from 'mattermost-redux/actions/teams';
-import {Permissions} from 'mattermost-redux/constants';
-import {getCloudSubscription as selectCloudSubscription} from 'mattermost-redux/selectors/entities/cloud';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getSortedListableTeams, getTeamMemberships} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+import {loadRolesIfNeeded} from '2chats-redux/actions/roles';
+import {getTeams} from '2chats-redux/actions/teams';
+import {Permissions} from '2chats-redux/constants';
+import {getCloudSubscription as selectCloudSubscription} from '2chats-redux/selectors/entities/cloud';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles';
+import {getSortedListableTeams, getTeamMemberships} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 import {addUserToTeam} from 'actions/team_actions';
 

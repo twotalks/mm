@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import emojiRegex from 'emoji-regex';
 import React from 'react';
 
-import type {Emoji, SystemEmoji} from '@mattermost/types/emojis';
+import type {Emoji, SystemEmoji} from '@2chats/types/emojis';
 
 import {EmojiIndicesByUnicode, Emojis} from 'utils/emoji';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
@@ -6,14 +6,14 @@ import {combineReducers} from 'redux';
 import type {
     ContentFlaggingConfig,
     ContentFlaggingState,
-} from '@mattermost/types/content_flagging';
+} from '@2chats/types/content_flagging';
 import type {
     NameMappedPropertyFields,
     PropertyValue,
-} from '@mattermost/types/properties';
+} from '@2chats/types/properties';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {ContentFlaggingTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {ContentFlaggingTypes} from '2chats-redux/action_types';
 
 function settings(state: ContentFlaggingState['settings'] = {} as ContentFlaggingConfig, action: MMReduxAction) {
     switch (action.type) {

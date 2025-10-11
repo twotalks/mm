@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {lazy} from 'react';
@@ -6,11 +6,11 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getUserPreferences} from 'mattermost-redux/actions/preferences';
-import {getUser, sendVerificationEmail} from 'mattermost-redux/actions/users';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getUserPreferences as getUserPreferencesSelector} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser, getUser as getUserSelector} from 'mattermost-redux/selectors/entities/users';
+import {getUserPreferences} from '2chats-redux/actions/preferences';
+import {getUser, sendVerificationEmail} from '2chats-redux/actions/users';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getUserPreferences as getUserPreferencesSelector} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser, getUser as getUserSelector} from '2chats-redux/selectors/entities/users';
 
 import {getPluginUserSettings} from 'selectors/plugins';
 

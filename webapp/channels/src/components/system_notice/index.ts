@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {PreferenceType} from '@mattermost/types/preferences';
+import type {PreferenceType} from '@2chats/types/preferences';
 
-import {getStandardAnalytics} from 'mattermost-redux/actions/admin';
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {Permissions} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getCurrentChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {makeGetCategory} from 'mattermost-redux/selectors/entities/preferences';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles';
+import {getStandardAnalytics} from '2chats-redux/actions/admin';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {Permissions} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getCurrentChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {makeGetCategory} from '2chats-redux/selectors/entities/preferences';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles';
 
 import {dismissNotice} from 'actions/views/notice';
 

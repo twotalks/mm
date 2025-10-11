@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {ChannelType} from '@mattermost/types/channels';
+import type {ChannelType} from '@2chats/types/channels';
 
 import SidebarChannelLink, {type SidebarChannelLink as SidebarChannelLinkComponent} from 'components/sidebar/sidebar_channel/sidebar_channel_link/sidebar_channel_link';
 
 import {shallowWithIntl, defaultIntl} from 'tests/helpers/intl-test-helper';
 
-jest.mock('packages/mattermost-redux/src/selectors/entities/shared_channels', () => ({
+jest.mock('packages/2chats-redux/src/selectors/entities/shared_channels', () => ({
     getRemoteNamesForChannel: jest.fn(),
 }));
 
-jest.mock('packages/mattermost-redux/src/actions/shared_channels', () => ({
+jest.mock('packages/2chats-redux/src/actions/shared_channels', () => ({
     fetchChannelRemotes: jest.fn(() => ({type: 'MOCK_ACTION'})),
 }));
 

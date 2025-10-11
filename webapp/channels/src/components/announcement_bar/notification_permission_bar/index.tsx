@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useSelector} from 'react-redux';
 
-import {getCloudSubscription} from 'mattermost-redux/selectors/entities/cloud';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {getCloudSubscription} from '2chats-redux/selectors/entities/cloud';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import NotificationPermissionNeverGrantedBar from 'components/announcement_bar/notification_permission_bar/notification_permission_never_granted_bar';
-import NotificationPermissionUnsupportedBar from 'components/announcement_bar/notification_permission_bar/notification_permission_unsupported_bar';
+import NotificationPermissionUnsupportedBar from 'components/announcement_bar/notification_permission_bar/notification_permission__bar';
 import {useDesktopAppNotificationPermission} from 'components/common/hooks/use_desktop_notification_permission';
 
 import {

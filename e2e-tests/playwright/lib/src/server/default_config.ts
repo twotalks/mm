@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import merge from 'deepmerge';
@@ -13,7 +13,7 @@ import {
     PluginSettings,
     ServiceSettings,
     TeamSettings,
-} from '@mattermost/types/config';
+} from '@2chats/types/config';
 
 import {testConfig} from '@/test_config';
 
@@ -56,10 +56,10 @@ const onPremServerConfig = (): Partial<TestAdminConfig> => {
         PluginSettings: {
             EnableUploads: true,
             PluginStates: {
-                'com.mattermost.calls': {
+                'com.2chats.calls': {
                     Enable: false,
                 },
-                'com.mattermost.nps': {
+                'com.2chats.nps': {
                     Enable: false,
                 },
                 playbooks: {
@@ -185,7 +185,7 @@ const defaultServerConfig: AdminConfig = {
         PersistentNotificationMaxRecipients: 5,
         EnableAPIChannelDeletion: false,
         EnableLocalMode: false,
-        LocalModeSocketLocation: '/var/tmp/mattermost_local.socket',
+        LocalModeSocketLocation: '/var/tmp/2chats_local.socket',
         EnableAWSMetering: false,
         SplitKey: '',
         FeatureFlagSyncIntervalSeconds: 30,
@@ -205,7 +205,7 @@ const defaultServerConfig: AdminConfig = {
         DeleteAccountLink: '',
     },
     TeamSettings: {
-        SiteName: 'Mattermost',
+        SiteName: '2CHATS',
         MaxUsersPerTeam: 50,
         EnableJoinLeaveMessageByDefault: true,
         EnableUserCreation: true,
@@ -237,7 +237,7 @@ const defaultServerConfig: AdminConfig = {
     SqlSettings: {
         DriverName: 'postgres',
         DataSource:
-            'postgres://mmuser:mostest@localhost/mattermost_test?sslmode=disable\u0026connect_timeout=10\u0026binary_parameters=yes',
+            'postgres://mmuser:mostest@localhost/2chats_test?sslmode=disable\u0026connect_timeout=10\u0026binary_parameters=yes',
         DataSourceReplicas: [],
         DataSourceSearchReplicas: [],
         MaxIdleConns: 50,
@@ -350,7 +350,7 @@ const defaultServerConfig: AdminConfig = {
         SMTPServerTimeout: 10,
         ConnectionSecurity: '',
         SendPushNotifications: true,
-        PushNotificationServer: 'https://push-test.mattermost.com',
+        PushNotificationServer: 'https://push-test.2chats.com',
         PushNotificationServerType: 'custom',
         PushNotificationServerLocation: 'us',
         PushNotificationContents: 'full',
@@ -379,11 +379,11 @@ const defaultServerConfig: AdminConfig = {
         ShowFullName: true,
     },
     SupportSettings: {
-        TermsOfServiceLink: 'https://mattermost.com/pl/terms-of-use/',
-        PrivacyPolicyLink: 'https://mattermost.com/pl/privacy-policy/',
-        AboutLink: 'https://mattermost.com/pl/about-mattermost',
-        HelpLink: 'https://mattermost.com/pl/help/',
-        ReportAProblemLink: 'https://mattermost.com/pl/report-a-bug',
+        TermsOfServiceLink: 'https://2chats.com/pl/terms-of-use/',
+        PrivacyPolicyLink: 'https://2chats.com/pl/privacy-policy/',
+        AboutLink: 'https://2chats.com/pl/about-2chats',
+        HelpLink: 'https://2chats.com/pl/help/',
+        ReportAProblemLink: 'https://2chats.com/pl/report-a-bug',
         ReportAProblemType: 'default',
         ReportAProblemMail: '',
         AllowDownloadLogs: true,
@@ -401,7 +401,7 @@ const defaultServerConfig: AdminConfig = {
         AllowBannerDismissal: true,
         AdminNoticesEnabled: true,
         UserNoticesEnabled: true,
-        NoticesURL: 'https://notices.mattermost.com/',
+        NoticesURL: 'https://notices.2chats.com/',
         NoticesFetchFrequency: 3600,
         NoticesSkipCache: false,
     },
@@ -547,9 +547,9 @@ const defaultServerConfig: AdminConfig = {
     },
     NativeAppSettings: {
         AppCustomURLSchemes: ['mmauth://', 'mmauthbeta://'],
-        AppDownloadLink: 'https://mattermost.com/pl/download-apps',
-        AndroidAppDownloadLink: 'https://mattermost.com/pl/android-app/',
-        IosAppDownloadLink: 'https://mattermost.com/pl/ios-app/',
+        AppDownloadLink: 'https://2chats.com/pl/download-apps',
+        AndroidAppDownloadLink: 'https://2chats.com/pl/android-app/',
+        IosAppDownloadLink: 'https://2chats.com/pl/ios-app/',
         MobileExternalBrowser: false,
         MobileEnableBiometrics: false,
         MobilePreventScreenCapture: false,
@@ -680,13 +680,13 @@ const defaultServerConfig: AdminConfig = {
         ClientDirectory: './client/plugins',
         Plugins: {},
         PluginStates: {
-            'com.mattermost.calls': {
+            'com.2chats.calls': {
                 Enable: true,
             },
-            'com.mattermost.nps': {
+            'com.2chats.nps': {
                 Enable: true,
             },
-            'mattermost-ai': {
+            '2chats-ai': {
                 Enable: true,
             },
             playbooks: {
@@ -697,7 +697,7 @@ const defaultServerConfig: AdminConfig = {
         EnableRemoteMarketplace: true,
         AutomaticPrepackagedPlugins: true,
         RequirePluginSignature: false,
-        MarketplaceURL: 'https://api.integrations.mattermost.com',
+        MarketplaceURL: 'https://api.integrations.2chats.com',
         SignaturePublicKeyFiles: [],
         ChimeraOAuthProxyURL: '',
     },
@@ -719,8 +719,8 @@ const defaultServerConfig: AdminConfig = {
         RemoteImageProxyOptions: '',
     },
     CloudSettings: {
-        CWSURL: 'https://customers.mattermost.com',
-        CWSAPIURL: 'https://portal.internal.prod.cloud.mattermost.com',
+        CWSURL: 'https://customers.2chats.com',
+        CWSAPIURL: 'https://portal.internal.prod.cloud.2chats.com',
         CWSMock: false,
         Disable: false,
         PreviewModalBucketURL: '',

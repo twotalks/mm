@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {unarchiveChannel} from 'mattermost-redux/actions/channels';
+import {unarchiveChannel} from '2chats-redux/actions/channels';
 
 import UnarchiveChannelModal from './unarchive_channel_modal';
 

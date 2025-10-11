@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Group} from '@mattermost/types/groups';
+import type {Group} from '@2chats/types/groups';
 
-import {getGroups, getGroupsByUserIdPaginated, searchGroups} from 'mattermost-redux/actions/groups';
-import {Permissions} from 'mattermost-redux/constants';
-import {makeGetAllAssociatedGroupsForReference, makeGetMyAllowReferencedGroups, searchAllowReferencedGroups, searchMyAllowReferencedGroups, searchArchivedGroups, getArchivedGroups} from 'mattermost-redux/selectors/entities/groups';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {getGroups, getGroupsByUserIdPaginated, searchGroups} from '2chats-redux/actions/groups';
+import {Permissions} from '2chats-redux/constants';
+import {makeGetAllAssociatedGroupsForReference, makeGetMyAllowReferencedGroups, searchAllowReferencedGroups, searchMyAllowReferencedGroups, searchArchivedGroups, getArchivedGroups} from '2chats-redux/selectors/entities/groups';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {openModal} from 'actions/views/modals';
 import {setModalSearchTerm} from 'actions/views/search';

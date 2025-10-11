@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getAllChannels, getChannelsWithUserProfiles} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import {getUserIdFromChannelName} from 'mattermost-redux/utils/channel_utils';
-import {filterProfilesStartingWithTerm} from 'mattermost-redux/utils/user_utils';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getAllChannels, getChannelsWithUserProfiles} from '2chats-redux/selectors/entities/channels';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import {getUserIdFromChannelName} from '2chats-redux/utils/channel_utils';
+import {filterProfilesStartingWithTerm} from '2chats-redux/utils/user_utils';
 
 import Constants from 'utils/constants';
 

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {fireEvent, screen} from '@testing-library/react';
 import type {ComponentProps} from 'react';
 import React from 'react';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import * as preferencesActions from 'mattermost-redux/actions/preferences';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
+import * as preferencesActions from '2chats-redux/actions/preferences';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
 
 import {renderWithContext, userEvent} from 'tests/react_testing_utils';
 import {getPluginPreferenceKey} from 'utils/plugins/preferences';

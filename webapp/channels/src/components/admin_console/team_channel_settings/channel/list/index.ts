@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {ChannelWithTeamData} from '@mattermost/types/channels';
+import type {ChannelWithTeamData} from '@2chats/types/channels';
 
-import {getAllChannelsWithCount as getData, searchAllChannels} from 'mattermost-redux/actions/channels';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getAllChannels} from 'mattermost-redux/selectors/entities/channels';
+import {getAllChannelsWithCount as getData, searchAllChannels} from '2chats-redux/actions/channels';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getAllChannels} from '2chats-redux/selectors/entities/channels';
 
 import {Constants} from 'utils/constants';
 

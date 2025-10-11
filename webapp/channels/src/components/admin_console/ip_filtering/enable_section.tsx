@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -29,7 +29,7 @@ const EnableSectionContent: React.FC<Props> = ({filterToggle, setFilterToggle}) 
                             values={{
                                 learnmore: (msg) => (
                                     <ExternalLink
-                                        href='https://mattermost.com/pl/cloud-ip-filtering'
+                                        href='https://2chats.com/pl/cloud-ip-filtering'
                                         location={'ip_filtering_enable_section'}
                                     >
                                         {msg}

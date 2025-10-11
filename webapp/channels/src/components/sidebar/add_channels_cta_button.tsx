@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import Permissions from 'mattermost-redux/constants/permissions';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/common';
-import {getBool} from 'mattermost-redux/selectors/entities/preferences';
-import {haveICurrentChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import Permissions from '2chats-redux/constants/permissions';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/common';
+import {getBool} from '2chats-redux/selectors/entities/preferences';
+import {haveICurrentChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import {setAddChannelCtaDropdown} from 'actions/views/add_channel_dropdown';
 import {openModal} from 'actions/views/modals';

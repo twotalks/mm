@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState, useEffect, useMemo} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {Channel, ChannelType} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
+import type {Channel, ChannelType} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
 
-import {patchChannel, updateChannelPrivacy} from 'mattermost-redux/actions/channels';
-import {General} from 'mattermost-redux/constants';
-import Permissions from 'mattermost-redux/constants/permissions';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
+import {patchChannel, updateChannelPrivacy} from '2chats-redux/actions/channels';
+import {General} from '2chats-redux/constants';
+import Permissions from '2chats-redux/constants/permissions';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
 
 import {
     setShowPreviewOnChannelSettingsHeaderModal,

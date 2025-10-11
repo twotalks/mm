@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
 
-import type {Post} from '@mattermost/types/posts';
-import type {Team} from '@mattermost/types/teams';
-import type {UserThread} from '@mattermost/types/threads';
+import type {Post} from '@2chats/types/posts';
+import type {Team} from '@2chats/types/teams';
+import type {UserThread} from '@2chats/types/threads';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/common';
-import {makeGetPostsForIds} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getThreads} from 'mattermost-redux/selectors/entities/threads';
-import {createIdsSelector} from 'mattermost-redux/utils/helpers';
-import {DATE_LINE, makeCombineUserActivityPosts, START_OF_NEW_MESSAGES} from 'mattermost-redux/utils/post_list';
-import {getUserCurrentTimezone} from 'mattermost-redux/utils/timezone_utils';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getCurrentUser} from '2chats-redux/selectors/entities/common';
+import {makeGetPostsForIds} from '2chats-redux/selectors/entities/posts';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getThreads} from '2chats-redux/selectors/entities/threads';
+import {createIdsSelector} from '2chats-redux/utils/helpers';
+import {DATE_LINE, makeCombineUserActivityPosts, START_OF_NEW_MESSAGES} from '2chats-redux/utils/post_list';
+import {getUserCurrentTimezone} from '2chats-redux/utils/timezone_utils';
 
 import {getIsRhsOpen, getSelectedPostId} from 'selectors/rhs';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,8 +6,8 @@ import {FormattedMessage, injectIntl} from 'react-intl';
 import type {IntlShape, WrappedComponentProps} from 'react-intl';
 import type {RouteComponentProps} from 'react-router-dom';
 
-import {Preferences} from 'mattermost-redux/constants';
-import {getNewMessagesIndex} from 'mattermost-redux/utils/post_list';
+import {Preferences} from '2chats-redux/constants';
+import {getNewMessagesIndex} from '2chats-redux/utils/post_list';
 
 import {HintToast} from 'components/hint-toast/hint_toast';
 import ScrollToBottomToast from 'components/scroll_to_bottom_toast';

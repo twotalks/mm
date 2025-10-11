@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,9 +6,9 @@ import React, {useState, useEffect, useRef} from 'react';
 import type {CSSProperties} from 'react';
 import {useIntl} from 'react-intl';
 
-import ChevronDownIcon from '@mattermost/compass-icons/components/chevron-down';
-import PhoneOutlineIcon from '@mattermost/compass-icons/components/phone-outline';
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
+import ChevronDownIcon from '@2chats/compass-icons/components/chevron-down';
+import PhoneOutlineIcon from '@2chats/compass-icons/components/phone-outline';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
 
 import Menu from 'components/widgets/menu/menu';
 import MenuWrapper from 'components/widgets/menu/menu_wrapper';

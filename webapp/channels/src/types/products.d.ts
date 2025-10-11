@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 declare const REMOTE_CONTAINERS: Record<string, string>;
@@ -15,7 +15,7 @@ declare module 'boards' {
 
 declare module 'boards/manifest' {
     // eslint-disable-next-line import/no-duplicates
-    import type {PluginManifest} from '@mattermost/types/plugins';
+    import type {PluginManifest} from '@2chats/types/plugins';
     const module: PluginManifest;
     export default module;
 }
@@ -32,7 +32,7 @@ declare module 'playbooks' {
 
 declare module 'playbooks/manifest' {
     // eslint-disable-next-line import/no-duplicates
-    import type {PluginManifest} from '@mattermost/types/plugins';
+    import type {PluginManifest} from '@2chats/types/plugins';
     const module: PluginManifest;
     export default module;
 }

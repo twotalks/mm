@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,12 +7,12 @@ import {FormattedMessage} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 import {NavLink, useRouteMatch} from 'react-router-dom';
 
-import {fetchTeamScheduledPosts} from 'mattermost-redux/actions/scheduled_posts';
-import {syncedDraftsAreAllowedAndEnabled} from 'mattermost-redux/selectors/entities/preferences';
+import {fetchTeamScheduledPosts} from '2chats-redux/actions/scheduled_posts';
+import {syncedDraftsAreAllowedAndEnabled} from '2chats-redux/selectors/entities/preferences';
 import {
     getScheduledPostsByTeamCount, hasScheduledPostError, isScheduledPostsEnabled,
-} from 'mattermost-redux/selectors/entities/scheduled_posts';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/selectors/entities/scheduled_posts';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import {getDrafts} from 'actions/views/drafts';
 import {makeGetDraftsCount} from 'selectors/drafts';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -102,7 +102,7 @@ const TeamEditionRightPanel: React.FC<TeamEditionRightPanelProps> = ({
                 <p className='upgrade-legal-terms'>
                     <FormattedMessage
                         id='admin.licenseSettings.teamEdition.teamEditionRightPanel.acceptTermsInitial'
-                        defaultMessage='By clicking <b>Upgrade</b>, I agree to the terms of the Mattermost '
+                        defaultMessage='By clicking <b>Upgrade</b>, I agree to the terms of the 2CHATS '
                         values={{
                             b: (chunks) => <b>{chunks}</b>,
                         }}
@@ -141,7 +141,7 @@ const TeamEditionRightPanel: React.FC<TeamEditionRightPanelProps> = ({
                 <p>
                     <FormattedMessage
                         id='admin.licenseSettings.teamEdition.teamEditionRightPanel.upgradedRestart'
-                        defaultMessage='You have upgraded your binary to mattermost enterprise, please restart the server to start using the new binary. You can do it right here:'
+                        defaultMessage='You have upgraded your binary to 2chats enterprise, please restart the server to start using the new binary. You can do it right here:'
                     />
                 </p>
                 <p>

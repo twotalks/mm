@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {
@@ -10,7 +10,7 @@ import {
     includesAnAdminRole,
     applyRolesFilters,
     nameSuggestionsForUser,
-} from 'mattermost-redux/utils/user_utils';
+} from '2chats-redux/utils/user_utils';
 
 import TestHelper from '../../test/test_helper';
 import {Preferences, General} from '../constants';
@@ -71,7 +71,7 @@ describe('user utils', () => {
             nickname: 'tester',
             first_name: 'Test',
             last_name: 'UsEr NaMe',
-            position: 'Software Engineer at Mattermost',
+            position: 'Software Engineer at 2CHATS',
             email: 'test.user_name@example.com',
         });
 
@@ -80,7 +80,7 @@ describe('user utils', () => {
             const expectedSuggestions = [
                 'test.user', '.user', 'user',
                 'test', 'user name', 'test user name', 'tester',
-                'software engineer at mattermost', 'engineer at mattermost', 'at mattermost', 'mattermost',
+                'software engineer at 2chats', 'engineer at 2chats', 'at 2chats', '2chats',
                 'test.user_name',
             ];
             expect(suggestions).toEqual(expectedSuggestions);
@@ -91,7 +91,7 @@ describe('user utils', () => {
             const expectedSuggestions = [
                 'test.user', '.user', 'user',
                 'test', 'user name', 'test user name', 'tester',
-                'software engineer at mattermost', 'engineer at mattermost', 'at mattermost', 'mattermost',
+                'software engineer at 2chats', 'engineer at 2chats', 'at 2chats', '2chats',
                 'test.user_name',
                 'test.user_name@example.com',
             ];

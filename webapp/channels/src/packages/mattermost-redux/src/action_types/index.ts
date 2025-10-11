@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
@@ -68,6 +68,6 @@ export {
 };
 
 /**
- * An MMReduxAction is any non-Thunk Redux action accepted by mattermost-redux.
+ * An MMReduxAction is any non-Thunk Redux action accepted by 2chats-redux.
  */
 export type MMReduxAction = AnyAction;

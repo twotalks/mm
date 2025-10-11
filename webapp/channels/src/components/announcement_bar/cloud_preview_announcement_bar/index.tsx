@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useState, useCallback} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {InformationOutlineIcon} from '@mattermost/compass-icons/components';
+import {InformationOutlineIcon} from '@2chats/compass-icons/components';
 
-import {getCloudSubscription} from 'mattermost-redux/selectors/entities/cloud';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {getCloudSubscription} from '2chats-redux/selectors/entities/cloud';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 
 import useOpenSalesLink from 'components/common/hooks/useOpenSalesLink';
 
@@ -105,7 +105,7 @@ const CloudPreviewAnnouncementBar: React.FC = () => {
     const message = (
         <FormattedMessage
             id='announcement_bar.cloud_preview.message'
-            defaultMessage='This is your Mattermost preview environment. Time left: {timeLeft}'
+            defaultMessage='This is your 2CHATS preview environment. Time left: {timeLeft}'
             values={{timeLeft: timeLeft || '00:00'}}
         />
     );

@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ContentFlaggingConfig} from '@mattermost/types/content_flagging';
-import type {NameMappedPropertyFields, PropertyValue} from '@mattermost/types/properties';
+import type {ContentFlaggingConfig} from '@2chats/types/content_flagging';
+import type {NameMappedPropertyFields, PropertyValue} from '@2chats/types/properties';
 
-import {TeamTypes, ContentFlaggingTypes} from 'mattermost-redux/action_types';
-import {logError} from 'mattermost-redux/actions/errors';
-import {forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {Client4} from 'mattermost-redux/client';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
-import {DelayedDataLoader} from 'mattermost-redux/utils/data_loader';
+import {TeamTypes, ContentFlaggingTypes} from '2chats-redux/action_types';
+import {logError} from '2chats-redux/actions/errors';
+import {forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {Client4} from '2chats-redux/client';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
+import {DelayedDataLoader} from '2chats-redux/utils/data_loader';
 
 export function getTeamContentFlaggingStatus(teamId: string): ActionFuncAsync<{enabled: boolean}> {
     return async (dispatch, getState) => {

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ChangeEvent} from 'react';
@@ -7,7 +7,7 @@ import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 import tinycolor from 'tinycolor2';
 
-import {getTheme} from 'mattermost-redux/selectors/entities/preferences';
+import {getTheme} from '2chats-redux/selectors/entities/preferences';
 
 import giphyBlackImage from 'images/gif_picker/powered-by-giphy-black.png';
 import giphyWhiteImage from 'images/gif_picker/powered-by-giphy-white.png';

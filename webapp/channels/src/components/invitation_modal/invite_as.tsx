@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import {getPrevTrialLicense} from 'mattermost-redux/actions/admin';
-import {getSubscriptionProduct, checkHadPriorTrial} from 'mattermost-redux/selectors/entities/cloud';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+import {getPrevTrialLicense} from '2chats-redux/actions/admin';
+import {getSubscriptionProduct, checkHadPriorTrial} from '2chats-redux/selectors/entities/cloud';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import {closeModal, openModal} from 'actions/views/modals';
 
@@ -17,7 +17,7 @@ import InvitationModal from 'components/invitation_modal';
 import RestrictedIndicator from 'components/widgets/menu/menu_items/restricted_indicator';
 
 import {FREEMIUM_TO_ENTERPRISE_TRIAL_LENGTH_DAYS} from 'utils/cloud_utils';
-import {CloudProducts, LicenseSkus, ModalIdentifiers, MattermostFeatures} from 'utils/constants';
+import {CloudProducts, LicenseSkus, ModalIdentifiers, 2CHATSFeatures} from 'utils/constants';
 
 import type {GlobalState} from 'types/store';
 
@@ -88,7 +88,7 @@ export default function InviteAs(props: Props) {
         const restrictedIndicator = (
             <RestrictedIndicator
                 blocked={!isFreeTrial}
-                feature={MattermostFeatures.GUEST_ACCOUNTS}
+                feature={2CHATSFeatures.GUEST_ACCOUNTS}
                 minimumPlanRequiredForFeature={LicenseSkus.Professional}
                 titleAdminPreTrial={formatMessage({
                     id: 'invite_modal.restricted_invite_guest.pre_trial_title',

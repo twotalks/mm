@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {Group} from '@mattermost/types/groups';
+import type {Channel} from '@2chats/types/channels';
+import type {Group} from '@2chats/types/groups';
 
-import {getGroupsNotAssociatedToChannel, linkGroupSyncable, getAllGroupsAssociatedToChannel, getAllGroupsAssociatedToTeam} from 'mattermost-redux/actions/groups';
-import {getTeam} from 'mattermost-redux/actions/teams';
-import {getCurrentChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getGroupsNotAssociatedToChannel as selectGroupsNotAssociatedToChannel} from 'mattermost-redux/selectors/entities/groups';
+import {getGroupsNotAssociatedToChannel, linkGroupSyncable, getAllGroupsAssociatedToChannel, getAllGroupsAssociatedToTeam} from '2chats-redux/actions/groups';
+import {getTeam} from '2chats-redux/actions/teams';
+import {getCurrentChannel} from '2chats-redux/selectors/entities/channels';
+import {getGroupsNotAssociatedToChannel as selectGroupsNotAssociatedToChannel} from '2chats-redux/selectors/entities/groups';
 
 import {setModalSearchTerm} from 'actions/views/search';
 

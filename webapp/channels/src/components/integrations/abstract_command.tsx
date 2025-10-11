@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,8 +6,8 @@ import type {ChangeEvent} from 'react';
 import {defineMessage, FormattedMessage, type MessageDescriptor} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {Command} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
+import type {Command} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
 
 import BackstageHeader from 'components/backstage/components/backstage_header';
 import ExternalLink from 'components/external_link';
@@ -544,7 +544,7 @@ export default class AbstractCommand extends React.PureComponent<Props, State> {
                                         defaultMessage={'You can connect commands to <link>outgoing OAuth connections</link>.'}
                                         values={{
                                             link: (text) => (
-                                                <a href='https://mattermost.com/pl/outgoing-oauth-connections'>{text}</a>
+                                                <a href='https://2chats.com/pl/outgoing-oauth-connections'>{text}</a>
                                             ),
                                         }}
                                     />
@@ -578,7 +578,7 @@ export default class AbstractCommand extends React.PureComponent<Props, State> {
                                 <div className='form__help'>
                                     <FormattedMessage
                                         id='add_command.method.help'
-                                        defaultMessage='Specify the type of request, either POST or GET, sent to the endpoint that Mattermost hits to reach your application.'
+                                        defaultMessage='Specify the type of request, either POST or GET, sent to the endpoint that 2CHATS hits to reach your application.'
                                     />
                                 </div>
                             </div>
@@ -609,7 +609,7 @@ export default class AbstractCommand extends React.PureComponent<Props, State> {
                                 <div className='form__help'>
                                     <FormattedMessage
                                         id='add_command.username.help'
-                                        defaultMessage='(Optional) Specify the name to use when posting responses for this slash command. Usernames can be up to 22 characters, and contain lowercase letters, numbers, and the symbols \"-\", \"_\", and \".\". If left blank, your Mattermost username is used.'
+                                        defaultMessage='(Optional) Specify the name to use when posting responses for this slash command. Usernames can be up to 22 characters, and contain lowercase letters, numbers, and the symbols \"-\", \"_\", and \".\". If left blank, your 2CHATS username is used.'
                                     />
                                 </div>
                             </div>

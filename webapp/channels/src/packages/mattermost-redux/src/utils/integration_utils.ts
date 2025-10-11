@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {parseISO, isValid} from 'date-fns';
 import {defineMessage} from 'react-intl';
 
-import type {DialogElement} from '@mattermost/types/integrations';
+import type {DialogElement} from '@2chats/types/integrations';
 
 // Validation patterns for exact storage format matching
 const DATE_FORMAT_PATTERN = /^\d{4}-\d{2}-\d{2}$/; // YYYY-MM-DD

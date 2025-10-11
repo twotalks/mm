@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -10,10 +10,10 @@ import {components} from 'react-select';
 import type {IndicatorsContainerProps, ControlProps, OptionProps, Options, OnChangeValue, StylesConfig} from 'react-select';
 import AsyncSelect from 'react-select/async';
 
-import type {Team, TeamSearchOpts} from '@mattermost/types/teams';
+import type {Team, TeamSearchOpts} from '@2chats/types/teams';
 
-import {getTeams, searchTeams} from 'mattermost-redux/actions/teams';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {getTeams, searchTeams} from '2chats-redux/actions/teams';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import InputError from 'components/input_error';
 import LoadingSpinner from 'components/widgets/loading/loading_spinner';

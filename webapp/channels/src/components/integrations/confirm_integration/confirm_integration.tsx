@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
 import {defineMessages, FormattedMessage} from 'react-intl';
 import {Link, useHistory} from 'react-router-dom';
 
-import type {Bot} from '@mattermost/types/bots';
-import type {Command, IncomingWebhook, OAuthApp, OutgoingOAuthConnection, OutgoingWebhook} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {Bot} from '@2chats/types/bots';
+import type {Command, IncomingWebhook, OAuthApp, OutgoingOAuthConnection, OutgoingWebhook} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
 import BackstageHeader from 'components/backstage/components/backstage_header';
 import CopyText from 'components/copy_text';
@@ -72,7 +72,7 @@ const ConfirmIntegration = ({team, location, commands, oauthApps, incomingHooks,
             <p>
                 <FormattedMessage
                     id='add_command.doneHelp'
-                    defaultMessage='Your slash command is set up. The following token will be sent in the outgoing payload. Please use it to verify the request came from your Mattermost team (details at <link>Slash Commands</link>).'
+                    defaultMessage='Your slash command is set up. The following token will be sent in the outgoing payload. Please use it to verify the request came from your 2CHATS team (details at <link>Slash Commands</link>).'
                     values={{
                         link: (msg) => (
                             <ExternalLink
@@ -158,7 +158,7 @@ const ConfirmIntegration = ({team, location, commands, oauthApps, incomingHooks,
             <p>
                 <FormattedMessage
                     id='add_outgoing_webhook.doneHelp'
-                    defaultMessage='Your outgoing webhook is set up. The following token will be sent in the outgoing payload. Please use it to verify that the request came from your Mattermost team (details at <link>Outgoing Webhooks</link>).'
+                    defaultMessage='Your outgoing webhook is set up. The following token will be sent in the outgoing payload. Please use it to verify that the request came from your 2CHATS team (details at <link>Outgoing Webhooks</link>).'
                     values={{
                         link: (msg) => (
                             <ExternalLink
@@ -388,13 +388,13 @@ const ConfirmIntegration = ({team, location, commands, oauthApps, incomingHooks,
             <p>
                 <FormattedMessage
                     id='bots.manage.created.text'
-                    defaultMessage='Your bot account **{botname}** has been created successfully. Please use the following access token to connect to the bot (see [documentation](https://mattermost.com/pl/default-bot-accounts) for further details).'
+                    defaultMessage='Your bot account **{botname}** has been created successfully. Please use the following access token to connect to the bot (see [documentation](https://2chats.com/pl/default-bot-accounts) for further details).'
                     values={{
                         botname: bot.display_name || bot.username,
                         b: (msg) => <b>{msg}</b>,
                         link: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/default-bot-accounts'
+                                href='https://2chats.com/pl/default-bot-accounts'
                                 location='confirm_integration'
                             >
                                 {msg}
@@ -426,7 +426,7 @@ const ConfirmIntegration = ({team, location, commands, oauthApps, incomingHooks,
                     values={{
                         link: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/default-bot-accounts'
+                                href='https://2chats.com/pl/default-bot-accounts'
                                 location='confirm_integration'
                             >
                                 {msg}

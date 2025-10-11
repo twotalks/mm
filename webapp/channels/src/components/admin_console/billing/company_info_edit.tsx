@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {getName} from 'country-list';
@@ -7,7 +7,7 @@ import {defineMessage, FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import {useHistory} from 'react-router-dom';
 
-import {getCloudCustomer, updateCloudCustomer, updateCloudCustomerAddress} from 'mattermost-redux/actions/cloud';
+import {getCloudCustomer, updateCloudCustomer, updateCloudCustomerAddress} from '2chats-redux/actions/cloud';
 
 import {setNavigationBlocked} from 'actions/admin_actions.jsx';
 

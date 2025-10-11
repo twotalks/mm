@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -23,7 +23,7 @@ jest.mock('pdfjs-dist', () => ({
 describe('component/PDFPreview', () => {
     const requiredProps: Props = {
         fileInfo: TestHelper.getFileInfoMock({extension: 'pdf'}),
-        fileUrl: 'https://pre-release.mattermost.com/api/v4/files/ips59w4w9jnfbrs3o94m1dbdie',
+        fileUrl: 'https://pre-release.2chats.com/api/v4/files/ips59w4w9jnfbrs3o94m1dbdie',
         scale: 1,
         handleBgClose: jest.fn(),
     };

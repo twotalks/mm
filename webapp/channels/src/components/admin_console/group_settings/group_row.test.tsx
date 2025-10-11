@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -13,7 +13,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id='group-id'
+                2chats_group_id='group-id'
                 has_syncables={true}
                 checked={false}
                 failed={false}
@@ -32,7 +32,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id='group-id'
+                2chats_group_id='group-id'
                 has_syncables={false}
                 checked={false}
                 failed={false}
@@ -51,7 +51,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id={undefined}
+                2chats_group_id={undefined}
                 has_syncables={undefined}
                 checked={false}
                 failed={false}
@@ -70,7 +70,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id={undefined}
+                2chats_group_id={undefined}
                 has_syncables={undefined}
                 checked={true}
                 failed={false}
@@ -89,7 +89,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id='group-id'
+                2chats_group_id='group-id'
                 has_syncables={undefined}
                 checked={false}
                 failed={true}
@@ -108,7 +108,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id={undefined}
+                2chats_group_id={undefined}
                 has_syncables={undefined}
                 checked={false}
                 failed={true}
@@ -128,7 +128,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id={undefined}
+                2chats_group_id={undefined}
                 has_syncables={undefined}
                 checked={false}
                 failed={false}
@@ -150,7 +150,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id={undefined}
+                2chats_group_id={undefined}
                 has_syncables={undefined}
                 checked={false}
                 failed={false}
@@ -173,7 +173,7 @@ describe('components/admin_console/group_settings/GroupRow', () => {
             <GroupRow
                 primary_key='primary_key'
                 name='name'
-                mattermost_group_id='group-id'
+                2chats_group_id='group-id'
                 has_syncables={undefined}
                 checked={false}
                 failed={false}

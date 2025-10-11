@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useCallback} from 'react';
@@ -6,10 +6,10 @@ import type {ReactNode} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {UserThread} from '@mattermost/types/threads';
+import type {UserThread} from '@2chats/types/threads';
 
-import {setThreadFollow, updateThreadRead, markLastPostInThreadAsUnread} from 'mattermost-redux/actions/threads';
-import {isPostFlagged} from 'mattermost-redux/selectors/entities/posts';
+import {setThreadFollow, updateThreadRead, markLastPostInThreadAsUnread} from '2chats-redux/actions/threads';
+import {isPostFlagged} from '2chats-redux/selectors/entities/posts';
 
 import {
     flagPost as savePost,

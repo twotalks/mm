@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
 import {connect} from 'react-redux';
 
-import {ReportDuration} from '@mattermost/types/reports';
+import {ReportDuration} from '@2chats/types/reports';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/common';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {getCurrentUser} from '2chats-redux/selectors/entities/common';
+import {getConfig} from '2chats-redux/selectors/entities/general';
 
 import {getUserCountForReporting, getUserReports, setAdminConsoleUsersManagementTableProperties} from 'actions/views/admin';
 import {adminConsoleUserManagementTablePropertiesInitialState} from 'reducers/views/admin';

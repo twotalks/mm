@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import debounce from 'lodash/debounce';
@@ -8,10 +8,10 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import {MagnifyIcon} from '@mattermost/compass-icons/components';
-import type {Group} from '@mattermost/types/groups';
+import {MagnifyIcon} from '@2chats/compass-icons/components';
+import type {Group} from '@2chats/types/groups';
 
-import {searchProfiles} from 'mattermost-redux/actions/users';
+import {searchProfiles} from '2chats-redux/actions/users';
 
 import {openModal} from 'actions/views/modals';
 import {setPopoverSearchTerm} from 'actions/views/search';

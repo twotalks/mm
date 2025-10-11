@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ReactNode} from 'react';
 import React, {useEffect} from 'react';
 
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 import ProfilePopover from 'components/profile_popover';
 import SharedUserIndicator from 'components/shared_user_indicator';

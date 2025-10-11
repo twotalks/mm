@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {GlobalState} from '@mattermost/types/store';
-import type {Team, TeamMembership, TeamStats} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {GlobalState} from '@2chats/types/store';
+import type {Team, TeamMembership, TeamStats} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import {Permissions} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getDataRetentionCustomPolicy} from 'mattermost-redux/selectors/entities/admin';
-import {contentFlaggingFeatureEnabled} from 'mattermost-redux/selectors/entities/content_flagging';
-import {getConfig, isCompatibleWithJoinViewTeamPermissions} from 'mattermost-redux/selectors/entities/general';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles_helpers';
-import {createIdsSelector} from 'mattermost-redux/utils/helpers';
-import {sortTeamsWithLocale, filterTeamsStartingWithTerm} from 'mattermost-redux/utils/team_utils';
-import {isTeamAdmin} from 'mattermost-redux/utils/user_utils';
+import {Permissions} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getDataRetentionCustomPolicy} from '2chats-redux/selectors/entities/admin';
+import {contentFlaggingFeatureEnabled} from '2chats-redux/selectors/entities/content_flagging';
+import {getConfig, isCompatibleWithJoinViewTeamPermissions} from '2chats-redux/selectors/entities/general';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles_helpers';
+import {createIdsSelector} from '2chats-redux/utils/helpers';
+import {sortTeamsWithLocale, filterTeamsStartingWithTerm} from '2chats-redux/utils/team_utils';
+import {isTeamAdmin} from '2chats-redux/utils/user_utils';
 
 import {isCollapsedThreadsEnabled} from './preferences';
 

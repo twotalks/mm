@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act, render, renderHook} from '@testing-library/react';
@@ -11,13 +11,13 @@ import {Provider} from 'react-redux';
 import {Router} from 'react-router-dom';
 import type {Reducer} from 'redux';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import configureStore from 'store';
 import globalStore from 'stores/redux_store';
 
 import WebSocketClient from 'client/web_websocket_client';
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import mockStore from 'tests/test_store';
 import {WebSocketContext} from 'utils/use_websocket';
 

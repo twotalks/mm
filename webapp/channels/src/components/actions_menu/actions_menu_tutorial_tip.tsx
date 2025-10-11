@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {TourTip} from '@mattermost/components';
+import {TourTip} from '@2chats/components';
 
 const translate = {x: 6, y: -16};
 

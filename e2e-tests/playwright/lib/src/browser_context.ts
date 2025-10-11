@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {writeFile} from 'node:fs/promises';
 
 import {Browser, BrowserContext, request} from '@playwright/test';
-import {UserProfile} from '@mattermost/types/users';
+import {UserProfile} from '@2chats/types/users';
 
 import {testConfig} from './test_config';
 import {pages} from './ui/pages';

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
 
-import type {Product} from '@mattermost/types/cloud';
-import type {ClientLicense} from '@mattermost/types/config';
+import type {Product} from '@2chats/types/cloud';
+import type {ClientLicense} from '@2chats/types/config';
 
 import {CloudProducts, getLicenseTier, LicenseSkus, SelfHostedProducts} from 'utils/constants';
 

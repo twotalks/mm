@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
@@ -7,17 +7,17 @@ import {withRouter} from 'react-router-dom';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {ClientConfig} from '@mattermost/types/config';
+import type {ClientConfig} from '@2chats/types/config';
 
-import {getTeams} from 'mattermost-redux/actions/teams';
-import {getTeamsUnreadStatuses} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {get} from 'mattermost-redux/selectors/entities/preferences';
+import {getTeams} from '2chats-redux/actions/teams';
+import {getTeamsUnreadStatuses} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {get} from '2chats-redux/selectors/entities/preferences';
 import {
     getCurrentTeamId,
     getJoinableTeamIds,
     getMyTeams,
-} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/selectors/entities/teams';
 
 import {switchTeam, updateTeamsOrderForUser} from 'actions/team_actions';
 import {getCurrentLocale} from 'selectors/i18n';

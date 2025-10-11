@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {DataRetentionCustomPolicy} from '@mattermost/types/data_retention';
-import type {Team} from '@mattermost/types/teams';
+import type {DataRetentionCustomPolicy} from '@2chats/types/data_retention';
+import type {Team} from '@2chats/types/teams';
 
-import {getDataRetentionCustomPolicyTeams, searchDataRetentionCustomPolicyTeams as searchTeams} from 'mattermost-redux/actions/admin';
-import {getDataRetentionCustomPolicy} from 'mattermost-redux/selectors/entities/admin';
-import {getTeamsInPolicy, searchTeamsInPolicy} from 'mattermost-redux/selectors/entities/teams';
-import {teamListToMap, filterTeamsStartingWithTerm} from 'mattermost-redux/utils/team_utils';
+import {getDataRetentionCustomPolicyTeams, searchDataRetentionCustomPolicyTeams as searchTeams} from '2chats-redux/actions/admin';
+import {getDataRetentionCustomPolicy} from '2chats-redux/selectors/entities/admin';
+import {getTeamsInPolicy, searchTeamsInPolicy} from '2chats-redux/selectors/entities/teams';
+import {teamListToMap, filterTeamsStartingWithTerm} from '2chats-redux/utils/team_utils';
 
 import {setTeamListSearch} from 'actions/views/search';
 

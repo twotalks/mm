@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,9 +7,9 @@ import React, {lazy} from 'react';
 import {Route, Switch, Redirect} from 'react-router-dom';
 import type {RouteComponentProps} from 'react-router-dom';
 
-import {setSystemEmojis} from 'mattermost-redux/actions/emojis';
-import {setUrl} from 'mattermost-redux/actions/general';
-import {Client4} from 'mattermost-redux/client';
+import {setSystemEmojis} from '2chats-redux/actions/emojis';
+import {setUrl} from '2chats-redux/actions/general';
+import {Client4} from '2chats-redux/client';
 
 import {temporarilySetPageLoadContext} from 'actions/telemetry_actions.jsx';
 import BrowserStore from 'stores/browser_store';
@@ -169,7 +169,7 @@ export default class Root extends React.PureComponent<Props, State> {
         }
 
         // Disable for Rainforest tests
-        if (window.location.hostname?.endsWith('.test.mattermost.com')) {
+        if (window.location.hostname?.endsWith('.test.2chats.com')) {
             return;
         }
 

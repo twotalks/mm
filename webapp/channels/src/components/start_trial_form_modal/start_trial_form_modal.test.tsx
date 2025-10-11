@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {BrowserRouter} from 'react-router-dom';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import {
     act,
@@ -27,7 +27,7 @@ describe('components/start_trial_form_modal/start_trial_form_modal', () => {
                     user1: {
                         id: 'user1',
                         roles: '',
-                        email: 'test@mattermost.com',
+                        email: 'test@2chats.com',
                     },
                 },
             },
@@ -86,7 +86,7 @@ describe('components/start_trial_form_modal/start_trial_form_modal', () => {
         );
 
         await waitFor(() => {
-            expect(screen.getByDisplayValue('test@mattermost.com')).toBeInTheDocument();
+            expect(screen.getByDisplayValue('test@2chats.com')).toBeInTheDocument();
         });
     });
 

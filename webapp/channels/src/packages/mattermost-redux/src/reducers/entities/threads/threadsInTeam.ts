@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 
-import type {Team} from '@mattermost/types/teams';
-import type {ThreadsState, UserThread, UserThreadWithPost} from '@mattermost/types/threads';
-import type {IDMappedObjects, RelationOneToMany} from '@mattermost/types/utilities';
+import type {Team} from '@2chats/types/teams';
+import type {ThreadsState, UserThread, UserThreadWithPost} from '@2chats/types/threads';
+import type {IDMappedObjects, RelationOneToMany} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {ChannelTypes, PostTypes, TeamTypes, ThreadTypes, UserTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {ChannelTypes, PostTypes, TeamTypes, ThreadTypes, UserTypes} from '2chats-redux/action_types';
 
 import type {ExtraData} from './types';
 

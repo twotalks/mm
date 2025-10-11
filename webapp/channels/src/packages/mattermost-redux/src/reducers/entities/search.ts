@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {Post} from '@mattermost/types/posts';
-import type {PreferenceType} from '@mattermost/types/preferences';
+import type {Post} from '@2chats/types/posts';
+import type {PreferenceType} from '@2chats/types/preferences';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {PostTypes, PreferenceTypes, SearchTypes, UserTypes} from 'mattermost-redux/action_types';
-import {Preferences} from 'mattermost-redux/constants';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {PostTypes, PreferenceTypes, SearchTypes, UserTypes} from '2chats-redux/action_types';
+import {Preferences} from '2chats-redux/constants';
 
 function results(state: string[] = [], action: MMReduxAction) {
     switch (action.type) {

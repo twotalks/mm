@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useState, useEffect} from 'react';
 import {useDispatch} from 'react-redux';
 
-import type {AccessControlPolicy} from '@mattermost/types/access_control';
-import type {Channel} from '@mattermost/types/channels';
+import type {AccessControlPolicy} from '@2chats/types/access_control';
+import type {Channel} from '@2chats/types/channels';
 
-import {getAccessControlPolicy} from 'mattermost-redux/actions/access_control';
+import {getAccessControlPolicy} from '2chats-redux/actions/access_control';
 
 import type {ActionFunc} from 'types/store';
 

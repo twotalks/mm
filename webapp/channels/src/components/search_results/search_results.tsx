@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,12 +6,12 @@ import React, {useEffect, useRef, useState} from 'react';
 import {useIntl, FormattedMessage, defineMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import type {FileSearchResultItem as FileSearchResultItemType} from '@mattermost/types/files';
-import type {Post} from '@mattermost/types/posts';
+import type {FileSearchResultItem as FileSearchResultItemType} from '@2chats/types/files';
+import type {Post} from '@2chats/types/posts';
 
-import {debounce} from 'mattermost-redux/actions/helpers';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {isDateLine, getDateForDateLine} from 'mattermost-redux/utils/post_list';
+import {debounce} from '2chats-redux/actions/helpers';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {isDateLine, getDateForDateLine} from '2chats-redux/utils/post_list';
 
 import {getFilesDropdownPluginMenuItems} from 'selectors/plugins';
 

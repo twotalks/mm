@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
 
-import type {AccessControlPolicy, CELExpressionError, AccessControlTestResult, AccessControlPoliciesResult, AccessControlPolicyChannelsResult, AccessControlVisualAST, AccessControlAttributes} from '@mattermost/types/access_control';
-import type {ClusterInfo, AnalyticsRow, SchemaMigration, LogFilterQuery} from '@mattermost/types/admin';
-import type {AppBinding, AppCallRequest, AppCallResponse} from '@mattermost/types/apps';
-import type {Audit} from '@mattermost/types/audits';
-import type {UserAutocomplete, AutocompleteSuggestion} from '@mattermost/types/autocomplete';
-import type {Bot, BotPatch} from '@mattermost/types/bots';
-import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@mattermost/types/channel_bookmarks';
-import type {ChannelCategory, OrderedChannelCategories} from '@mattermost/types/channel_categories';
+import type {AccessControlPolicy, CELExpressionError, AccessControlTestResult, AccessControlPoliciesResult, AccessControlPolicyChannelsResult, AccessControlVisualAST, AccessControlAttributes} from '@2chats/types/access_control';
+import type {ClusterInfo, AnalyticsRow, SchemaMigration, LogFilterQuery} from '@2chats/types/admin';
+import type {AppBinding, AppCallRequest, AppCallResponse} from '@2chats/types/apps';
+import type {Audit} from '@2chats/types/audits';
+import type {UserAutocomplete, AutocompleteSuggestion} from '@2chats/types/autocomplete';
+import type {Bot, BotPatch} from '@2chats/types/bots';
+import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@2chats/types/channel_bookmarks';
+import type {ChannelCategory, OrderedChannelCategories} from '@2chats/types/channel_categories';
 import type {
     Channel,
     ChannelMemberCountsByGroup,
@@ -24,9 +24,9 @@ import type {
     ChannelWithTeamData,
     ChannelSearchOpts,
     ServerChannel,
-} from '@mattermost/types/channels';
-import type {Options, StatusOK, ClientResponse, FetchPaginatedThreadOptions, OptsSignalExt} from '@mattermost/types/client4';
-import {LogLevel} from '@mattermost/types/client4';
+} from '@2chats/types/channels';
+import type {Options, StatusOK, ClientResponse, FetchPaginatedThreadOptions, OptsSignalExt} from '@2chats/types/client4';
+import {LogLevel} from '@2chats/types/client4';
 import type {
     Address,
     Product,
@@ -40,8 +40,8 @@ import type {
     NewsletterRequestBody,
     Installation,
     PreviewModalContentData,
-} from '@mattermost/types/cloud';
-import type {Compliance} from '@mattermost/types/compliance';
+} from '@2chats/types/cloud';
+import type {Compliance} from '@2chats/types/compliance';
 import type {
     ClientConfig,
     ClientLicense,
@@ -54,19 +54,19 @@ import type {
     AllowedIPRange,
     FetchIPResponse,
     LdapSettings,
-} from '@mattermost/types/config';
-import type {ContentFlaggingConfig} from '@mattermost/types/content_flagging';
+} from '@2chats/types/config';
+import type {ContentFlaggingConfig} from '@2chats/types/content_flagging';
 import type {
     DataRetentionCustomPolicies,
     CreateDataRetentionCustomPolicy,
     PatchDataRetentionCustomPolicy,
     GetDataRetentionCustomPoliciesRequest,
-} from '@mattermost/types/data_retention';
-import type {Draft} from '@mattermost/types/drafts';
-import type {CustomEmoji} from '@mattermost/types/emojis';
-import type {ServerError} from '@mattermost/types/errors';
-import type {FileInfo, FileUploadResponse, FileSearchResults} from '@mattermost/types/files';
-import type {SystemSetting} from '@mattermost/types/general';
+} from '@2chats/types/data_retention';
+import type {Draft} from '@2chats/types/drafts';
+import type {CustomEmoji} from '@2chats/types/emojis';
+import type {ServerError} from '@2chats/types/errors';
+import type {FileInfo, FileUploadResponse, FileSearchResults} from '@2chats/types/files';
+import type {SystemSetting} from '@2chats/types/general';
 import type {
     Group,
     GroupPatch,
@@ -82,8 +82,8 @@ import type {
     GetGroupsForUserParams,
     GroupStats,
     GroupMember,
-} from '@mattermost/types/groups';
-import type {PostActionResponse} from '@mattermost/types/integration_actions';
+} from '@2chats/types/groups';
+import type {PostActionResponse} from '@2chats/types/integration_actions';
 import type {
     Command,
     CommandArgs,
@@ -95,39 +95,39 @@ import type {
     OutgoingOAuthConnection,
     OutgoingWebhook,
     SubmitDialogResponse,
-} from '@mattermost/types/integrations';
-import type {Job, JobType, JobTypeBase} from '@mattermost/types/jobs';
-import type {ServerLimits} from '@mattermost/types/limits';
+} from '@2chats/types/integrations';
+import type {Job, JobType, JobTypeBase} from '@2chats/types/jobs';
+import type {ServerLimits} from '@2chats/types/limits';
 import type {
     MarketplaceApp,
     MarketplacePlugin,
-} from '@mattermost/types/marketplace';
-import type {MfaSecret} from '@mattermost/types/mfa';
+} from '@2chats/types/marketplace';
+import type {MfaSecret} from '@2chats/types/mfa';
 import type {
     ClientPluginManifest,
     PluginManifest,
     PluginsResponse,
     PluginStatus,
-} from '@mattermost/types/plugins';
-import type {Post, PostList, PostSearchResults, PostsUsageResponse, TeamsUsageResponse, PaginatedPostList, FilesUsageResponse, PostAcknowledgement, PostAnalytics, PostInfo} from '@mattermost/types/posts';
-import type {PreferenceType} from '@mattermost/types/preferences';
-import type {ProductNotices} from '@mattermost/types/product_notices';
+} from '@2chats/types/plugins';
+import type {Post, PostList, PostSearchResults, PostsUsageResponse, TeamsUsageResponse, PaginatedPostList, FilesUsageResponse, PostAcknowledgement, PostAnalytics, PostInfo} from '@2chats/types/posts';
+import type {PreferenceType} from '@2chats/types/preferences';
+import type {ProductNotices} from '@2chats/types/product_notices';
 import type {
     NameMappedPropertyFields,
     UserPropertyField,
     UserPropertyFieldPatch,
     PropertyValue,
-} from '@mattermost/types/properties';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {RemoteCluster, RemoteClusterAcceptInvite, RemoteClusterPatch, RemoteClusterWithPassword} from '@mattermost/types/remote_clusters';
-import type {UserReport, UserReportFilter, UserReportOptions} from '@mattermost/types/reports';
-import type {Role} from '@mattermost/types/roles';
-import type {SamlCertificateStatus, SamlMetadataResponse} from '@mattermost/types/saml';
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
-import type {Scheme} from '@mattermost/types/schemes';
-import type {Session} from '@mattermost/types/sessions';
-import type {CompleteOnboardingRequest} from '@mattermost/types/setup';
-import type {RemoteClusterInfo, SharedChannelRemote} from '@mattermost/types/shared_channels';
+} from '@2chats/types/properties';
+import type {Reaction} from '@2chats/types/reactions';
+import type {RemoteCluster, RemoteClusterAcceptInvite, RemoteClusterPatch, RemoteClusterWithPassword} from '@2chats/types/remote_clusters';
+import type {UserReport, UserReportFilter, UserReportOptions} from '@2chats/types/reports';
+import type {Role} from '@2chats/types/roles';
+import type {SamlCertificateStatus, SamlMetadataResponse} from '@2chats/types/saml';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
+import type {Scheme} from '@2chats/types/schemes';
+import type {Session} from '@2chats/types/sessions';
+import type {CompleteOnboardingRequest} from '@2chats/types/setup';
+import type {RemoteClusterInfo, SharedChannelRemote} from '@2chats/types/shared_channels';
 import type {
     GetTeamMembersOpts,
     Team,
@@ -140,9 +140,9 @@ import type {
     TeamSearchOpts,
     PagedTeamSearchOpts,
     NotPagedTeamSearchOpts,
-} from '@mattermost/types/teams';
-import type {TermsOfService} from '@mattermost/types/terms_of_service';
-import type {UserThreadList, UserThread, UserThreadWithPost} from '@mattermost/types/threads';
+} from '@2chats/types/teams';
+import type {TermsOfService} from '@2chats/types/terms_of_service';
+import type {UserThreadList, UserThread, UserThreadWithPost} from '@2chats/types/threads';
 import type {
     AuthChangeResponse,
     UserAccessToken,
@@ -151,8 +151,8 @@ import type {
     UserStatus,
     GetFilteredUsersStatsOpts,
     UserCustomStatus,
-} from '@mattermost/types/users';
-import type {DeepPartial, PartialExcept, RelationOneToOne} from '@mattermost/types/utilities';
+} from '@2chats/types/users';
+import type {DeepPartial, PartialExcept, RelationOneToOne} from '@2chats/types/utilities';
 
 import {cleanUrlForLogging} from './errors';
 import {buildQueryString} from './helpers';
@@ -274,7 +274,7 @@ export default class Client4 {
     }
 
     getAppsProxyRoute() {
-        return `${this.url}/plugins/com.mattermost.apps`;
+        return `${this.url}/plugins/com.2chats.apps`;
     }
 
     getUsersRoute() {
@@ -4279,7 +4279,7 @@ export default class Client4 {
 
     getCallsChannelState = (channelId: string) => {
         return this.doFetch<{enabled: boolean; id: string}>(
-            `${this.url}/plugins/${'com.mattermost.calls'}/${channelId}`,
+            `${this.url}/plugins/${'com.2chats.calls'}/${channelId}`,
             {method: 'get'},
         );
     };

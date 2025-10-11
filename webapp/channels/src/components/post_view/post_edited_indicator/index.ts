@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/common';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getBool} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/common';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {getBool} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
 
 import {openShowEditHistory} from 'actions/views/rhs';
 

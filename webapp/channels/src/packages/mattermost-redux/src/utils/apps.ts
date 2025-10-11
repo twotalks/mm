@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppBinding, AppField, AppForm} from '@mattermost/types/apps';
+import type {AppBinding, AppField, AppForm} from '@2chats/types/apps';
 
-import {AppBindingLocations, AppFieldTypes} from 'mattermost-redux/constants/apps';
+import {AppBindingLocations, AppFieldTypes} from '2chats-redux/constants/apps';
 
 export function cleanBinding(binding: AppBinding, topLocation: string) {
     cleanBindingRec(binding, topLocation, 0);

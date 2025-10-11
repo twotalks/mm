@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import type {Post} from '@mattermost/types/posts';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Post} from '@2chats/types/posts';
+import type {UserProfile} from '@2chats/types/users';
 
-import {makeGetChannel} from 'mattermost-redux/selectors/entities/channels';
+import {makeGetChannel} from '2chats-redux/selectors/entities/channels';
 import {
     getUser as selectUser,
     makeGetDisplayName,
-} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/users';
 
 import Avatar from 'components/widgets/users/avatar/avatar';
 

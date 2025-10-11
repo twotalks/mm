@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,15 +6,15 @@ import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {EmoticonPlusOutlineIcon, InformationOutlineIcon} from '@mattermost/compass-icons/components';
-import type {Emoji} from '@mattermost/types/emojis';
-import type {Post} from '@mattermost/types/posts';
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
-import {scheduledPostToPost} from '@mattermost/types/schedule_post';
+import {EmoticonPlusOutlineIcon, InformationOutlineIcon} from '@2chats/compass-icons/components';
+import type {Emoji} from '@2chats/types/emojis';
+import type {Post} from '@2chats/types/posts';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
+import {scheduledPostToPost} from '@2chats/types/schedule_post';
 
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {getEmojiName} from 'mattermost-redux/utils/emoji_utils';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {getEmojiName} from '2chats-redux/utils/emoji_utils';
 
 import {openModal} from 'actions/views/modals';
 import {getConnectionId} from 'selectors/general';

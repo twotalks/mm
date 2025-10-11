@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {AccountOutlineIcon} from '@mattermost/compass-icons/components';
-import type {UserProfile} from '@mattermost/types/users';
+import {AccountOutlineIcon} from '@2chats/compass-icons/components';
+import type {UserProfile} from '@2chats/types/users';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {getInt} from 'mattermost-redux/selectors/entities/preferences';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {getInt} from '2chats-redux/selectors/entities/preferences';
 
 import {openModal} from 'actions/views/modals';
 

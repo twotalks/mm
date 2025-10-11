@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -117,7 +117,7 @@ function TextboxLinks({
             {previewLink}
             <ExternalLink
                 location='textbox_links'
-                href={'https://docs.mattermost.com/collaborate/format-messages.html'}
+                href={'https://docs.2chats.com/collaborate/format-messages.html'}
                 className='textbox-help-link'
             >
                 <FormattedMessage

@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {renameCategory} from 'mattermost-redux/actions/channel_categories';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+import {renameCategory} from '2chats-redux/actions/channel_categories';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import {createCategory} from 'actions/views/channel_sidebar';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -9,7 +9,7 @@ import {
     getCloudProducts,
     getCloudSubscription,
     getSubscriptionProduct,
-} from 'mattermost-redux/selectors/entities/cloud';
+} from '2chats-redux/selectors/entities/cloud';
 
 import useGetLimits from 'components/common/hooks/useGetLimits';
 import useGetUsage from 'components/common/hooks/useGetUsage';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {createIntl} from 'react-intl';
@@ -79,6 +79,6 @@ describe('AdminConsoleIndex.generateIndex', () => {
         const idx = generateIndex(AdminDefinition, intl, {[samplePlugin1.id]: samplePlugin1, [samplePlugin2.id]: samplePlugin2});
 
         expect(idx.search('random')).toEqual(['plugin_Some-random-plugin', 'site_config/public_links']);
-        expect(idx.search('autolink')).toEqual(['plugin_mattermost-autolink']);
+        expect(idx.search('autolink')).toEqual(['plugin_2chats-autolink']);
     });
 });

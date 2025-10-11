@@ -15,17 +15,17 @@
         "allowSyntheticDefaultImports": true,
         "jsx": "react",
         "outDir": "./lib",
-        "rootDir": "../../channels/src/packages/mattermost-redux/src",
+        "rootDir": "../../channels/src/packages/2chats-redux/src",
         "composite": true,
         "useUnknownInCatchVariables": false,
         "skipLibCheck": true,
         "tsBuildInfoFile": "tsconfig.tsbuildinfo",
         "paths": {
-            "mattermost-redux/*": ["../../channels/src/packages/mattermost-redux/src/*"]
+            "2chats-redux/*": ["../../channels/src/packages/2chats-redux/src/*"]
         }
     },
     "include": [
-        "../../channels/src/packages/mattermost-redux/src/**/*"
+        "../../channels/src/packages/2chats-redux/src/**/*"
     ],
     "exclude": [
         "../../**/*.test.*"

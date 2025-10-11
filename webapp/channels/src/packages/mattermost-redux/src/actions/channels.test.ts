@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import type {IncomingWebhook, OutgoingWebhook} from '@mattermost/types/integrations';
+import type {IncomingWebhook, OutgoingWebhook} from '@2chats/types/integrations';
 
-import {UserTypes} from 'mattermost-redux/action_types';
-import * as Actions from 'mattermost-redux/actions/channels';
-import {createIncomingHook, createOutgoingHook} from 'mattermost-redux/actions/integrations';
-import {getProfilesByIds, loadMe} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
+import {UserTypes} from '2chats-redux/action_types';
+import * as Actions from '2chats-redux/actions/channels';
+import {createIncomingHook, createOutgoingHook} from '2chats-redux/actions/integrations';
+import {getProfilesByIds, loadMe} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';

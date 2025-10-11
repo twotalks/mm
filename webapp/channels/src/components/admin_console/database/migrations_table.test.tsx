@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act, screen, waitFor} from '@testing-library/react';
@@ -6,9 +6,9 @@ import {shallow} from 'enzyme';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {SchemaMigration} from '@mattermost/types/admin';
+import type {SchemaMigration} from '@2chats/types/admin';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 

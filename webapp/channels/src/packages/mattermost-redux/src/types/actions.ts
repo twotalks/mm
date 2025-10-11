@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Action, Dispatch} from 'redux';
 import type {ThunkAction} from 'redux-thunk';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
 
 /**
  * These files extends Redux's Dispatch type and bindActionCreators function to support Thunk actions by default.

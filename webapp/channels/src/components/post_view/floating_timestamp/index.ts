@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import * as PostListUtils from 'mattermost-redux/utils/post_list';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import * as PostListUtils from '2chats-redux/utils/post_list';
 
 import {getToastStatus} from 'selectors/views/channel';
 import {getThreadToastStatus} from 'selectors/views/threads';

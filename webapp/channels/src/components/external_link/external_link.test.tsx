@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import {renderWithContext, screen} from 'tests/react_testing_utils';
 
@@ -30,7 +30,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com'
+                href='https://2chats.com'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -42,7 +42,7 @@ describe('components/external_link', () => {
         expect(linkElement).toBeInTheDocument();
         expect(linkElement).toHaveAttribute('target', '_blank');
         expect(linkElement).toHaveAttribute('rel', 'noopener noreferrer');
-        expect(linkElement).toHaveAttribute('href', expect.stringContaining('https://mattermost.com'));
+        expect(linkElement).toHaveAttribute('href', expect.stringContaining('https://2chats.com'));
     });
 
     it('should attach parameters', () => {
@@ -61,7 +61,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com'
+                href='https://2chats.com'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -72,7 +72,7 @@ describe('components/external_link', () => {
 
         expect(linkElement).toHaveAttribute(
             'href',
-            expect.stringMatching('utm_source=mattermost&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid='),
+            expect.stringMatching('utm_source=2chats&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid='),
         );
     });
 
@@ -97,7 +97,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com'
+                href='https://2chats.com'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -126,7 +126,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com?test=true'
+                href='https://2chats.com?test=true'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -135,11 +135,11 @@ describe('components/external_link', () => {
 
         expect(screen.queryByText('Click Me')).toHaveAttribute(
             'href',
-            'https://mattermost.com/?utm_source=mattermost&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=&test=true',
+            'https://2chats.com/?utm_source=2chats&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=&test=true',
         );
     });
 
-    it("should not attach parameters if href isn't *.mattermost.com enabled", () => {
+    it("should not attach parameters if href isn't *.2chats.com enabled", () => {
         const state = {
             ...initialState,
             entities: {
@@ -164,7 +164,7 @@ describe('components/external_link', () => {
 
         expect(screen.queryByText('Click Me')).not.toHaveAttribute(
             'href',
-            'utm_source=mattermost&utm_medium=in-product-cloud&utm_content=&uid=currentUserId&sid=',
+            'utm_source=2chats&utm_medium=in-product-cloud&utm_content=&uid=currentUserId&sid=',
         );
     });
 
@@ -219,7 +219,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com#desktop'
+                href='https://2chats.com#desktop'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -228,7 +228,7 @@ describe('components/external_link', () => {
 
         expect(screen.queryByText('Click Me')).toHaveAttribute(
             'href',
-            'https://mattermost.com/?utm_source=mattermost&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=#desktop',
+            'https://2chats.com/?utm_source=2chats&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=#desktop',
         );
     });
 });

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen, fireEvent} from '@testing-library/react';
 import React from 'react';
 
-import type {GlobalState} from '@mattermost/types/store';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {GlobalState} from '@2chats/types/store';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
@@ -24,8 +24,8 @@ jest.mock('utils/utils', () => {
     };
 });
 
-jest.mock('mattermost-redux/utils/file_utils', () => {
-    const original = jest.requireActual('mattermost-redux/utils/file_utils');
+jest.mock('2chats-redux/utils/file_utils', () => {
+    const original = jest.requireActual('2chats-redux/utils/file_utils');
     return {
         ...original,
         getFileThumbnailUrl: (fileId: string) => fileId,

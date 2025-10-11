@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {FileInfo} from '@mattermost/types/files';
-import type {PostPriority} from '@mattermost/types/posts';
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
+import type {FileInfo} from '@2chats/types/files';
+import type {PostPriority} from '@2chats/types/posts';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
 
 export type DraftInfo = {
     id: string;

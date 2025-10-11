@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState} from 'react';
@@ -6,10 +6,10 @@ import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import type {Placement} from 'tippy.js';
 
-import {TourTip, useMeasurePunchouts} from '@mattermost/components';
+import {TourTip, useMeasurePunchouts} from '@2chats/components';
 
-import {setNewChannelWithBoardPreference} from 'mattermost-redux/actions/boards';
-import {Preferences} from 'mattermost-redux/constants';
+import {setNewChannelWithBoardPreference} from '2chats-redux/actions/boards';
+import {Preferences} from '2chats-redux/constants';
 
 import {showNewChannelWithBoardPulsatingDot} from 'selectors/plugins';
 

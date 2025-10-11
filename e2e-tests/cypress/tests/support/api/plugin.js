@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import * as TIMEOUTS from '../../fixtures/timeouts';
 
 // *****************************************************************************
 // Plugins
-// https://api.mattermost.com/#tag/plugins
+// https://api.2chats.com/#tag/plugins
 // *****************************************************************************
 
 Cypress.Commands.add('apiGetAllPlugins', () => {
@@ -136,17 +136,17 @@ Cypress.Commands.add('apiDisablePluginById', (pluginId) => {
 
 const prepackagedPlugins = [
     'antivirus',
-    'mattermost-autolink',
-    'com.mattermost.aws-sns',
-    'com.mattermost.plugin-channel-export',
-    'com.mattermost.custom-attributes',
+    '2chats-autolink',
+    'com.2chats.aws-sns',
+    'com.2chats.plugin-channel-export',
+    'com.2chats.custom-attributes',
     'github',
-    'com.github.manland.mattermost-plugin-gitlab',
-    'com.mattermost.plugin-incident-management',
+    'com.github.manland.2chats-plugin-gitlab',
+    'com.2chats.plugin-incident-management',
     'jenkins',
     'jira',
-    'com.mattermost.nps',
-    'com.mattermost.welcomebot',
+    'com.2chats.nps',
+    'com.2chats.welcomebot',
     'zoom',
     'playbooks',
 ];

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -7,17 +7,17 @@ import React from 'react';
 import type {ComponentProps} from 'react';
 import type {match} from 'react-router-dom';
 
-import {CollapsedThreads} from '@mattermost/types/config';
+import {CollapsedThreads} from '@2chats/types/config';
 
-import {getPostThread} from 'mattermost-redux/actions/posts';
-import {Client4} from 'mattermost-redux/client';
-import {Preferences} from 'mattermost-redux/constants';
-import * as Channels from 'mattermost-redux/selectors/entities/channels';
+import {getPostThread} from '2chats-redux/actions/posts';
+import {Client4} from '2chats-redux/client';
+import {Preferences} from '2chats-redux/constants';
+import * as Channels from '2chats-redux/selectors/entities/channels';
 
 import {focusPost} from 'components/permalink_view/actions';
 import PermalinkView from 'components/permalink_view/permalink_view';
 
-import TestHelper from 'packages/mattermost-redux/test/test_helper';
+import TestHelper from 'packages/2chats-redux/test/test_helper';
 import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 import {act, waitFor} from 'tests/react_testing_utils';
 import mockStore from 'tests/test_store';
@@ -37,7 +37,7 @@ jest.mock('actions/views/rhs.ts', () => ({
     }),
 }));
 
-jest.mock('mattermost-redux/actions/posts', () => ({
+jest.mock('2chats-redux/actions/posts', () => ({
     getPostThread: jest.fn((postId) => {
         const post = {id: 'postid1', message: 'some message', channel_id: 'channelid1'};
         const post2 = {id: 'postid2', message: 'some message', channel_id: 'channelid2'};
@@ -65,11 +65,11 @@ jest.mock('mattermost-redux/actions/posts', () => ({
     }),
 }));
 
-jest.mock('mattermost-redux/actions/users', () => ({
+jest.mock('2chats-redux/actions/users', () => ({
     getMissingProfilesByIds: (userIds: string[]) => ({type: 'MOCK_GET_MISSING_PROFILES', userIds}),
 }));
 
-jest.mock('mattermost-redux/actions/channels', () => ({
+jest.mock('2chats-redux/actions/channels', () => ({
     selectChannel: (...args: any) => ({type: 'MOCK_SELECT_CHANNEL', args}),
     joinChannel: (...args: any) => ({type: 'MOCK_JOIN_CHANNEL', args}),
     getChannelStats: (...args: any) => ({type: 'MOCK_GET_CHANNEL_STATS', args}),

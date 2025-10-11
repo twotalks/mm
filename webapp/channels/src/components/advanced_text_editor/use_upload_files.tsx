@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useRef, useState} from 'react';
 import {useSelector} from 'react-redux';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {FileInfo} from '@mattermost/types/files';
+import type {ServerError} from '@2chats/types/errors';
+import type {FileInfo} from '@2chats/types/files';
 
-import {sortFileInfos} from 'mattermost-redux/utils/file_utils';
+import {sortFileInfos} from '2chats-redux/utils/file_utils';
 
 import {getCurrentLocale} from 'selectors/i18n';
 

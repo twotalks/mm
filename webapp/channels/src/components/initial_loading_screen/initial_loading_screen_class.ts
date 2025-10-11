@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {Measure, measureAndReport} from 'utils/performance_telemetry';
@@ -36,7 +36,7 @@ export class InitialLoadingScreenClass {
 
     private init() {
         if (isDesktopApp()) {
-            // Let Mattermost desktop handle the loading screen
+            // Let 2CHATS desktop handle the loading screen
             this.destroy();
             return;
         }

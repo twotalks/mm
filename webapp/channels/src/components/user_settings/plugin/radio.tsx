@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState} from 'react';
 import {useSelector} from 'react-redux';
 
-import {get as getPreference} from 'mattermost-redux/selectors/entities/preferences';
+import {get as getPreference} from '2chats-redux/selectors/entities/preferences';
 
 import Markdown from 'components/markdown';
 

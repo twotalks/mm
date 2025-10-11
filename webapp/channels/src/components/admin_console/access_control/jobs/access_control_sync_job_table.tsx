@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useEffect} from 'react';
 
-import type {JobType, JobTypeBase, Job} from '@mattermost/types/jobs';
+import type {JobType, JobTypeBase, Job} from '@2chats/types/jobs';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import JobsTable from 'components/admin_console/jobs';
 

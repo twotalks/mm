@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage, FormattedMessage, injectIntl} from 'react-intl';
 import type {IntlShape} from 'react-intl';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {isEmail} from 'mattermost-redux/utils/helpers';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {isEmail} from '2chats-redux/utils/helpers';
 
 import BackButton from 'components/common/back_button';
 import Input from 'components/widgets/inputs/input/input';
@@ -39,7 +39,7 @@ export class PasswordResetSendLink extends React.PureComponent<Props, State> {
                 id: 'password_form.pageTitle',
                 defaultMessage: 'Password Reset | {siteName}',
             },
-            {siteName: siteName || 'Mattermost'},
+            {siteName: siteName || '2CHATS'},
         );
     }
 

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import {MarkAsUnreadIcon} from '@mattermost/compass-icons/components';
+import {MarkAsUnreadIcon} from '@2chats/compass-icons/components';
 
 import {openModal} from 'actions/views/modals';
 

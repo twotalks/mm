@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {Preferences} from 'mattermost-redux/constants';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/common';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {get as getPreference} from 'mattermost-redux/selectors/entities/preferences';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {Preferences} from '2chats-redux/constants';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/common';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {get as getPreference} from '2chats-redux/selectors/entities/preferences';
 
 import EmailNotificationSetting from './email_notification_setting';
 

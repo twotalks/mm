@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen} from '@testing-library/react';
@@ -6,12 +6,12 @@ import {screen} from '@testing-library/react';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import type {UserProfile} from '@mattermost/types/users';
-import {CustomStatusDuration} from '@mattermost/types/users';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {UserProfile} from '@2chats/types/users';
+import {CustomStatusDuration} from '@2chats/types/users';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import {Client4} from 'mattermost-redux/client';
-import {General, Permissions} from 'mattermost-redux/constants';
+import {Client4} from '2chats-redux/client';
+import {General, Permissions} from '2chats-redux/constants';
 
 import {act, renderWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
@@ -21,9 +21,9 @@ import type {GlobalState} from 'types/store';
 
 import ProfilePopover from './profile_popover';
 
-jest.mock('@mattermost/client', () => ({
-    ...jest.requireActual('@mattermost/client'),
-    Client4: class MockClient4 extends jest.requireActual('@mattermost/client').Client4 {
+jest.mock('@2chats/client', () => ({
+    ...jest.requireActual('@2chats/client'),
+    Client4: class MockClient4 extends jest.requireActual('@2chats/client').Client4 {
         getCallsChannelState = jest.fn();
         getUserCustomProfileAttributesValues = jest.fn();
     },
@@ -132,7 +132,7 @@ function renderWithPluginReducers(
     o?: Parameters<typeof renderWithContext>[2],
 ): ReturnType<typeof renderWithContext> {
     const options = o || {};
-    options.pluginReducers = ['plugins-com.mattermost.calls'];
+    options.pluginReducers = ['plugins-com.2chats.calls'];
     return renderWithContext(c, s, options);
 }
 function getBasePropsAndState(): [Props, DeepPartial<GlobalState>] {
@@ -236,14 +236,14 @@ function getBasePropsAndState(): [Props, DeepPartial<GlobalState>] {
                 CallButton: [{}],
             },
             plugins: {
-                'com.mattermost.calls': {
+                'com.2chats.calls': {
                     version: '0.4.2',
                 },
             },
         },
         // eslint-disable-next-line @typescript-eslint/ban-ts-comment
         // @ts-ignore
-        'plugins-com.mattermost.calls': {
+        'plugins-com.2chats.calls': {
             sessions: {},
             callsConfig: {
                 DefaultEnabled: true,
@@ -486,12 +486,12 @@ describe('components/ProfilePopover', () => {
 
         // Type assertion needed for dynamic plugin state access
         (initialState as DeepPartial<GlobalState> & {
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions: Record<string, unknown>;
                 channels?: Record<string, {enabled: boolean}>;
                 callsConfig?: {DefaultEnabled: boolean};
             };
-        })['plugins-com.mattermost.calls'].sessions = {dmChannelId: {currentUser: {user_id: 'currentUser'}}};
+        })['plugins-com.2chats.calls'].sessions = {dmChannelId: {currentUser: {user_id: 'currentUser'}}};
 
         renderWithPluginReducers(<ProfilePopover {...props}/>, initialState);
         const button = (await screen.findByLabelText('Call with user is ongoing')).closest('button');
@@ -503,12 +503,12 @@ describe('components/ProfilePopover', () => {
 
         // Type assertion needed for dynamic plugin state access
         (initialState as DeepPartial<GlobalState> & {
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions?: Record<string, unknown>;
                 channels: Record<string, {enabled: boolean}>;
                 callsConfig?: {DefaultEnabled: boolean};
             };
-        })['plugins-com.mattermost.calls'].channels = {dmChannelId: {enabled: false}};
+        })['plugins-com.2chats.calls'].channels = {dmChannelId: {enabled: false}};
 
         renderWithPluginReducers(<ProfilePopover {...props}/>, initialState);
         await act(async () => {
@@ -522,12 +522,12 @@ describe('components/ProfilePopover', () => {
 
         // Type assertion needed for dynamic plugin state access
         (initialState as DeepPartial<GlobalState> & {
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions?: Record<string, unknown>;
                 channels?: Record<string, {enabled: boolean}>;
                 callsConfig: {DefaultEnabled: boolean};
             };
-        })['plugins-com.mattermost.calls'].callsConfig = {DefaultEnabled: false};
+        })['plugins-com.2chats.calls'].callsConfig = {DefaultEnabled: false};
 
         renderWithPluginReducers(<ProfilePopover {...props}/>, initialState);
         await act(async () => {
@@ -540,21 +540,21 @@ describe('components/ProfilePopover', () => {
 
         // Type assertion needed for dynamic plugin state access
         (initialState as DeepPartial<GlobalState> & {
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions?: Record<string, unknown>;
                 channels?: Record<string, {enabled: boolean}>;
                 callsConfig: {DefaultEnabled: boolean};
             };
-        })['plugins-com.mattermost.calls'].callsConfig = {DefaultEnabled: false};
+        })['plugins-com.2chats.calls'].callsConfig = {DefaultEnabled: false};
 
         // Set channels
         (initialState as DeepPartial<GlobalState> & {
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions?: Record<string, unknown>;
                 channels: Record<string, {enabled: boolean}>;
                 callsConfig?: {DefaultEnabled: boolean};
             };
-        })['plugins-com.mattermost.calls'].channels = {dmChannelId: {enabled: true}};
+        })['plugins-com.2chats.calls'].channels = {dmChannelId: {enabled: true}};
 
         renderWithPluginReducers(<ProfilePopover {...props}/>, initialState);
         await act(async () => {
@@ -567,12 +567,12 @@ describe('components/ProfilePopover', () => {
 
         // Type assertion needed for dynamic plugin state access
         (initialState as DeepPartial<GlobalState> & {
-            'plugins-com.mattermost.calls': {
+            'plugins-com.2chats.calls': {
                 sessions?: Record<string, unknown>;
                 channels?: Record<string, {enabled: boolean}>;
                 callsConfig: {DefaultEnabled: boolean};
             };
-        })['plugins-com.mattermost.calls'].callsConfig = {DefaultEnabled: false};
+        })['plugins-com.2chats.calls'].callsConfig = {DefaultEnabled: false};
         initialState.entities = {
             ...initialState.entities!,
             users: {

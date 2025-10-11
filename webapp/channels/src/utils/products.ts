@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useSelector} from 'react-redux';
 import {useLocation, matchPath} from 'react-router-dom';
 
-import type {Product} from '@mattermost/types/cloud';
-import type {ProductIdentifier, ProductScope} from '@mattermost/types/products';
+import type {Product} from '@2chats/types/cloud';
+import type {ProductIdentifier, ProductScope} from '@2chats/types/products';
 
 import {selectProducts, selectCurrentProductId, selectCurrentProduct} from 'selectors/products';
 

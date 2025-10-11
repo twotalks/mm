@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useEffect, useState} from 'react';
 import {useDispatch} from 'react-redux';
 
-import {getFilteredUsersStats} from 'mattermost-redux/actions/users';
+import {getFilteredUsersStats} from '2chats-redux/actions/users';
 
 const useGetTotalUsersNoBots = (includeInactive = false): number => {
     const dispatch = useDispatch();

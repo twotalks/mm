@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {InformationOutlineIcon} from '@mattermost/compass-icons/components';
+import {InformationOutlineIcon} from '@2chats/compass-icons/components';
 
 import ExternalLink from 'components/external_link';
 import type {Notice} from 'components/system_notice/types';
@@ -31,7 +31,7 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from 2CHATS'
             />
         ),
         body: (
@@ -41,7 +41,7 @@ const notices: Notice[] = [
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
-                            href='https://api.mattermost.com/#tag/APIv3-Deprecation'
+                            href='https://api.2chats.com/#tag/APIv3-Deprecation'
                             location='system_notices'
                         >
                             {msg}
@@ -64,13 +64,13 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from 2CHATS'
             />
         ),
         body: (
             <FormattedMessage
                 id='system_notice.body.permissions'
-                defaultMessage='Some policy and permission System Console settings have moved with the release of <link>advanced permissions</link> into Mattermost Free and Professional.'
+                defaultMessage='Some policy and permission System Console settings have moved with the release of <link>advanced permissions</link> into 2CHATS Free and Professional.'
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
@@ -103,7 +103,7 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from 2CHATS'
             />
         ),
         body: (
@@ -113,7 +113,7 @@ const notices: Notice[] = [
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
-                            href='https://mattermost.com/performance'
+                            href='https://2chats.com/performance'
                             location='system_notices'
                         >
                             {msg}
@@ -147,7 +147,7 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from 2CHATS'
             />
         ),
         allowForget: false,
@@ -158,7 +158,7 @@ const notices: Notice[] = [
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
-                            href='https://forum.mattermost.com/t/mattermost-is-dropping-support-for-internet-explorer-ie11-in-v5-16/7575'
+                            href='https://forum.2chats.com/t/2chats-is-dropping-support-for-internet-explorer-ie11-in-v5-16/7575'
                             location='system_notices'
                         >
                             {msg}

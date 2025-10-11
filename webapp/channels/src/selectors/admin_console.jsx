@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import cloneDeep from 'lodash/cloneDeep';
 
-import Permissions from 'mattermost-redux/constants/permissions';
-import {ResourceToSysConsolePermissionsTable, RESOURCE_KEYS} from 'mattermost-redux/constants/permissions_sysconsole';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getMySystemPermissions, haveISystemPermission} from 'mattermost-redux/selectors/entities/roles_helpers';
+import Permissions from '2chats-redux/constants/permissions';
+import {ResourceToSysConsolePermissionsTable, RESOURCE_KEYS} from '2chats-redux/constants/permissions_sysconsole';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {getMySystemPermissions, haveISystemPermission} from '2chats-redux/selectors/entities/roles_helpers';
 
 import AdminDefinition from 'components/admin_console/admin_definition';
 

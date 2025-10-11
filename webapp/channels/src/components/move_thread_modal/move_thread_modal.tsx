@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,14 +7,14 @@ import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 import type {OnChangeValue} from 'react-select';
 
-import type {ClientError} from '@mattermost/client';
-import {GenericModal} from '@mattermost/components';
-import type {Channel} from '@mattermost/types/channels';
-import type {Post, PostPreviewMetadata} from '@mattermost/types/posts';
+import type {ClientError} from '@2chats/client';
+import {GenericModal} from '@2chats/components';
+import type {Channel} from '@2chats/types/channels';
+import type {Post, PostPreviewMetadata} from '@2chats/types/posts';
 
-import {makeGetChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {makeGetChannel} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import type {ChannelOption} from 'components/forward_post_modal/forward_post_channel_select';
 import ChannelSelector from 'components/forward_post_modal/forward_post_channel_select';

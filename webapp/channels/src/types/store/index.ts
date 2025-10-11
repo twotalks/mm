@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {GlobalState as BaseGlobalState} from '@mattermost/types/store';
+import type {GlobalState as BaseGlobalState} from '@2chats/types/store';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
 // eslint-disable-next-line @typescript-eslint/no-restricted-imports
-import type * as MMReduxTypes from 'mattermost-redux/types/actions';
+import type * as MMReduxTypes from '2chats-redux/types/actions';
 
 import type {PluginsState} from './plugins';
 import type {StorageState} from './storage';
@@ -24,7 +24,7 @@ export type GlobalState = BaseGlobalState & {
 };
 
 /**
- * An MMAction is any non-Thunk Redux action accepted by the web app and mattermost-redux.
+ * An MMAction is any non-Thunk Redux action accepted by the web app and 2chats-redux.
  */
 export type MMAction = MMReduxAction;
 

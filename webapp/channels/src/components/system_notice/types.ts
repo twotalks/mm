@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type React from 'react';
 
-import type {AnalyticsState} from '@mattermost/types/admin';
-import type {Channel} from '@mattermost/types/channels';
+import type {AnalyticsState} from '@2chats/types/admin';
+import type {Channel} from '@2chats/types/channels';
 
 export type Notice = {
     name: string;

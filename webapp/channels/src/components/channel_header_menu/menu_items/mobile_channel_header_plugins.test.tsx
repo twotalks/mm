@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import cloneDeep from 'lodash/cloneDeep';
 import React from 'react';
 import {useDispatch} from 'react-redux';
 
-import {AppBindingLocations, AppCallResponseTypes} from 'mattermost-redux/constants/apps';
+import {AppBindingLocations, AppCallResponseTypes} from '2chats-redux/constants/apps';
 
 import * as appsActions from 'actions/apps';
 import * as channelActions from 'actions/views/channel';

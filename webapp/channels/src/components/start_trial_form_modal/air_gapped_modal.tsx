@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -19,9 +19,9 @@ function AirGappedModal({onClose}: Props) {
     const airGappedLink = (
         <ExternalLink
             location='start_trial_air_gapped_modal'
-            href='https://mattermost.com/trial/'
+            href='https://2chats.com/trial/'
         >
-            {'https://mattermost.com/trial/'}
+            {'https://2chats.com/trial/'}
         </ExternalLink>
     );
     return (

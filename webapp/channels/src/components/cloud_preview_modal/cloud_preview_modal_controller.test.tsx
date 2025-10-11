@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {fireEvent, screen, waitFor} from '@testing-library/react';
 import React from 'react';
 import * as reactRedux from 'react-redux';
 
-import type {Subscription, PreviewModalContentData} from '@mattermost/types/cloud';
-import type {TeamType} from '@mattermost/types/teams';
+import type {Subscription, PreviewModalContentData} from '@2chats/types/cloud';
+import type {TeamType} from '@2chats/types/teams';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 
@@ -388,7 +388,7 @@ describe('CloudPreviewModal', () => {
         expect(screen.getByTestId('preview-modal-controller')).toBeInTheDocument();
         const missionOpsContent = modalContent.filter((content) => content.useCase === 'mission-ops');
         expect(lastContentData).toHaveLength(missionOpsContent.length);
-        expect(lastContentData[0].title.defaultMessage).toBe('Welcome to your Mattermost preview');
+        expect(lastContentData[0].title.defaultMessage).toBe('Welcome to your 2CHATS preview');
     });
 
     it('should fallback to hardcoded content when dynamic content is empty', () => {
@@ -409,7 +409,7 @@ describe('CloudPreviewModal', () => {
         expect(screen.getByTestId('preview-modal-controller')).toBeInTheDocument();
         const missionOpsContent = modalContent.filter((content) => content.useCase === 'mission-ops');
         expect(lastContentData).toHaveLength(missionOpsContent.length);
-        expect(lastContentData[0].title.defaultMessage).toBe('Welcome to your Mattermost preview');
+        expect(lastContentData[0].title.defaultMessage).toBe('Welcome to your 2CHATS preview');
     });
 
     it('should not show modal when content is loading', () => {
@@ -448,6 +448,6 @@ describe('CloudPreviewModal', () => {
         expect(screen.getByTestId('preview-modal-controller')).toBeInTheDocument();
         const missionOpsContent = modalContent.filter((content) => content.useCase === 'mission-ops');
         expect(lastContentData).toHaveLength(missionOpsContent.length);
-        expect(lastContentData[0].title.defaultMessage).toBe('Welcome to your Mattermost preview');
+        expect(lastContentData[0].title.defaultMessage).toBe('Welcome to your 2CHATS preview');
     });
 });

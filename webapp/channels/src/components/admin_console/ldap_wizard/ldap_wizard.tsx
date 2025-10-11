@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState, useMemo} from 'react';
 import type {MessageDescriptor, WrappedComponentProps} from 'react-intl';
 import {FormattedMessage} from 'react-intl';
 
-import type {TestLdapFiltersResponse} from '@mattermost/types/admin';
-import type {CloudState} from '@mattermost/types/cloud';
-import type {AdminConfig, ClientLicense, EnvironmentConfig} from '@mattermost/types/config';
-import type {Role} from '@mattermost/types/roles';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {TestLdapFiltersResponse} from '@2chats/types/admin';
+import type {CloudState} from '@2chats/types/cloud';
+import type {AdminConfig, ClientLicense, EnvironmentConfig} from '@2chats/types/config';
+import type {Role} from '@2chats/types/roles';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import SettingsGroup from 'components/admin_console/settings_group';
 import {useSectionNavigation} from 'components/common/hooks/useSectionNavigation';
@@ -555,7 +555,7 @@ const LDAPWizard = (props: Props) => {
                     // nothing to validate, and validation would fail anyways and prevent saving
                     // In practice, this only happens in custom cloud setup environments like RFQA
                     // where it sets things in the config file directly instead of in the environment
-                    // (like cloud Mattermost does)
+                    // (like cloud 2CHATS does)
                     if (hidden) {
                         continue;
                     }

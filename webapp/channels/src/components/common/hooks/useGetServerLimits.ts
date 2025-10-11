@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useEffect, useMemo, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {ServerLimits} from '@mattermost/types/limits';
+import type {ServerLimits} from '@2chats/types/limits';
 
-import {getServerLimits as getServerLimitsAction} from 'mattermost-redux/actions/limits';
-import {getServerLimits as getServerLimitsSelector} from 'mattermost-redux/selectors/entities/limits';
+import {getServerLimits as getServerLimitsAction} from '2chats-redux/actions/limits';
+import {getServerLimits as getServerLimitsSelector} from '2chats-redux/selectors/entities/limits';
 
 import {useIsLoggedIn} from 'components/global_header/hooks';
 

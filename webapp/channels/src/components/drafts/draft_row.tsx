@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import noop from 'lodash/noop';
@@ -7,20 +7,20 @@ import {useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import {useHistory} from 'react-router-dom';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {FileInfo} from '@mattermost/types/files';
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import type {ServerError} from '@2chats/types/errors';
+import type {FileInfo} from '@2chats/types/files';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
-import {getPost as getPostAction} from 'mattermost-redux/actions/posts';
-import {deleteScheduledPost, updateScheduledPost} from 'mattermost-redux/actions/scheduled_posts';
-import {Permissions} from 'mattermost-redux/constants';
-import {isDeactivatedDirectChannel, makeGetChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {makeGetThreadOrSynthetic} from 'mattermost-redux/selectors/entities/threads';
+import {getPost as getPostAction} from '2chats-redux/actions/posts';
+import {deleteScheduledPost, updateScheduledPost} from '2chats-redux/actions/scheduled_posts';
+import {Permissions} from '2chats-redux/constants';
+import {isDeactivatedDirectChannel, makeGetChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {makeGetThreadOrSynthetic} from '2chats-redux/selectors/entities/threads';
 
 import type {SubmitPostReturnType} from 'actions/views/create_comment';
 import {removeDraft} from 'actions/views/drafts';

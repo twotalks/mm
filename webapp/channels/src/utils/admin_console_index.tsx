@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import FlexSearch from 'flexsearch/dist/flexsearch.es5';
 import type {IntlShape, MessageDescriptor} from 'react-intl';
 
-import type {PluginRedux} from '@mattermost/types/plugins';
+import type {PluginRedux} from '@2chats/types/plugins';
 
 import type AdminDefinition from 'components/admin_console/admin_definition';
 import type {AdminDefinitionSetting, AdminDefinitionSubSection} from 'components/admin_console/types';

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 import {onCLS, onFCP, onINP, onLCP} from 'web-vitals/attribution';
 
-import {Client4} from '@mattermost/client';
+import {Client4} from '@2chats/client';
 
 import configureStore from 'store';
 

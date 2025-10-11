@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type React from 'react';
 import {defineMessage} from 'react-intl';
 import type {Store} from 'redux';
 
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
 
 import {openAppsModal} from 'actions/apps';
 import globalStore from 'stores/redux_store';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,13 +7,13 @@ import {useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 import {Link, useRouteMatch, useLocation, matchPath} from 'react-router-dom';
 
-import {PulsatingDot} from '@mattermost/components';
+import {PulsatingDot} from '@2chats/components';
 
-import {getThreadCounts} from 'mattermost-redux/actions/threads';
-import {getInt, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
+import {getThreadCounts} from '2chats-redux/actions/threads';
+import {getInt, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
 import {
     getThreadCountsInCurrentTeam, getThreadsInCurrentTeam,
-} from 'mattermost-redux/selectors/entities/threads';
+} from '2chats-redux/selectors/entities/threads';
 
 import {openModal} from 'actions/views/modals';
 import {closeRightHandSide} from 'actions/views/rhs';

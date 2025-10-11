@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {FormattedMessage, FormattedDate, FormattedTime, useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';
 
-import {ChevronRightIcon, ClockOutlineIcon} from '@mattermost/compass-icons/components';
-import type {Post} from '@mattermost/types/posts';
+import {ChevronRightIcon, ClockOutlineIcon} from '@2chats/compass-icons/components';
+import type {Post} from '@2chats/types/posts';
 
-import {addPostReminder} from 'mattermost-redux/actions/posts';
+import {addPostReminder} from '2chats-redux/actions/posts';
 
 import {openModal} from 'actions/views/modals';
 

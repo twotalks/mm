@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,10 +6,10 @@ import React, {memo, useCallback, useMemo} from 'react';
 import {defineMessage, useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {SendIcon} from '@mattermost/compass-icons/components';
-import type {SchedulingInfo} from '@mattermost/types/schedule_post';
+import {SendIcon} from '@2chats/compass-icons/components';
+import type {SchedulingInfo} from '@2chats/types/schedule_post';
 
-import {isScheduledPostsEnabled} from 'mattermost-redux/selectors/entities/scheduled_posts';
+import {isScheduledPostsEnabled} from '2chats-redux/selectors/entities/scheduled_posts';
 
 import {isSendOnCtrlEnter} from 'selectors/preferences';
 

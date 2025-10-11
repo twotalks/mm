@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEmpty from 'lodash/isEmpty';
@@ -6,14 +6,14 @@ import React, {useEffect, useState} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import {getCloudCustomer} from 'mattermost-redux/actions/cloud';
+import {getCloudCustomer} from '2chats-redux/actions/cloud';
 import {
     getCloudSubscription as selectCloudSubscription,
     getCloudCustomer as selectCloudCustomer,
     getSubscriptionProduct,
-} from 'mattermost-redux/selectors/entities/cloud';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/cloud';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import {getHistory} from 'utils/browser_history';
 import {isCustomerCardExpired} from 'utils/cloud_utils';

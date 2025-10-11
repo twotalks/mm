@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {UserAutocomplete} from '@mattermost/types/autocomplete';
-import type {Channel} from '@mattermost/types/channels';
+import type {UserAutocomplete} from '@2chats/types/autocomplete';
+import type {Channel} from '@2chats/types/channels';
 
-import {TeamTypes} from 'mattermost-redux/action_types';
+import {TeamTypes} from '2chats-redux/action_types';
 import {
     leaveChannel as leaveChannelRedux,
     joinChannel,
@@ -15,11 +15,11 @@ import {
     unfavoriteChannel,
     deleteChannel as deleteChannelRedux,
     getChannel as loadChannel,
-} from 'mattermost-redux/actions/channels';
-import * as PostActions from 'mattermost-redux/actions/posts';
-import {selectTeam} from 'mattermost-redux/actions/teams';
-import {autocompleteUsers} from 'mattermost-redux/actions/users';
-import {Posts, RequestStatus} from 'mattermost-redux/constants';
+} from '2chats-redux/actions/channels';
+import * as PostActions from '2chats-redux/actions/posts';
+import {selectTeam} from '2chats-redux/actions/teams';
+import {autocompleteUsers} from '2chats-redux/actions/users';
+import {Posts, RequestStatus} from '2chats-redux/constants';
 import {
     getChannel,
     getChannelsNameMapInCurrentTeam,
@@ -31,19 +31,19 @@ import {
     isFavoriteChannel,
     isManuallyUnread,
     getCurrentChannelId,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getMostRecentPostIdInChannel, getPost} from 'mattermost-redux/selectors/entities/posts';
+} from '2chats-redux/selectors/entities/channels';
+import {getMostRecentPostIdInChannel, getPost} from '2chats-redux/selectors/entities/posts';
 import {
     getCurrentRelativeTeamUrl,
     getCurrentTeam,
     getCurrentTeamId,
     getRelativeTeamUrl,
     getTeamsList,
-} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId, getUserByUsername} from 'mattermost-redux/selectors/entities/users';
-import {makeAddLastViewAtToProfiles} from 'mattermost-redux/selectors/entities/utils';
-import {getChannelByName} from 'mattermost-redux/utils/channel_utils';
-import EventEmitter from 'mattermost-redux/utils/event_emitter';
+} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId, getUserByUsername} from '2chats-redux/selectors/entities/users';
+import {makeAddLastViewAtToProfiles} from '2chats-redux/selectors/entities/utils';
+import {getChannelByName} from '2chats-redux/utils/channel_utils';
+import EventEmitter from '2chats-redux/utils/event_emitter';
 
 import {openDirectChannelToUserId} from 'actions/channel_actions';
 import {loadCustomStatusEmojisForPostList} from 'actions/emoji_actions';

@@ -1,42 +1,42 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {Channel, ChannelUnread} from '@mattermost/types/channels';
-import type {FetchPaginatedThreadOptions} from '@mattermost/types/client4';
-import type {Group} from '@mattermost/types/groups';
-import {isMessageAttachmentArray} from '@mattermost/types/message_attachments';
-import type {Post, PostList, PostAcknowledgement} from '@mattermost/types/posts';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {GlobalState} from '@mattermost/types/store';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel, ChannelUnread} from '@2chats/types/channels';
+import type {FetchPaginatedThreadOptions} from '@2chats/types/client4';
+import type {Group} from '@2chats/types/groups';
+import {isMessageAttachmentArray} from '@2chats/types/message_attachments';
+import type {Post, PostList, PostAcknowledgement} from '@2chats/types/posts';
+import type {Reaction} from '@2chats/types/reactions';
+import type {GlobalState} from '@2chats/types/store';
+import type {UserProfile} from '@2chats/types/users';
 
-import {PostTypes, ChannelTypes, FileTypes, IntegrationTypes} from 'mattermost-redux/action_types';
-import {selectChannel} from 'mattermost-redux/actions/channels';
-import {systemEmojis, getCustomEmojiByName} from 'mattermost-redux/actions/emojis';
-import {getGroupsByNames} from 'mattermost-redux/actions/groups';
-import {bindClientFunc, forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
+import {PostTypes, ChannelTypes, FileTypes, IntegrationTypes} from '2chats-redux/action_types';
+import {selectChannel} from '2chats-redux/actions/channels';
+import {systemEmojis, getCustomEmojiByName} from '2chats-redux/actions/emojis';
+import {getGroupsByNames} from '2chats-redux/actions/groups';
+import {bindClientFunc, forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
 import {
     deletePreferences,
     savePreferences,
-} from 'mattermost-redux/actions/preferences';
-import {batchFetchStatusesProfilesGroupsFromPosts} from 'mattermost-redux/actions/status_profile_polling';
-import {decrementThreadCounts} from 'mattermost-redux/actions/threads';
-import {getProfilesByIds, getProfilesByUsernames, getStatusesByIds} from 'mattermost-redux/actions/users';
-import {Client4, DEFAULT_LIMIT_AFTER, DEFAULT_LIMIT_BEFORE} from 'mattermost-redux/client';
-import {General, Preferences, Posts} from 'mattermost-redux/constants';
-import {getCurrentChannelId, getMyChannelMember as getMyChannelMemberSelector} from 'mattermost-redux/selectors/entities/channels';
-import {getIsUserStatusesConfigEnabled} from 'mattermost-redux/selectors/entities/common';
-import {getCustomEmojisByName as selectCustomEmojisByName} from 'mattermost-redux/selectors/entities/emojis';
-import {getAllGroupsByName} from 'mattermost-redux/selectors/entities/groups';
-import * as PostSelectors from 'mattermost-redux/selectors/entities/posts';
-import {getUnreadScrollPositionPreference, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId, getUsersByUsername} from 'mattermost-redux/selectors/entities/users';
-import type {ActionResult, DispatchFunc, GetStateFunc, ActionFunc, ActionFuncAsync, ThunkActionFunc} from 'mattermost-redux/types/actions';
-import {DelayedDataLoader} from 'mattermost-redux/utils/data_loader';
-import {isCombinedUserActivityPost} from 'mattermost-redux/utils/post_list';
+} from '2chats-redux/actions/preferences';
+import {batchFetchStatusesProfilesGroupsFromPosts} from '2chats-redux/actions/status_profile_polling';
+import {decrementThreadCounts} from '2chats-redux/actions/threads';
+import {getProfilesByIds, getProfilesByUsernames, getStatusesByIds} from '2chats-redux/actions/users';
+import {Client4, DEFAULT_LIMIT_AFTER, DEFAULT_LIMIT_BEFORE} from '2chats-redux/client';
+import {General, Preferences, Posts} from '2chats-redux/constants';
+import {getCurrentChannelId, getMyChannelMember as getMyChannelMemberSelector} from '2chats-redux/selectors/entities/channels';
+import {getIsUserStatusesConfigEnabled} from '2chats-redux/selectors/entities/common';
+import {getCustomEmojisByName as selectCustomEmojisByName} from '2chats-redux/selectors/entities/emojis';
+import {getAllGroupsByName} from '2chats-redux/selectors/entities/groups';
+import * as PostSelectors from '2chats-redux/selectors/entities/posts';
+import {getUnreadScrollPositionPreference, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId, getUsersByUsername} from '2chats-redux/selectors/entities/users';
+import type {ActionResult, DispatchFunc, GetStateFunc, ActionFunc, ActionFuncAsync, ThunkActionFunc} from '2chats-redux/types/actions';
+import {DelayedDataLoader} from '2chats-redux/utils/data_loader';
+import {isCombinedUserActivityPost} from '2chats-redux/utils/post_list';
 
 import {logError, LogErrorBarMode} from './errors';
 

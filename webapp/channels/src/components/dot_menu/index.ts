@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ComponentProps} from 'react';
@@ -6,23 +6,23 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {setThreadFollow} from 'mattermost-redux/actions/threads';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getLicense, getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getBool, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
+import {setThreadFollow} from '2chats-redux/actions/threads';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getLicense, getConfig} from '2chats-redux/selectors/entities/general';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {getBool, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
 import {
     getCurrentTeamId,
     getCurrentTeam,
     getTeam,
     contentFlaggingEnabledInTeam,
-} from 'mattermost-redux/selectors/entities/teams';
-import {makeGetThreadOrSynthetic} from 'mattermost-redux/selectors/entities/threads';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {getCurrentUserId, getCurrentUserMentionKeys} from 'mattermost-redux/selectors/entities/users';
-import {isSystemMessage} from 'mattermost-redux/utils/post_utils';
+} from '2chats-redux/selectors/entities/teams';
+import {makeGetThreadOrSynthetic} from '2chats-redux/selectors/entities/threads';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {getCurrentUserId, getCurrentUserMentionKeys} from '2chats-redux/selectors/entities/users';
+import {isSystemMessage} from '2chats-redux/utils/post_utils';
 
 import {
     flagPost,

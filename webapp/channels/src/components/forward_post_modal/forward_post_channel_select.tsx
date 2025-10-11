@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useRef} from 'react';
@@ -13,13 +13,13 @@ import {
     GlobeIcon,
     LockOutlineIcon,
     MessageTextOutlineIcon,
-} from '@mattermost/compass-icons/components';
-import type {Channel} from '@mattermost/types/channels';
+} from '@2chats/compass-icons/components';
+import type {Channel} from '@2chats/types/channels';
 
-import {getDirectTeammate} from 'mattermost-redux/selectors/entities/channels';
-import {getMyTeams, getTeam} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId, getStatusForUserId, getUser} from 'mattermost-redux/selectors/entities/users';
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+import {getDirectTeammate} from '2chats-redux/selectors/entities/channels';
+import {getMyTeams, getTeam} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId, getStatusForUserId, getUser} from '2chats-redux/selectors/entities/users';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 import CustomStatusEmoji from 'components/custom_status/custom_status_emoji';
 import ProfilePicture from 'components/profile_picture';

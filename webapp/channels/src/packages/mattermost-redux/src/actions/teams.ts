@@ -1,26 +1,26 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {Team, TeamMembership, TeamMemberWithError, GetTeamMembersOpts, TeamsWithCount, TeamSearchOpts, NotPagedTeamSearchOpts, PagedTeamSearchOpts} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {ServerError} from '@2chats/types/errors';
+import type {Team, TeamMembership, TeamMemberWithError, GetTeamMembersOpts, TeamsWithCount, TeamSearchOpts, NotPagedTeamSearchOpts, PagedTeamSearchOpts} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {ChannelTypes, TeamTypes, UserTypes} from 'mattermost-redux/action_types';
-import {selectChannel} from 'mattermost-redux/actions/channels';
-import {logError} from 'mattermost-redux/actions/errors';
-import {bindClientFunc, forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {loadRolesIfNeeded} from 'mattermost-redux/actions/roles';
-import {getProfilesByIds, getStatusesByIds} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {General} from 'mattermost-redux/constants';
-import {getIsUserStatusesConfigEnabled} from 'mattermost-redux/selectors/entities/common';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
-import type {ActionResult, DispatchFunc, GetStateFunc, ActionFuncAsync} from 'mattermost-redux/types/actions';
-import EventEmitter from 'mattermost-redux/utils/event_emitter';
+import {ChannelTypes, TeamTypes, UserTypes} from '2chats-redux/action_types';
+import {selectChannel} from '2chats-redux/actions/channels';
+import {logError} from '2chats-redux/actions/errors';
+import {bindClientFunc, forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {loadRolesIfNeeded} from '2chats-redux/actions/roles';
+import {getProfilesByIds, getStatusesByIds} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {General} from '2chats-redux/constants';
+import {getIsUserStatusesConfigEnabled} from '2chats-redux/selectors/entities/common';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
+import type {ActionResult, DispatchFunc, GetStateFunc, ActionFuncAsync} from '2chats-redux/types/actions';
+import EventEmitter from '2chats-redux/utils/event_emitter';
 
 async function getProfilesAndStatusesForMembers(userIds: string[], dispatch: DispatchFunc, getState: GetStateFunc) {
     const state = getState();

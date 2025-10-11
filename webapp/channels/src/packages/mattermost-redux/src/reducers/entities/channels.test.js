@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {ChannelTypes, UserTypes, PostTypes, AdminTypes} from 'mattermost-redux/action_types';
-import {General, Permissions} from 'mattermost-redux/constants';
-import TestHelper from 'mattermost-redux/test/test_helper';
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
+import {ChannelTypes, UserTypes, PostTypes, AdminTypes} from '2chats-redux/action_types';
+import {General, Permissions} from '2chats-redux/constants';
+import TestHelper from '2chats-redux/test/test_helper';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
 
 import channelsReducer, * as Reducers from './channels';
 

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {defineMessage, defineMessages, useIntl} from 'react-intl';
 
-import {InformationOutlineIcon} from '@mattermost/compass-icons/components';
+import {InformationOutlineIcon} from '@2chats/compass-icons/components';
 
 import ExternalLink from 'components/external_link';
 import WithTooltip from 'components/with_tooltip';
@@ -23,7 +23,7 @@ const Title = () => {
             <span>
                 <ExternalLink
                     location='activated_users_card.title'
-                    href='https://mattermost.com/pl/site-statistics-definitions'
+                    href='https://2chats.com/pl/site-statistics-definitions'
                 >
                     {intl.formatMessage(messages.totalUsers)}
                     <InformationOutlineIcon size='16'/>

@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {Scheme} from '@mattermost/types/schemes';
+import type {Scheme} from '@2chats/types/schemes';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {SchemeTypes, UserTypes} from 'mattermost-redux/action_types';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {SchemeTypes, UserTypes} from '2chats-redux/action_types';
 
 function schemes(state: {
     [x: string]: Scheme;

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl} from 'react-intl';
 import styled from 'styled-components';
 
-import {ArrowRightIcon} from '@mattermost/compass-icons/components';
+import {ArrowRightIcon} from '@2chats/compass-icons/components';
 
 import pluginIconConfluence from 'images/icons/confluence.svg';
 import pluginIconGiphy from 'images/icons/giphy.svg';
@@ -14,7 +14,7 @@ import webMarketplaceBannerBackground from 'images/marketplace-notice-background
 
 import ExternalLink from '../external_link';
 
-const WEB_MARKETPLACE_LINK = 'https://mattermost.com/marketplace';
+const WEB_MARKETPLACE_LINK = 'https://2chats.com/marketplace';
 
 const WebMarketplaceBanner = () => {
     const {formatMessage} = useIntl();
@@ -30,7 +30,7 @@ const WebMarketplaceBanner = () => {
                     <ArrowRightIcon size={24}/>
                 </Title>
                 <Description>
-                    {formatMessage({id: 'marketplace_modal.web_marketplace_link.desc', defaultMessage: 'Connect the tools you use most to Mattermost'})}
+                    {formatMessage({id: 'marketplace_modal.web_marketplace_link.desc', defaultMessage: 'Connect the tools you use most to 2CHATS'})}
                 </Description>
                 <IconsContainer>
                     <PluginIcon src={pluginIconConfluence}/>

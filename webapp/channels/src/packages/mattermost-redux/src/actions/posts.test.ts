@@ -1,21 +1,21 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import fs from 'fs';
 
 import nock from 'nock';
 
-import type {Post, PostList} from '@mattermost/types/posts';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Post, PostList} from '@2chats/types/posts';
+import type {GlobalState} from '@2chats/types/store';
 
-import {PostTypes, UserTypes} from 'mattermost-redux/action_types';
-import {getChannelStats} from 'mattermost-redux/actions/channels';
-import {createCustomEmoji} from 'mattermost-redux/actions/emojis';
-import * as Actions from 'mattermost-redux/actions/posts';
-import {loadMe} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {isPostFlagged} from 'mattermost-redux/selectors/entities/posts';
-import type {GetStateFunc} from 'mattermost-redux/types/actions';
+import {PostTypes, UserTypes} from '2chats-redux/action_types';
+import {getChannelStats} from '2chats-redux/actions/channels';
+import {createCustomEmoji} from '2chats-redux/actions/emojis';
+import * as Actions from '2chats-redux/actions/posts';
+import {loadMe} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {isPostFlagged} from '2chats-redux/selectors/entities/posts';
+import type {GetStateFunc} from '2chats-redux/types/actions';
 
 import mockStore from 'tests/test_store';
 
@@ -25,7 +25,7 @@ import {Preferences, Posts, RequestStatus} from '../constants';
 
 const OK_RESPONSE = {status: 'OK'};
 
-jest.mock('mattermost-redux/actions/status_profile_polling', () => ({
+jest.mock('2chats-redux/actions/status_profile_polling', () => ({
     batchFetchStatusesProfilesGroupsFromPosts: jest.fn(() => {
         return {type: ''};
     }),
@@ -1304,7 +1304,7 @@ describe('Actions.Posts', () => {
     });
 
     it('getCustomEmojiForReaction', async () => {
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
         const {dispatch, getState} = store;
 
         nock(Client4.getBaseRoute()).

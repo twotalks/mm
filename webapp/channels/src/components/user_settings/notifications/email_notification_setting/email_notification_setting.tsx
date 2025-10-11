@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {type RefObject} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {PreferenceType} from '@mattermost/types/preferences';
-import type {UserNotifyProps} from '@mattermost/types/users';
+import type {PreferenceType} from '@2chats/types/preferences';
+import type {UserNotifyProps} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {getEmailInterval} from 'mattermost-redux/utils/notify_props';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {getEmailInterval} from '2chats-redux/utils/notify_props';
 
 import SettingItemMax from 'components/setting_item_max';
 import SettingItemMin from 'components/setting_item_min';

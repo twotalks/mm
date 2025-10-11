@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppBinding} from '@mattermost/types/apps';
+import type {AppBinding} from '@2chats/types/apps';
 
-import {AppBindingLocations} from 'mattermost-redux/constants/apps';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {makeAppBindingsSelector, makeRHSAppBindingSelector} from 'mattermost-redux/selectors/entities/apps';
+import {AppBindingLocations} from '2chats-redux/constants/apps';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {makeAppBindingsSelector, makeRHSAppBindingSelector} from '2chats-redux/selectors/entities/apps';
 
 import {Locations} from 'utils/constants';
 

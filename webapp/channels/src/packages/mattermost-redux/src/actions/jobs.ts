@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {JobType, JobTypeBase} from '@mattermost/types/jobs';
+import type {JobType, JobTypeBase} from '@2chats/types/jobs';
 
-import {JobTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
+import {JobTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
 
 import {bindClientFunc} from './helpers';
 

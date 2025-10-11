@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Post, PostEmbed, PostEmbedType, PostType} from '@mattermost/types/posts';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Post, PostEmbed, PostEmbedType, PostType} from '@2chats/types/posts';
+import type {GlobalState} from '@2chats/types/store';
 
-import {PostTypes} from 'mattermost-redux/constants/posts';
+import {PostTypes} from '2chats-redux/constants/posts';
 import {
     canEditPost,
     isSystemMessage,
@@ -16,7 +16,7 @@ import {
     getEmbedFromMetadata,
     shouldUpdatePost,
     isPermalink,
-} from 'mattermost-redux/utils/post_utils';
+} from '2chats-redux/utils/post_utils';
 
 import TestHelper from '../../test/test_helper';
 import {Permissions} from '../constants';

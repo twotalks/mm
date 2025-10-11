@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {AppBinding, AppCallResponse} from '@mattermost/types/apps';
+import type {AppBinding, AppCallResponse} from '@2chats/types/apps';
 
-import {AppCallResponseTypes} from 'mattermost-redux/constants/apps';
-import {getCurrentChannelId} from 'mattermost-redux/selectors/entities/common';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+import {AppCallResponseTypes} from '2chats-redux/constants/apps';
+import {getCurrentChannelId} from '2chats-redux/selectors/entities/common';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import {handleBindingClick, openAppsModal, postEphemeralCallResponseForContext} from 'actions/apps';
 

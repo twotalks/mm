@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {Channel} from '@mattermost/types/channels';
+import {Channel} from '@2chats/types/channels';
 import {ChainableT} from 'tests/types';
 
 import * as TIMEOUTS from '../../../../fixtures/timeouts';
@@ -15,7 +15,7 @@ export function withTimestamp(prefix: string, timestamp: number) {
 }
 
 export function createEmail(name: string, timestamp: number) {
-    return name + timestamp + '@sample.mattermost.com';
+    return name + timestamp + '@sample.2chats.com';
 }
 
 // Helper function to start @mention

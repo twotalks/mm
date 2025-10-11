@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -8,7 +8,7 @@ import ErrorLink from 'components/error_page/error_link';
 
 describe('components/error_page/ErrorLink', () => {
     const baseProps = {
-        url: 'https://docs.mattermost.com/deployment/sso-gitlab.html',
+        url: 'https://docs.2chats.com/deployment/sso-gitlab.html',
         message: {
             id: 'error.oauth_missing_code.gitlab.link',
             defaultMessage: 'GitLab',

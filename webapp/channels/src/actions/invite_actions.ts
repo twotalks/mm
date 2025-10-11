@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {defineMessage} from 'react-intl';
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {TeamMemberWithError, TeamInviteWithError} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {TeamMemberWithError, TeamInviteWithError} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import {joinChannel} from 'mattermost-redux/actions/channels';
-import * as TeamActions from 'mattermost-redux/actions/teams';
-import {getChannelMembersInChannels} from 'mattermost-redux/selectors/entities/channels';
-import {getTeamMember} from 'mattermost-redux/selectors/entities/teams';
-import {isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+import {joinChannel} from '2chats-redux/actions/channels';
+import * as TeamActions from '2chats-redux/actions/teams';
+import {getChannelMembersInChannels} from '2chats-redux/selectors/entities/channels';
+import {getTeamMember} from '2chats-redux/selectors/entities/teams';
+import {isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 import {addUsersToTeam} from 'actions/team_actions';
 

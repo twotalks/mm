@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
@@ -7,9 +7,9 @@ import set from 'lodash/set';
 import React from 'react';
 import {Provider} from 'react-redux';
 
-import type {OpenGraphMetadata, Post} from '@mattermost/types/posts';
+import type {OpenGraphMetadata, Post} from '@2chats/types/posts';
 
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
 
 import mockStore from 'tests/test_store';
 import {Preferences} from 'utils/constants';
@@ -24,17 +24,17 @@ const preferenceKeys = {
 };
 
 const openGraphData = {
-    description: 'Mattermost is a secure, open source platform for communication, collaboration, and workflow orchestration across tools and teams.',
+    description: '2CHATS is a secure, open source platform for communication, collaboration, and workflow orchestration across tools and teams.',
     images: [{
         height: 1256,
         secure_url: 'http://localhost:8065/api/v4/image?url=http%3A%2F%2Fmattermo…t.com%2Fwp-content%2Fuploads%2F2021%2F09%2FHomepage%402x.png',
         type: 'image/png',
         url: '',
         width: 2400}],
-    site_name: 'Mattermost.com',
-    title: 'Mattermost | Open Source Collaboration for Developers',
+    site_name: '2CHATS.com',
+    title: '2CHATS | Open Source Collaboration for Developers',
     type: 'website',
-    url: 'https://www.mattermost.com',
+    url: 'https://www.2chats.com',
 };
 
 const initialState = {
@@ -69,14 +69,14 @@ const initialState = {
 };
 
 describe('PostAttachmentOpenGraph', () => {
-    const imageUrl = 'http://mattermost.com/OpenGraphImage.jpg';
+    const imageUrl = 'http://2chats.com/OpenGraphImage.jpg';
     const toggleEmbedVisibility = jest.fn();
     const post = {
         id: 'post_id_1',
         root_id: 'root_id',
         channel_id: 'channel_id',
         create_at: 1,
-        message: 'https://mattermost.com',
+        message: 'https://2chats.com',
         metadata: {
             images: {
                 [imageUrl]: {
@@ -92,7 +92,7 @@ describe('PostAttachmentOpenGraph', () => {
     const baseProps = {
         post,
         postId: '',
-        link: 'http://mattermost.com',
+        link: 'http://2chats.com',
         currentUserId: '1234',
         openGraphData: {
             description: 'description',
@@ -100,8 +100,8 @@ describe('PostAttachmentOpenGraph', () => {
                 secure_url: '',
                 url: imageUrl,
             }],
-            site_name: 'Mattermost',
-            title: 'Mattermost Private Cloud Messaging',
+            site_name: '2CHATS',
+            title: '2CHATS Private Cloud Messaging',
         },
         toggleEmbedVisibility,
         actions: {

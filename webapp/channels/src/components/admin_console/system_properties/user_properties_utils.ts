@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import groupBy from 'lodash/groupBy';
 import isEmpty from 'lodash/isEmpty';
 import {useMemo} from 'react';
 
-import type {ClientError} from '@mattermost/client';
-import type {FieldValueType, FieldVisibility, UserPropertyField, UserPropertyFieldGroupID, UserPropertyFieldPatch} from '@mattermost/types/properties';
-import {collectionAddItem, collectionFromArray, collectionRemoveItem, collectionReplaceItem, collectionToArray} from '@mattermost/types/utilities';
-import type {IDMappedCollection, IDMappedObjects} from '@mattermost/types/utilities';
+import type {ClientError} from '@2chats/client';
+import type {FieldValueType, FieldVisibility, UserPropertyField, UserPropertyFieldGroupID, UserPropertyFieldPatch} from '@2chats/types/properties';
+import {collectionAddItem, collectionFromArray, collectionRemoveItem, collectionReplaceItem, collectionToArray} from '@2chats/types/utilities';
+import type {IDMappedCollection, IDMappedObjects} from '@2chats/types/utilities';
 
-import {Client4} from 'mattermost-redux/client';
-import {insertWithoutDuplicates} from 'mattermost-redux/utils/array_utils';
+import {Client4} from '2chats-redux/client';
+import {insertWithoutDuplicates} from '2chats-redux/utils/array_utils';
 
 import {generateId} from 'utils/utils';
 

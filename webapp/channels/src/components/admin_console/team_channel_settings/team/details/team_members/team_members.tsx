@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, defineMessage} from 'react-intl';
 
-import type {TeamMembership, Team} from '@mattermost/types/teams';
-import type {UserProfile, GetFilteredUsersStatsOpts} from '@mattermost/types/users';
+import type {TeamMembership, Team} from '@2chats/types/teams';
+import type {UserProfile, GetFilteredUsersStatsOpts} from '@2chats/types/users';
 
-import GeneralConstants from 'mattermost-redux/constants/general';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import GeneralConstants from '2chats-redux/constants/general';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import AddUsersToTeamModal from 'components/add_users_to_team_modal';
 import type {FilterOptions} from 'components/admin_console/filter/filter';

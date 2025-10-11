@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {checkDialogElementForError, checkIfErrorsMatchElements} from 'mattermost-redux/utils/integration_utils';
+import {checkDialogElementForError, checkIfErrorsMatchElements} from '2chats-redux/utils/integration_utils';
 
 import TestHelper from '../../test/test_helper';
 
@@ -36,7 +36,7 @@ describe('integration utils', () => {
         });
 
         it('should return null on good email element', () => {
-            expect(checkDialogElementForError(TestHelper.getDialogElementMock({type: 'text', subtype: 'email'}), 'joram@mattermost.com')).toBe(null);
+            expect(checkDialogElementForError(TestHelper.getDialogElementMock({type: 'text', subtype: 'email'}), 'joram@2chats.com')).toBe(null);
         });
 
         it('should return error on bad email element', () => {
@@ -44,8 +44,8 @@ describe('integration utils', () => {
         });
 
         it('should return null on good url element', () => {
-            expect(checkDialogElementForError(TestHelper.getDialogElementMock({type: 'text', subtype: 'url'}), 'http://mattermost.com')).toBe(null);
-            expect(checkDialogElementForError(TestHelper.getDialogElementMock({type: 'text', subtype: 'url'}), 'https://mattermost.com')).toBe(null);
+            expect(checkDialogElementForError(TestHelper.getDialogElementMock({type: 'text', subtype: 'url'}), 'http://2chats.com')).toBe(null);
+            expect(checkDialogElementForError(TestHelper.getDialogElementMock({type: 'text', subtype: 'url'}), 'https://2chats.com')).toBe(null);
         });
 
         it('should return error on bad url element', () => {

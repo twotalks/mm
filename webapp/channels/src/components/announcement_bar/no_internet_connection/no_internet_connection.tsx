@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
+import {GenericModal} from '@2chats/components';
 
 import './no_internet_connection.scss';
 import ExternalLink from 'components/external_link';
@@ -34,7 +34,7 @@ const NoInternetConnection: React.FC<NoInternetConnectionProps> = (props: NoInte
                 <span className='noInternetConnection__contactSupport'>
                     <FormattedMessage
                         id='announcement_bar.warn.contact_support_text'
-                        defaultMessage='To renew your license, contact support at support@mattermost.com.'
+                        defaultMessage='To renew your license, contact support at support@2chats.com.'
                     />
                 </span>
                 <span className='noInternetConnection__emailUs'>
@@ -44,7 +44,7 @@ const NoInternetConnection: React.FC<NoInternetConnectionProps> = (props: NoInte
                         values={{
                             a: (chunks) => (
                                 <ExternalLink
-                                    href='mailto:support@mattermost.com'
+                                    href='mailto:support@2chats.com'
                                     location='announcement_bar'
                                 >
                                     {chunks}

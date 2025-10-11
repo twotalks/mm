@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect, useRef, useState} from 'react';
@@ -7,10 +7,10 @@ import type {ListChildComponentProps} from 'react-window';
 import {VariableSizeList} from 'react-window';
 import InfiniteLoader from 'react-window-infinite-loader';
 
-import {AccountMultipleOutlineIcon, ArchiveOutlineIcon, RestoreIcon} from '@mattermost/compass-icons/components';
-import type {Group, GroupPermissions} from '@mattermost/types/groups';
+import {AccountMultipleOutlineIcon, ArchiveOutlineIcon, RestoreIcon} from '@2chats/compass-icons/components';
+import type {Group, GroupPermissions} from '@2chats/types/groups';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import LoadingScreen from 'components/loading_screen';
 import * as Menu from 'components/menu';

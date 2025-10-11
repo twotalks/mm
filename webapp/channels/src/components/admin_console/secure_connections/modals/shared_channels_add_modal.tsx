@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ComponentProps, DependencyList} from 'react';
@@ -7,14 +7,14 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import {ArchiveOutlineIcon, GlobeIcon, LockIcon} from '@mattermost/compass-icons/components';
-import type IconProps from '@mattermost/compass-icons/components/props';
-import {GenericModal} from '@mattermost/components';
-import type {Channel, ChannelWithTeamData} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
+import {ArchiveOutlineIcon, GlobeIcon, LockIcon} from '@2chats/compass-icons/components';
+import type IconProps from '@2chats/compass-icons/components/props';
+import {GenericModal} from '@2chats/components';
+import type {Channel, ChannelWithTeamData} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
 
-import {searchAllChannels} from 'mattermost-redux/actions/channels';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
+import {searchAllChannels} from '2chats-redux/actions/channels';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
 
 import SectionNotice from 'components/section_notice';
 import ChannelsInput from 'components/widgets/inputs/channels_input';

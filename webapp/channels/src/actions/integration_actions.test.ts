@@ -1,22 +1,22 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {IncomingWebhook, OutgoingWebhook, Command, OAuthApp} from '@mattermost/types/integrations';
+import type {IncomingWebhook, OutgoingWebhook, Command, OAuthApp} from '@2chats/types/integrations';
 
-import * as IntegrationActions from 'mattermost-redux/actions/integrations';
-import {getProfilesByIds} from 'mattermost-redux/actions/users';
+import * as IntegrationActions from '2chats-redux/actions/integrations';
+import {getProfilesByIds} from '2chats-redux/actions/users';
 
 import * as Actions from 'actions/integration_actions';
 
 import mockStore from 'tests/test_store';
 
-jest.mock('mattermost-redux/actions/users', () => ({
+jest.mock('2chats-redux/actions/users', () => ({
     getProfilesByIds: jest.fn(() => {
         return {type: ''};
     }),
 }));
 
-jest.mock('mattermost-redux/actions/integrations', () => ({
+jest.mock('2chats-redux/actions/integrations', () => ({
     submitInteractiveDialog: jest.fn(() => {
         return {type: 'MOCK_SUBMIT_DIALOG', data: {errors: {}}};
     }),
@@ -44,11 +44,11 @@ jest.mock('mattermost-redux/actions/integrations', () => ({
     isIncomingWebhooksWithCount: jest.fn(() => false),
 }));
 
-jest.mock('mattermost-redux/selectors/entities/apps', () => ({
+jest.mock('2chats-redux/selectors/entities/apps', () => ({
     appsEnabled: jest.fn(() => true),
 }));
 
-jest.mock('mattermost-redux/selectors/entities/integrations', () => ({
+jest.mock('2chats-redux/selectors/entities/integrations', () => ({
     getDialogArguments: jest.fn(() => null),
 }));
 
@@ -163,7 +163,7 @@ describe('actions/integration_actions', () => {
 
     describe('submitInteractiveDialog', () => {
         test('submitInteractiveDialog with current channel', async () => {
-            const {getDialogArguments} = require('mattermost-redux/selectors/entities/integrations');
+            const {getDialogArguments} = require('2chats-redux/selectors/entities/integrations');
             const testState = {
                 ...initialState,
                 entities: {
@@ -201,7 +201,7 @@ describe('actions/integration_actions', () => {
         });
 
         test('submitInteractiveDialog with currentChannel context', async () => {
-            const {getDialogArguments} = require('mattermost-redux/selectors/entities/integrations');
+            const {getDialogArguments} = require('2chats-redux/selectors/entities/integrations');
             getDialogArguments.mockReturnValue(null);
             const testStore = mockStore(initialState);
 
@@ -251,7 +251,7 @@ describe('actions/integration_actions', () => {
     });
 
     describe('lookupInteractiveDialog', () => {
-        const {getDialogArguments} = require('mattermost-redux/selectors/entities/integrations');
+        const {getDialogArguments} = require('2chats-redux/selectors/entities/integrations');
 
         beforeEach(() => {
             jest.clearAllMocks();
@@ -321,7 +321,7 @@ describe('actions/integration_actions', () => {
 
         test('lookupInteractiveDialog with current channel', async () => {
             const testStore = mockStore(initialState);
-            const {getDialogArguments} = require('mattermost-redux/selectors/entities/integrations');
+            const {getDialogArguments} = require('2chats-redux/selectors/entities/integrations');
             getDialogArguments.mockReturnValue(null);
 
             const submission = {

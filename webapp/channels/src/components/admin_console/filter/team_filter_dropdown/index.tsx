@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect, type ConnectedProps} from 'react-redux';
 
-import {getTeams, searchTeams} from 'mattermost-redux/actions/teams';
+import {getTeams, searchTeams} from '2chats-redux/actions/teams';
 
 import TeamFilterDropdown from './team_filter_dropdown';
 

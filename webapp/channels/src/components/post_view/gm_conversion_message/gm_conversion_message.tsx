@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useMemo, useRef} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {Post} from '@mattermost/types/posts';
-import {isStringArray} from '@mattermost/types/utilities';
+import type {Post} from '@2chats/types/posts';
+import {isStringArray} from '@2chats/types/utilities';
 
-import {getMissingProfilesByIds} from 'mattermost-redux/actions/users';
-import {makeGetProfilesByIdsAndUsernames} from 'mattermost-redux/selectors/entities/users';
+import {getMissingProfilesByIds} from '2chats-redux/actions/users';
+import {makeGetProfilesByIdsAndUsernames} from '2chats-redux/selectors/entities/users';
 
 import {renderUsername} from 'components/post_markdown/system_message_helpers';
 

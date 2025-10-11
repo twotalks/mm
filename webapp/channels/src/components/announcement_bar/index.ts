@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getStandardAnalytics} from 'mattermost-redux/actions/admin';
-import {getCloudSubscription, getCloudCustomer} from 'mattermost-redux/actions/cloud';
-import {dismissError} from 'mattermost-redux/actions/errors';
-import {Permissions} from 'mattermost-redux/constants';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles';
-import {isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
-import {getDisplayableErrors} from 'mattermost-redux/selectors/errors';
+import {getStandardAnalytics} from '2chats-redux/actions/admin';
+import {getCloudSubscription, getCloudCustomer} from '2chats-redux/actions/cloud';
+import {dismissError} from '2chats-redux/actions/errors';
+import {Permissions} from '2chats-redux/constants';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles';
+import {isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
+import {getDisplayableErrors} from '2chats-redux/selectors/errors';
 
 import {dismissNotice} from 'actions/views/notice';
 

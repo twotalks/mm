@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ReactWrapper} from 'enzyme';
@@ -7,9 +7,9 @@ import React from 'react';
 import {IntlProvider} from 'react-intl';
 import {BrowserRouter} from 'react-router-dom';
 
-import type {ClientConfig} from '@mattermost/types/config';
+import type {ClientConfig} from '@2chats/types/config';
 
-import {RequestStatus} from 'mattermost-redux/constants';
+import {RequestStatus} from '2chats-redux/constants';
 
 import * as useCWSAvailabilityCheckAll from 'components/common/hooks/useCWSAvailabilityCheck';
 import SaveButton from 'components/save_button';
@@ -50,14 +50,14 @@ jest.mock('react-router-dom', () => ({
     }),
 }));
 
-jest.mock('mattermost-redux/selectors/entities/general', () => ({
-    ...jest.requireActual('mattermost-redux/selectors/entities/general') as typeof import('mattermost-redux/selectors/entities/general'),
+jest.mock('2chats-redux/selectors/entities/general', () => ({
+    ...jest.requireActual('2chats-redux/selectors/entities/general') as typeof import('2chats-redux/selectors/entities/general'),
     getLicense: () => mockLicense,
     getConfig: () => mockConfig,
 }));
 
-jest.mock('mattermost-redux/selectors/entities/users', () => ({
-    ...jest.requireActual('mattermost-redux/selectors/entities/users') as typeof import('mattermost-redux/selectors/entities/users'),
+jest.mock('2chats-redux/selectors/entities/users', () => ({
+    ...jest.requireActual('2chats-redux/selectors/entities/users') as typeof import('2chats-redux/selectors/entities/users'),
     getCurrentUserId: () => '',
 }));
 
@@ -66,8 +66,8 @@ jest.mock('actions/team_actions', () => ({
     addUsersToTeamFromInvite: jest.fn().mockResolvedValue({name: 'teamName'}),
 }));
 
-jest.mock('mattermost-redux/actions/users', () => ({
-    ...jest.requireActual('mattermost-redux/actions/users') as typeof import('mattermost-redux/actions/users'),
+jest.mock('2chats-redux/actions/users', () => ({
+    ...jest.requireActual('2chats-redux/actions/users') as typeof import('2chats-redux/actions/users'),
     createUser: jest.fn().mockResolvedValue({data: {}}),
 }));
 
@@ -167,7 +167,7 @@ describe('components/signup/Signup', () => {
             EnableCustomBrand: 'false',
             CustomBrandText: '',
             CustomDescriptionText: '',
-            SiteName: 'Mattermost',
+            SiteName: '2CHATS',
             ExperimentalPrimaryTeam: '',
         };
     });
@@ -373,7 +373,7 @@ describe('components/signup/Signup', () => {
         const checkInput = screen.getByTestId('signup-body-card-form-check-newsletter');
         expect(checkInput).toHaveAttribute('type', 'checkbox');
 
-        expect(signupContainer).toHaveTextContent('I would like to receive Mattermost security updates via newsletter. By subscribing, I consent to receive emails from Mattermost with product updates, promotions, and company news. I have read the Privacy Policy and understand that I can unsubscribe at any time');
+        expect(signupContainer).toHaveTextContent('I would like to receive 2CHATS security updates via newsletter. By subscribing, I consent to receive emails from 2CHATS with product updates, promotions, and company news. I have read the Privacy Policy and understand that I can unsubscribe at any time');
     });
 
     it('should NOT show newsletter check box opt-in for self-hosted AND airgapped workspaces', async () => {
@@ -385,7 +385,7 @@ describe('components/signup/Signup', () => {
         );
 
         expect(() => screen.getByTestId('signup-body-card-form-check-newsletter')).toThrow();
-        expect(signupContainer).toHaveTextContent('Interested in receiving Mattermost security, product, promotions, and company updates updates via newsletter?Sign up at https://mattermost.com/security-updates/.');
+        expect(signupContainer).toHaveTextContent('Interested in receiving 2CHATS security, product, promotions, and company updates updates via newsletter?Sign up at https://2chats.com/security-updates/.');
     });
 
     it('should show newsletter related opt-in or text for cloud', async () => {
@@ -400,6 +400,6 @@ describe('components/signup/Signup', () => {
         const checkInput = screen.getByTestId('signup-body-card-form-check-newsletter');
         expect(checkInput).toHaveAttribute('type', 'checkbox');
 
-        expect(signupContainer).toHaveTextContent('I would like to receive Mattermost security updates via newsletter. By subscribing, I consent to receive emails from Mattermost with product updates, promotions, and company news. I have read the Privacy Policy and understand that I can unsubscribe at any time');
+        expect(signupContainer).toHaveTextContent('I would like to receive 2CHATS security updates via newsletter. By subscribing, I consent to receive emails from 2CHATS with product updates, promotions, and company news. I have read the Privacy Policy and understand that I can unsubscribe at any time');
     });
 });

@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {useIntl} from 'react-intl';
 
-import type {AdminConfig} from '@mattermost/types/config';
+import type {AdminConfig} from '@2chats/types/config';
 
 import {ldapTest} from 'actions/admin_actions';
 
@@ -13,8 +13,8 @@ import {impactModifiers} from '../dashboard.data';
 import {ItemStatus} from '../dashboard.type';
 import type {ItemModel, Options} from '../dashboard.type';
 
-// import {Client4} from 'mattermost-redux/client';
-// import {AnalyticsRow} from '@mattermost/types/admin';
+// import {Client4} from '2chats-redux/client';
+// import {AnalyticsRow} from '@2chats/types/admin';
 
 const usesLDAP = async (
     config: Partial<AdminConfig>,
@@ -69,7 +69,7 @@ const usesLDAP = async (
 };
 
 // // commented out for now.
-// // @see discussion here: https://github.com/mattermost/mattermost-webapp/pull/9822#discussion_r806879385
+// // @see discussion here: https://github.com/2chats/2chats-webapp/pull/9822#discussion_r806879385
 // const fetchGuestAccounts = async (
 //     config: Partial<AdminConfig>,
 //     analytics: AnalyticsState | undefined,
@@ -109,7 +109,7 @@ const usesLDAP = async (
 //             defaultMessage: 'Several user accounts are using different domains than your Site URL. You can control user access to channels and teams with guest accounts. We recommend starting an Enterprise trial and enabling Guest Access.',
 //         }),
 //         ...options.trialOrEnterpriseCtaConfig,
-//         infoUrl: 'https://docs.mattermost.com/onboard/guest-accounts.html',
+//         infoUrl: 'https://docs.2chats.com/onboard/guest-accounts.html',
 //         infoText: formatMessage({id: 'admin.reporting.workspace_optimization.cta.learnMore', defaultMessage: 'Learn more'}),
 //         telemetryAction: 'guest-accounts',
 //         status,

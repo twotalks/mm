@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import caps from 'lodash/capitalize';
@@ -17,7 +17,7 @@ import type {
     FormatRelativeTimeOptions} from 'react-intl';
 import {isValidElementType} from 'react-is';
 
-import type {RequireOnlyOne} from '@mattermost/types/utilities';
+import type {RequireOnlyOne} from '@2chats/types/utilities';
 
 import {isSameYear, isWithin, isEqual, getDiff} from 'utils/datetime';
 import {resolve} from 'utils/resolvable';
@@ -220,7 +220,7 @@ class Timestamp extends PureComponent<Props, State> {
 
             return {relative, date, time};
         } catch {
-            // fallback to moment for unsupported timezones
+            // fallback to moment for  timezones
             const {timeZone, hourCycle, hour12} = this.props;
 
             const momentValue = moment.utc(value.getTime());

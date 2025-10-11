@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Store} from 'redux';
 
-import type {UserAutocomplete} from '@mattermost/types/autocomplete';
-import type {Channel} from '@mattermost/types/channels';
-import type {AutocompleteSuggestion} from '@mattermost/types/integrations';
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserAutocomplete} from '@2chats/types/autocomplete';
+import type {Channel} from '@2chats/types/channels';
+import type {AutocompleteSuggestion} from '@2chats/types/integrations';
+import type {UserProfile} from '@2chats/types/users';
 
-import {autocompleteChannels} from 'mattermost-redux/actions/channels';
+import {autocompleteChannels} from '2chats-redux/actions/channels';
 
 import {autocompleteUsersInChannel} from 'actions/views/channel';
 

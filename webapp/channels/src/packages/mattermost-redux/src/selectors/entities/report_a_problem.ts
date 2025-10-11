@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getBrowserInfo, getPlatformInfo} from 'mattermost-redux/utils/browser_info';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getBrowserInfo, getPlatformInfo} from '2chats-redux/utils/browser_info';
 
 import {getConfig, getLicense} from './general';
 import {getCurrentTeamId} from './teams';
@@ -25,9 +25,9 @@ export function getReportAProblemLink(state: GlobalState): string {
     case 'default': {
         const isLicensed = getLicense(state).IsLicensed === 'true';
         if (isLicensed) {
-            return 'https://mattermost.com/pl/report_a_problem_licensed';
+            return 'https://2chats.com/pl/report_a_problem_licensed';
         }
-        return 'https://mattermost.com/pl/report_a_problem_unlicensed';
+        return 'https://2chats.com/pl/report_a_problem_unlicensed';
     }
     }
     return '';
@@ -45,7 +45,7 @@ export const getSystemInfoMailtoLink = createSelector(
         const {browser, browserVersion} = getBrowserInfo();
         const platformName = getPlatformInfo();
 
-        const subject = `Problem with ${siteName || 'Mattermost'} app`;
+        const subject = `Problem with ${siteName || '2CHATS'} app`;
         const body = `
 System Information:
 - User ID: ${currentUserId}

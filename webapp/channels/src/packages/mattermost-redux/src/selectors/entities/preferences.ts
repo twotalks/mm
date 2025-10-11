@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {CollapsedThreads} from '@mattermost/types/config';
-import type {PreferencesType, PreferenceType} from '@mattermost/types/preferences';
-import type {GlobalState} from '@mattermost/types/store';
+import {CollapsedThreads} from '@2chats/types/config';
+import type {PreferencesType, PreferenceType} from '@2chats/types/preferences';
+import type {GlobalState} from '@2chats/types/store';
 
-import {General, Preferences} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getConfig, getFeatureFlagValue, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {createIdsSelector, createShallowSelector} from 'mattermost-redux/utils/helpers';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
-import {setThemeDefaults} from 'mattermost-redux/utils/theme_utils';
+import {General, Preferences} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getConfig, getFeatureFlagValue, getLicense} from '2chats-redux/selectors/entities/general';
+import {createIdsSelector, createShallowSelector} from '2chats-redux/utils/helpers';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
+import {setThemeDefaults} from '2chats-redux/utils/theme_utils';
 
 export function getMyPreferences(state: GlobalState): { [x: string]: PreferenceType } {
     return state.entities.preferences.myPreferences;
@@ -135,7 +135,7 @@ const getThemePreference = createSelector(
 
 export type ThemeKey = 'denim' | 'sapphire' | 'quartz' | 'indigo' | 'onyx';
 
-export type LegacyThemeType = 'Mattermost' | 'Organization' | 'Mattermost Dark' | 'Windows Dark';
+export type LegacyThemeType = '2CHATS' | 'Organization' | '2CHATS Dark' | 'Windows Dark';
 
 export type ThemeType = 'Denim' | 'Sapphire' | 'Quartz' | 'Indigo' | 'Onyx';
 

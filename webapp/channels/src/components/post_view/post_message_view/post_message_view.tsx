@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {Post} from '@mattermost/types/posts';
+import type {Post} from '@2chats/types/posts';
 
-import {Posts} from 'mattermost-redux/constants';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
-import {isPostEphemeral} from 'mattermost-redux/utils/post_utils';
+import {Posts} from '2chats-redux/constants';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
+import {isPostEphemeral} from '2chats-redux/utils/post_utils';
 
 import store from 'stores/redux_store';
 

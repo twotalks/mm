@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import fs from 'fs';
 
 import nock from 'nock';
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
-import {UserTypes} from 'mattermost-redux/action_types';
-import * as Actions from 'mattermost-redux/actions/teams';
-import {loadMe} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {RequestStatus} from 'mattermost-redux/constants';
+import {UserTypes} from '2chats-redux/action_types';
+import * as Actions from '2chats-redux/actions/teams';
+import {loadMe} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {RequestStatus} from '2chats-redux/constants';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';
@@ -640,7 +640,7 @@ describe('Actions.Teams', () => {
         let state = store.getState();
         expect(state.entities.teams.teams[team!.id].invite_id).toEqual('');
 
-        const imageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const imageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         nock(Client4.getTeamRoute(team!.id)).
             post('/image').

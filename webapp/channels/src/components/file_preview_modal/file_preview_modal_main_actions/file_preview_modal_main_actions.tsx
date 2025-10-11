@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo, useEffect, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {FileInfo} from '@mattermost/types/files';
+import type {FileInfo} from '@2chats/types/files';
 
-import {getFilePublicLink} from 'mattermost-redux/actions/files';
-import {getFilePublicLink as selectFilePublicLink} from 'mattermost-redux/selectors/entities/files';
+import {getFilePublicLink} from '2chats-redux/actions/files';
+import {getFilePublicLink as selectFilePublicLink} from '2chats-redux/selectors/entities/files';
 
 import CopyButton from 'components/copy_button';
 import ExternalLink from 'components/external_link';

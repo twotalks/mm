@@ -64,7 +64,7 @@
         "ExperimentalEnableHardenedMode": false
     },
     "TeamSettings": {
-        "SiteName": "Mattermost",
+        "SiteName": "2CHATS",
         "MaxUsersPerTeam": 50,
         "EnableUserCreation": true,
         "EnableOpenServer": false,
@@ -90,7 +90,7 @@
     },
     "SqlSettings": {
         "DriverName": "mysql",
-        "DataSource": "mmuser:mostest@tcp(localhost:3306)/mattermost_test?charset=utf8mb4\u0026readTimeout=30s\u0026writeTimeout=30s\u0026maxAllowedPacket=4194304",
+        "DataSource": "mmuser:mostest@tcp(localhost:3306)/2chats_test?charset=utf8mb4\u0026readTimeout=30s\u0026writeTimeout=30s\u0026maxAllowedPacket=4194304",
         "DataSourceReplicas": [],
         "DataSourceSearchReplicas": [],
         "Trace": false,
@@ -182,14 +182,14 @@
         "ShowFullName": true
     },
     "SupportSettings": {
-        "TermsOfServiceLink": "https://mattermost.com/pl/terms-of-use/",
-        "PrivacyPolicyLink": "https://mattermost.com/pl/privacy-policy/",
-        "AboutLink": "https://mattermost.com/default-about/",
-        "HelpLink": "https://mattermost.com/pl/help/",
-        "ReportAProblemLink": "https://mattermost.com/pl/report-a-bug",
+        "TermsOfServiceLink": "https://2chats.com/pl/terms-of-use/",
+        "PrivacyPolicyLink": "https://2chats.com/pl/privacy-policy/",
+        "AboutLink": "https://2chats.com/default-about/",
+        "HelpLink": "https://2chats.com/pl/help/",
+        "ReportAProblemLink": "https://2chats.com/pl/report-a-bug",
         "ReportAProblemType": "link",
         "ForgotPasswordLink": "",
-        "SupportEmail": "feedback@mattermost.com"
+        "SupportEmail": "feedback@2chats.com"
     },
     "AnnouncementSettings": {
         "EnableBanner": false,
@@ -296,9 +296,9 @@
         "LoginButtonTextColor": ""
     },
     "NativeAppSettings": {
-        "AppDownloadLink": "https://mattermost.com/download/",
-        "AndroidAppDownloadLink": "https://mattermost.com/pl/android-app/",
-        "IosAppDownloadLink": "https://mattermost.com/pl/ios-app/"
+        "AppDownloadLink": "https://2chats.com/download/",
+        "AndroidAppDownloadLink": "https://2chats.com/pl/android-app/",
+        "IosAppDownloadLink": "https://2chats.com/pl/ios-app/"
     },
     "ClusterSettings": {
         "Enable": false,

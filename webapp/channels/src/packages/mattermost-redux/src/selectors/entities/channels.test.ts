@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel} from '@mattermost/types/channels';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Channel} from '@2chats/types/channels';
+import type {GlobalState} from '@2chats/types/store';
 
-import {General, Permissions} from 'mattermost-redux/constants';
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
-import {sortChannelsByDisplayName, getDirectChannelName} from 'mattermost-redux/utils/channel_utils';
-import deepFreezeAndThrowOnMutation from 'mattermost-redux/utils/deep_freeze';
+import {General, Permissions} from '2chats-redux/constants';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
+import {sortChannelsByDisplayName, getDirectChannelName} from '2chats-redux/utils/channel_utils';
+import deepFreezeAndThrowOnMutation from '2chats-redux/utils/deep_freeze';
 
 import * as Selectors from './channels';
 

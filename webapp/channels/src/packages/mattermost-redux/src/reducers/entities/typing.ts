@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 
-import type {Typing} from '@mattermost/types/typing';
+import type {Typing} from '@2chats/types/typing';
 
-import {WebsocketEvents} from 'mattermost-redux/constants';
+import {WebsocketEvents} from '2chats-redux/constants';
 
 export default function typing(state: Typing = {}, action: AnyAction): Typing {
     const {

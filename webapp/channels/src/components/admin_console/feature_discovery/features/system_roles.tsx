@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const SystemRolesFeatureDiscovery: React.FC = () => {
             minimumSKURequiredForFeature={LicenseSkus.Enterprise}
             title={defineMessage({
                 id: 'admin.system_roles_feature_discovery.title',
-                defaultMessage: 'Provide controlled access to the System Console with Mattermost Enterprise',
+                defaultMessage: 'Provide controlled access to the System Console with 2CHATS Enterprise',
             })}
             copy={defineMessage({
                 id: 'admin.system_roles_feature_discovery.copy',
                 defaultMessage: 'Assign customizable admin roles to give designated users read and/or write access to select sections of System Console.',
             })}
-            learnMoreURL='https://docs.mattermost.com/deployment/admin-roles.html'
+            learnMoreURL='https://docs.2chats.com/deployment/admin-roles.html'
             featureDiscoveryImage={
                 <SystemRolesSVG
                     width={294}

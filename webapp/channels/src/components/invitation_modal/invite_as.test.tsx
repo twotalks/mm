@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -13,8 +13,8 @@ import {CloudProducts} from 'utils/constants';
 
 import InviteAs, {InviteType} from './invite_as';
 
-jest.mock('mattermost-redux/selectors/entities/users', () => ({
-    ...jest.requireActual('mattermost-redux/selectors/entities/users') as typeof import('mattermost-redux/selectors/entities/users'),
+jest.mock('2chats-redux/selectors/entities/users', () => ({
+    ...jest.requireActual('2chats-redux/selectors/entities/users') as typeof import('2chats-redux/selectors/entities/users'),
     isCurrentUserSystemAdmin: () => true,
 }));
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
@@ -20,7 +20,7 @@ describe('Client4', () => {
     describe('doFetchWithResponse', () => {
         test('serverVersion should be set from response header', async () => {
             const client = new Client4();
-            client.setUrl('http://mattermost.example.com');
+            client.setUrl('http://2chats.example.com');
 
             expect(client.serverVersion).toEqual('');
 
@@ -43,7 +43,7 @@ describe('Client4', () => {
 
         test('should parse NDJSON responses correctly', async () => {
             const client = new Client4();
-            client.setUrl('http://mattermost.example.com');
+            client.setUrl('http://2chats.example.com');
 
             const userId = 'dummy-user-id';
             const page = -1; // Special value to trigger NDJSON response

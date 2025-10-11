@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // Purpose of this file to exists is only required until channel header dropdown is migrated to new menus
@@ -11,10 +11,10 @@ import {
     LinkVariantIcon,
     PaperclipIcon,
     BookmarkOutlineIcon,
-} from '@mattermost/compass-icons/components';
-import type {Channel} from '@mattermost/types/channels';
+} from '@2chats/compass-icons/components';
+import type {Channel} from '@2chats/types/channels';
 
-import {getChannelBookmarks} from 'mattermost-redux/selectors/entities/channel_bookmarks';
+import {getChannelBookmarks} from '2chats-redux/selectors/entities/channel_bookmarks';
 
 import {useBookmarkAddActions} from 'components/channel_bookmarks/channel_bookmarks_menu';
 import {MAX_BOOKMARKS_PER_CHANNEL, useCanUploadFiles, useChannelBookmarkPermission} from 'components/channel_bookmarks/utils';

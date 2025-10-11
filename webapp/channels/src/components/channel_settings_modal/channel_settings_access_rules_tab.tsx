@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useEffect, useCallback, useMemo, useRef} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {UserPropertyField} from '@mattermost/types/properties';
+import type {Channel} from '@2chats/types/channels';
+import type {UserPropertyField} from '@2chats/types/properties';
 
-import {getAccessControlSettings} from 'mattermost-redux/selectors/entities/access_control';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {getAccessControlSettings} from '2chats-redux/selectors/entities/access_control';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import TableEditor from 'components/admin_console/access_control/editors/table_editor/table_editor';
 import ConfirmModal from 'components/confirm_modal';
@@ -645,7 +645,7 @@ function ChannelSettingsAccessRulesTab({
                         if (isEmptyRulesState) {
                             return formatMessage({
                                 id: 'channel_settings.access_rules.auto_sync_empty_state_description',
-                                defaultMessage: 'Auto-add is disabled because no access rules are defined. Channel will use standard Mattermost access controls.',
+                                defaultMessage: 'Auto-add is disabled because no access rules are defined. Channel will use standard 2CHATS access controls.',
                             });
                         }
 
@@ -663,7 +663,7 @@ function ChannelSettingsAccessRulesTab({
                             if (systemPolicies && systemPolicies.length > 0) {
                                 return formatMessage({
                                     id: 'channel_settings.access_rules.auto_sync_system_policy_applied_description',
-                                    defaultMessage: 'Auto-add is disabled because no channel-level access rules are defined. Channel access will still be restricted by the applied system policy in addition to standard Mattermost access controls.',
+                                    defaultMessage: 'Auto-add is disabled because no channel-level access rules are defined. Channel access will still be restricted by the applied system policy in addition to standard 2CHATS access controls.',
                                 });
                             }
 

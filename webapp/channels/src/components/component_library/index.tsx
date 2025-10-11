@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React, {useCallback, useEffect, useMemo, useState} from 'react';
 
-import {Preferences} from 'mattermost-redux/constants';
+import {Preferences} from '2chats-redux/constants';
 
 import {applyTheme} from 'utils/utils';
 

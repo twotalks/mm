@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,16 +6,16 @@ import React, {useCallback, useMemo} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {UserProfile} from '@mattermost/types/users';
+import type {ServerError} from '@2chats/types/errors';
+import type {UserProfile} from '@2chats/types/users';
 
-import {updateUserActive} from 'mattermost-redux/actions/users';
-import {Permissions} from 'mattermost-redux/constants';
-import General from 'mattermost-redux/constants/general';
-import {getConfig} from 'mattermost-redux/selectors/entities/admin';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {haveISystemPermission} from 'mattermost-redux/selectors/entities/roles_helpers';
-import {isSystemAdmin, isGuest} from 'mattermost-redux/utils/user_utils';
+import {updateUserActive} from '2chats-redux/actions/users';
+import {Permissions} from '2chats-redux/constants';
+import General from '2chats-redux/constants/general';
+import {getConfig} from '2chats-redux/selectors/entities/admin';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {haveISystemPermission} from '2chats-redux/selectors/entities/roles_helpers';
+import {isSystemAdmin, isGuest} from '2chats-redux/utils/user_utils';
 
 import {adminResetMfa} from 'actions/admin_actions';
 import {openModal} from 'actions/views/modals';

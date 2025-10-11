@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -32,7 +32,7 @@ describe('components/DatabaseSettings', () => {
                 MaxOpenConns: 100,
                 Trace: false,
                 DisableDatabaseSearch: true,
-                DataSource: 'postgres://mmuser:mostest@localhost/mattermost_test?sslmode=disable\u0026connect_timeout=10',
+                DataSource: 'postgres://mmuser:mostest@localhost/2chats_test?sslmode=disable\u0026connect_timeout=10',
                 QueryTimeout: 10,
                 ConnMaxLifetimeMilliseconds: 10,
                 ConnMaxIdleTimeMilliseconds: 20,

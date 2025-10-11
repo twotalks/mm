@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {getAccessControlPolicy, deleteAccessControlPolicy, assignChannelsToAccessControlPolicy, searchAccessControlPolicies, unassignChannelsFromAccessControlPolicy} from 'mattermost-redux/actions/access_control';
+import {getAccessControlPolicy, deleteAccessControlPolicy, assignChannelsToAccessControlPolicy, searchAccessControlPolicies, unassignChannelsFromAccessControlPolicy} from '2chats-redux/actions/access_control';
 import {
     addChannelMember,
     deleteChannel,
@@ -20,20 +20,20 @@ import {
     unarchiveChannel,
     updateChannelMemberSchemeRoles,
     updateChannelPrivacy,
-} from 'mattermost-redux/actions/channels';
+} from '2chats-redux/actions/channels';
 import {
     getGroupsAssociatedToChannel as fetchAssociatedGroups,
     linkGroupSyncable,
     patchGroupSyncable,
     unlinkGroupSyncable,
-} from 'mattermost-redux/actions/groups';
-import {getScheme as loadScheme} from 'mattermost-redux/actions/schemes';
-import {getTeam as fetchTeam} from 'mattermost-redux/actions/teams';
-import {getChannel, getChannelModerations} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getAllGroups, getGroupsAssociatedToChannel} from 'mattermost-redux/selectors/entities/groups';
-import {getScheme} from 'mattermost-redux/selectors/entities/schemes';
-import {getTeam} from 'mattermost-redux/selectors/entities/teams';
+} from '2chats-redux/actions/groups';
+import {getScheme as loadScheme} from '2chats-redux/actions/schemes';
+import {getTeam as fetchTeam} from '2chats-redux/actions/teams';
+import {getChannel, getChannelModerations} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getAllGroups, getGroupsAssociatedToChannel} from '2chats-redux/selectors/entities/groups';
+import {getScheme} from '2chats-redux/selectors/entities/schemes';
+import {getTeam} from '2chats-redux/selectors/entities/teams';
 
 import {setNavigationBlocked} from 'actions/admin_actions';
 

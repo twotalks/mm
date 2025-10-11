@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import {isMessageAttachmentArray} from '@mattermost/types/message_attachments';
-import type {Post} from '@mattermost/types/posts';
+import {isMessageAttachmentArray} from '@2chats/types/message_attachments';
+import type {Post} from '@2chats/types/posts';
 
 import AttachmentCard from './attachment_card';
 import FileCard from './file_card';

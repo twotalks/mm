@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Emoji, SystemEmoji} from '@mattermost/types/emojis';
+import type {Emoji, SystemEmoji} from '@2chats/types/emojis';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 export function isSystemEmoji(emoji: Emoji): emoji is SystemEmoji {
     if ('category' in emoji) {
@@ -14,9 +14,9 @@ export function isSystemEmoji(emoji: Emoji): emoji is SystemEmoji {
 }
 
 export function getEmojiImageUrl(emoji: Emoji): string {
-    // If its the mattermost custom emoji
-    if (!isSystemEmoji(emoji) && emoji.id === 'mattermost') {
-        return Client4.getSystemEmojiImageUrl('mattermost');
+    // If its the 2chats custom emoji
+    if (!isSystemEmoji(emoji) && emoji.id === '2chats') {
+        return Client4.getSystemEmojiImageUrl('2chats');
     }
 
     if (isSystemEmoji(emoji)) {

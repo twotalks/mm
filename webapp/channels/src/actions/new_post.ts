@@ -1,28 +1,28 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {ChannelType} from '@mattermost/types/channels';
-import type {Post} from '@mattermost/types/posts';
+import type {ChannelType} from '@2chats/types/channels';
+import type {Post} from '@2chats/types/posts';
 
 import {
     actionsToMarkChannelAsRead,
     actionsToMarkChannelAsUnread,
     markChannelAsViewedOnServer,
-} from 'mattermost-redux/actions/channels';
-import * as PostActions from 'mattermost-redux/actions/posts';
-import {getCurrentChannelId, isManuallyUnread} from 'mattermost-redux/selectors/entities/channels';
-import * as PostSelectors from 'mattermost-redux/selectors/entities/posts';
-import {isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getThread} from 'mattermost-redux/selectors/entities/threads';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/actions/channels';
+import * as PostActions from '2chats-redux/actions/posts';
+import {getCurrentChannelId, isManuallyUnread} from '2chats-redux/selectors/entities/channels';
+import * as PostSelectors from '2chats-redux/selectors/entities/posts';
+import {isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getThread} from '2chats-redux/selectors/entities/threads';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 import {
     isFromWebhook,
     isSystemMessage,
     shouldIgnorePost,
-} from 'mattermost-redux/utils/post_utils';
+} from '2chats-redux/utils/post_utils';
 
 import {sendDesktopNotification} from 'actions/notification_actions';
 import {updateThreadLastOpened} from 'actions/views/threads';

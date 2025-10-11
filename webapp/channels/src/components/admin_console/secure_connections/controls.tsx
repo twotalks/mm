@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ReactNode} from 'react';
@@ -6,7 +6,7 @@ import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import styled, {css} from 'styled-components';
 
-import type {RemoteCluster} from '@mattermost/types/remote_clusters';
+import type {RemoteCluster} from '@2chats/types/remote_clusters';
 
 import Timestamp, {RelativeRanges} from 'components/timestamp';
 import WithTooltip from 'components/with_tooltip';

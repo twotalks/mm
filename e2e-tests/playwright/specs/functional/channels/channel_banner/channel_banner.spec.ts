@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {test} from '@mattermost/playwright-lib';
+import {test} from '@2chats/playwright-lib';
 import {getRandomId} from 'utils/utils';
 
 test('Should show channel banner when configured', async ({pw}) => {

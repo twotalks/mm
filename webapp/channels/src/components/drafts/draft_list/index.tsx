@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useSelector} from 'react-redux';
 
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
 import {getDraftRemotes, type Draft} from 'selectors/drafts';
 

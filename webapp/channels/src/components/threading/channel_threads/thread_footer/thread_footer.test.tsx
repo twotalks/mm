@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import type {UserThread} from '@mattermost/types/threads';
+import type {UserThread} from '@2chats/types/threads';
 
 import Timestamp from 'components/timestamp';
 import Avatars from 'components/widgets/users/avatars';

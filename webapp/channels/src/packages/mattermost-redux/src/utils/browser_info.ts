@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 export function getBrowserInfo() {
@@ -7,10 +7,10 @@ export function getBrowserInfo() {
     let browser = 'Unknown';
     let browserVersion = 'Unknown';
 
-    // Check if it's Mattermost Desktop App first
-    if (userAgent.includes('mattermost')) {
-        browser = 'Mattermost Desktop App';
-        const match = userAgent.match(/mattermost\/(\d+(\.\d+)*)/i);
+    // Check if it's 2CHATS Desktop App first
+    if (userAgent.includes('2chats')) {
+        browser = '2CHATS Desktop App';
+        const match = userAgent.match(/2chats\/(\d+(\.\d+)*)/i);
 
         if (match && match[1]) {
             browserVersion = match[1];

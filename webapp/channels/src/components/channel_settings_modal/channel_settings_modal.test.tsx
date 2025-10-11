@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen, waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import React from 'react';
 
-import {General} from 'mattermost-redux/constants';
+import {General} from '2chats-redux/constants';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
@@ -18,7 +18,7 @@ let mockPublicChannelPermission = true;
 let mockManageChannelAccessRulesPermission = false;
 
 // Mock the channel banner selector
-jest.mock('mattermost-redux/selectors/entities/channel_banner', () => ({
+jest.mock('2chats-redux/selectors/entities/channel_banner', () => ({
     selectChannelBannerEnabled: jest.fn().mockImplementation((state) => {
         // Return true only for advanced license, false for all others
         return state?.entities?.general?.license?.SkuShortName === 'advanced';
@@ -26,7 +26,7 @@ jest.mock('mattermost-redux/selectors/entities/channel_banner', () => ({
 }));
 
 // Mock the roles selector which is used for permission checks
-jest.mock('mattermost-redux/selectors/entities/roles', () => ({
+jest.mock('2chats-redux/selectors/entities/roles', () => ({
     haveIChannelPermission: jest.fn().mockImplementation((state, teamId, channelId, permission) => {
         // Return different values based on the permission being checked
         if (permission === 'delete_private_channel') {

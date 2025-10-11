@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import fs from 'fs';
 
 import nock from 'nock';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {GeneralTypes, UserTypes} from 'mattermost-redux/action_types';
-import * as Actions from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {General, RequestStatus} from 'mattermost-redux/constants';
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
+import {GeneralTypes, UserTypes} from '2chats-redux/action_types';
+import * as Actions from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {General, RequestStatus} from '2chats-redux/constants';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';
@@ -1334,7 +1334,7 @@ describe('Actions.Users', () => {
         });
         await store.dispatch(Actions.loadMe());
 
-        const testImageData = fs.createReadStream('src/packages/mattermost-redux/test/assets/images/test.png');
+        const testImageData = fs.createReadStream('src/packages/2chats-redux/test/assets/images/test.png');
 
         const beforeTime = new Date().getTime();
         const currentUserId = store.getState().entities.users.currentUserId;

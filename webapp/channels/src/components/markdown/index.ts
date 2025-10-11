@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect, type ConnectedProps} from 'react-redux';
 
-import {Preferences} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getChannelNameToDisplayNameMap} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getManagedResourcePaths} from 'mattermost-redux/selectors/entities/general';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getBool} from 'mattermost-redux/selectors/entities/preferences';
-import {getAllUserMentionKeys} from 'mattermost-redux/selectors/entities/search';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {Preferences} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getChannelNameToDisplayNameMap} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getManagedResourcePaths} from '2chats-redux/selectors/entities/general';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {getBool} from '2chats-redux/selectors/entities/preferences';
+import {getAllUserMentionKeys} from '2chats-redux/selectors/entities/search';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import {getEmojiMap} from 'selectors/emojis';
 

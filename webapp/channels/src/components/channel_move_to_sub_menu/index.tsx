@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
@@ -12,14 +12,14 @@ import {
     FolderMoveOutlineIcon,
     ChevronRightIcon,
     CheckIcon,
-} from '@mattermost/compass-icons/components';
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
-import type {Channel} from '@mattermost/types/channels';
+} from '@2chats/compass-icons/components';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
+import type {Channel} from '@2chats/types/channels';
 
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
-import {getCategoryInTeamWithChannel} from 'mattermost-redux/selectors/entities/channel_categories';
-import {getAllChannels} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
+import {getCategoryInTeamWithChannel} from '2chats-redux/selectors/entities/channel_categories';
+import {getAllChannels} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import {addChannelsInSidebar} from 'actions/views/channel_sidebar';
 import {openModal} from 'actions/views/modals';

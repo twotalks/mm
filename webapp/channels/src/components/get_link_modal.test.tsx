@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -17,7 +17,7 @@ describe('components/GetLinkModal', () => {
         onHide,
         onExited: jest.fn(),
         title: 'title',
-        link: 'https://mattermost.com',
+        link: 'https://2chats.com',
     };
 
     beforeEach(() => {

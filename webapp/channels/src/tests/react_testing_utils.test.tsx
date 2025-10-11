@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,16 +6,16 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {connect, useDispatch, useSelector} from 'react-redux';
 import {Link, Route} from 'react-router-dom';
 
-import {GenericModal} from '@mattermost/components';
+import {GenericModal} from '@2chats/components';
 
-import {UserTypes} from 'mattermost-redux/action_types';
-import {getUser} from 'mattermost-redux/selectors/entities/users';
+import {UserTypes} from '2chats-redux/action_types';
+import {getUser} from '2chats-redux/selectors/entities/users';
 
 import {openModal} from 'actions/views/modals';
 
 import ModalController from 'components/modal_controller';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import {TestHelper} from 'utils/test_helper';
 
 import type {GlobalState} from 'types/store';
@@ -138,10 +138,10 @@ describe('renderWithContext', () => {
         };
 
         const {rerender} = renderWithContext(
-            <TestComponent appTitle='Mattermost'/>,
+            <TestComponent appTitle='2CHATS'/>,
         );
 
-        expect(screen.getByText('About Mattermost')).toBeInTheDocument();
+        expect(screen.getByText('About 2CHATS')).toBeInTheDocument();
 
         rerender(
             <TestComponent appTitle='Mattermots'/>,

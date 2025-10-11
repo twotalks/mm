@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
@@ -6,13 +6,13 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {UserProfile as UserProfileType} from '@mattermost/types/users';
+import type {Channel} from '@2chats/types/channels';
+import type {UserProfile as UserProfileType} from '@2chats/types/users';
 
-import {fetchRemoteClusterInfo} from 'mattermost-redux/actions/shared_channels';
-import {getTheme} from 'mattermost-redux/selectors/entities/preferences';
-import {getRemoteDisplayName} from 'mattermost-redux/selectors/entities/shared_channels';
-import {getUser, makeGetDisplayName} from 'mattermost-redux/selectors/entities/users';
+import {fetchRemoteClusterInfo} from '2chats-redux/actions/shared_channels';
+import {getTheme} from '2chats-redux/selectors/entities/preferences';
+import {getRemoteDisplayName} from '2chats-redux/selectors/entities/shared_channels';
+import {getUser, makeGetDisplayName} from '2chats-redux/selectors/entities/users';
 
 import type {GlobalState} from 'types/store';
 

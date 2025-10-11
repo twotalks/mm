@@ -1,21 +1,21 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {DateTime} from 'luxon';
 import {useState, useEffect, useMemo} from 'react';
 import {useSelector} from 'react-redux';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getDirectChannel} from 'mattermost-redux/selectors/entities/channels';
-import {isScheduledPostsEnabled} from 'mattermost-redux/selectors/entities/scheduled_posts';
-import {getTimezoneForUserProfile, getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
+import {getDirectChannel} from '2chats-redux/selectors/entities/channels';
+import {isScheduledPostsEnabled} from '2chats-redux/selectors/entities/scheduled_posts';
+import {getTimezoneForUserProfile, getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
 import {
     getCurrentUserId,
     getStatusForUserId,
     getUser,
     makeGetDisplayName,
-} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/users';
 
 import Constants, {UserStatuses} from 'utils/constants';
 

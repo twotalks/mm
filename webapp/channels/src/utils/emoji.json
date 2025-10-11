@@ -57787,12 +57787,12 @@
         ]
     },
     {
-        "id": "mattermost",
-        "name": "Mattermost",
+        "id": "2chats",
+        "name": "2CHATS",
         "unified": "",
-        "short_name": "mattermost",
+        "short_name": "2chats",
         "short_names": [
-            "mattermost"
+            "2chats"
         ],
         "category": "custom"
     }

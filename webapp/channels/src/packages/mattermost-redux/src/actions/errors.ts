@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {serializeError} from 'serialize-error';
 import type {ErrorObject} from 'serialize-error';
 
-import {LogLevel} from '@mattermost/types/client4';
-import type {ServerError} from '@mattermost/types/errors';
-import type {GlobalState} from '@mattermost/types/store';
+import {LogLevel} from '@2chats/types/client4';
+import type {ServerError} from '@2chats/types/errors';
+import type {GlobalState} from '@2chats/types/store';
 
-import {ErrorTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {ErrorTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 export function dismissError(index: number) {
     return {

@@ -1,22 +1,22 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import type {ConnectedProps} from 'react-redux';
 import {withRouter} from 'react-router-dom';
 
-import type {Channel} from '@mattermost/types/channels';
+import type {Channel} from '@2chats/types/channels';
 
-import {fetchIsRestrictedDM} from 'mattermost-redux/actions/channels';
+import {fetchIsRestrictedDM} from '2chats-redux/actions/channels';
 import {
     getCurrentChannel,
     getMyChannelMembership,
     isDeactivatedDirectChannel,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getRoles} from 'mattermost-redux/selectors/entities/roles_helpers';
-import {getCurrentRelativeTeamUrl} from 'mattermost-redux/selectors/entities/teams';
-import {isFirstAdmin} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/channels';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getRoles} from '2chats-redux/selectors/entities/roles_helpers';
+import {getCurrentRelativeTeamUrl} from '2chats-redux/selectors/entities/teams';
+import {isFirstAdmin} from '2chats-redux/selectors/entities/users';
 
 import {goToLastViewedChannel} from 'actions/views/channel';
 

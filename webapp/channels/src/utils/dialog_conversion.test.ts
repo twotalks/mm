@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {AppFormValues} from '@mattermost/types/apps';
-import type {DialogElement} from '@mattermost/types/integrations';
+import type {AppFormValues} from '@2chats/types/apps';
+import type {DialogElement} from '@2chats/types/integrations';
 
 import {
     convertDialogToAppForm,

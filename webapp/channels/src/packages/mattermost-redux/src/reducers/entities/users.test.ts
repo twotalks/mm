@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {UserProfile, UsersState} from '@mattermost/types/users';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {UserProfile, UsersState} from '@2chats/types/users';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import {UserTypes, ChannelTypes} from 'mattermost-redux/action_types';
-import reducer from 'mattermost-redux/reducers/entities/users';
-import deepFreezeAndThrowOnMutation from 'mattermost-redux/utils/deep_freeze';
+import {UserTypes, ChannelTypes} from '2chats-redux/action_types';
+import reducer from '2chats-redux/reducers/entities/users';
+import deepFreezeAndThrowOnMutation from '2chats-redux/utils/deep_freeze';
 
 import {TestHelper} from 'utils/test_helper';
 

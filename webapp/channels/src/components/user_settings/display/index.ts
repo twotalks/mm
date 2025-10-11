@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
@@ -6,25 +6,25 @@ import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 import timezones from 'timezones.json';
 
-import {CollapsedThreads} from '@mattermost/types/config';
+import {CollapsedThreads} from '@2chats/types/config';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {autoUpdateTimezone} from 'mattermost-redux/actions/timezone';
-import {patchUser, updateMe} from 'mattermost-redux/actions/users';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {autoUpdateTimezone} from '2chats-redux/actions/timezone';
+import {patchUser, updateMe} from '2chats-redux/actions/users';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
 import {
     get,
     isCollapsedThreadsAllowed,
     getCollapsedThreadsPreference,
-} from 'mattermost-redux/selectors/entities/preferences';
+} from '2chats-redux/selectors/entities/preferences';
 import {
     generateCurrentTimezoneLabel,
     getCurrentTimezoneFull,
     getCurrentTimezoneLabel,
     getTimezoneForUserProfile,
-} from 'mattermost-redux/selectors/entities/timezone';
-import {getCurrentUserId, getUser} from 'mattermost-redux/selectors/entities/users';
-import {getUserCurrentTimezone} from 'mattermost-redux/utils/timezone_utils';
+} from '2chats-redux/selectors/entities/timezone';
+import {getCurrentUserId, getUser} from '2chats-redux/selectors/entities/users';
+import {getUserCurrentTimezone} from '2chats-redux/utils/timezone_utils';
 
 import {getLanguages, isLanguageAvailable} from 'i18n/i18n';
 import {Preferences} from 'utils/constants';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,9 +6,9 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {setStatus} from 'mattermost-redux/actions/users';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {setStatus} from '2chats-redux/actions/users';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {getCurrentLocale} from 'selectors/i18n';
 

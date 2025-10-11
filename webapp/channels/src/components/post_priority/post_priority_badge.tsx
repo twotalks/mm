@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import styled from 'styled-components';
 
-import {AlertOutlineIcon, AlertCircleOutlineIcon} from '@mattermost/compass-icons/components';
-import {PostPriority} from '@mattermost/types/posts';
+import {AlertOutlineIcon, AlertCircleOutlineIcon} from '@2chats/compass-icons/components';
+import {PostPriority} from '@2chats/types/posts';
 
 type Props = {
     priority?: PostPriority;

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {areEqual} from 'react-window';
 
-import type {UserThread} from '@mattermost/types/threads';
+import type {UserThread} from '@2chats/types/threads';
 
 import SearchHintSVG from 'components/common/svg_images_components/search_hint_svg';
 import LoadingScreen from 'components/loading_screen';

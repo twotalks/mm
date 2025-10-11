@@ -1,25 +1,25 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {ClientConfig} from '@mattermost/types/config';
-import type {UserThread} from '@mattermost/types/threads';
+import type {Channel} from '@2chats/types/channels';
+import type {ClientConfig} from '@2chats/types/config';
+import type {UserThread} from '@2chats/types/threads';
 
-import {fetchRHSAppsBindings} from 'mattermost-redux/actions/apps';
-import {getNewestPostThread, getPostThread} from 'mattermost-redux/actions/posts';
-import {getThread as fetchThread, updateThreadRead} from 'mattermost-redux/actions/threads';
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
-import {makeGetChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getPost, makeGetPostIdsForThread} from 'mattermost-redux/selectors/entities/posts';
-import {isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getThread} from 'mattermost-redux/selectors/entities/threads';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {fetchRHSAppsBindings} from '2chats-redux/actions/apps';
+import {getNewestPostThread, getPostThread} from '2chats-redux/actions/posts';
+import {getThread as fetchThread, updateThreadRead} from '2chats-redux/actions/threads';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
+import {makeGetChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getPost, makeGetPostIdsForThread} from '2chats-redux/selectors/entities/posts';
+import {isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getThread} from '2chats-redux/selectors/entities/threads';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import {selectPostCard} from 'actions/views/rhs';
 import {updateThreadLastOpened, updateThreadLastUpdateAt} from 'actions/views/threads';

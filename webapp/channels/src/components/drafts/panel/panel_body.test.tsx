@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ComponentProps} from 'react';
 import React from 'react';
 import {Provider} from 'react-redux';
 
-import {PostPriority} from '@mattermost/types/posts';
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import {PostPriority} from '@2chats/types/posts';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
 import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 import mockStore from 'tests/test_store';

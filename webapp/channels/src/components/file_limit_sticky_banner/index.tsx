@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState} from 'react';
@@ -6,10 +6,10 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import styled from 'styled-components';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {isCurrentLicenseCloud, getSubscriptionProduct as selectSubscriptionProduct} from 'mattermost-redux/selectors/entities/cloud';
-import {get as selectPreference} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser, isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {isCurrentLicenseCloud, getSubscriptionProduct as selectSubscriptionProduct} from '2chats-redux/selectors/entities/cloud';
+import {get as selectPreference} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser, isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import AlertBanner from 'components/alert_banner';
 import useGetLimits from 'components/common/hooks/useGetLimits';
@@ -17,7 +17,7 @@ import useGetUsage from 'components/common/hooks/useGetUsage';
 import useOpenPricingModal from 'components/common/hooks/useOpenPricingModal';
 import NotifyAdminCTA from 'components/notify_admin_cta/notify_admin_cta';
 
-import {CloudProducts, LicenseSkus, MattermostFeatures, Preferences} from 'utils/constants';
+import {CloudProducts, LicenseSkus, 2CHATSFeatures, Preferences} from 'utils/constants';
 import {asGBString} from 'utils/limits';
 
 import type {GlobalState} from 'types/store';
@@ -149,7 +149,7 @@ function FileLimitStickyBanner() {
                             ctaText={chunks}
                             notifyRequestData={{
                                 required_plan: LicenseSkus.Professional,
-                                required_feature: MattermostFeatures.UNLIMITED_FILE_STORAGE,
+                                required_feature: 2CHATSFeatures.UNLIMITED_FILE_STORAGE,
                                 trial_notification: false,
                             }}
                         />),

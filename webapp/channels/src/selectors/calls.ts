@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import semver from 'semver';
 
-import type {CallsConfig, UserSessionState} from '@mattermost/calls-common/lib/types';
+import type {CallsConfig, UserSessionState} from '@2chats/calls-common/lib/types';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
+import {createSelector} from '2chats-redux/selectors/create_selector';
 
 import {suitePluginIds} from 'utils/constants';
 

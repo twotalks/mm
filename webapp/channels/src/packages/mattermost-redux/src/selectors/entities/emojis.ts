@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {CustomEmoji} from '@mattermost/types/emojis';
-import type {GlobalState} from '@mattermost/types/store';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {CustomEmoji} from '@2chats/types/emojis';
+import type {GlobalState} from '@2chats/types/store';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {createIdsSelector} from 'mattermost-redux/utils/helpers';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {createIdsSelector} from '2chats-redux/utils/helpers';
 
 export const getCustomEmojisEnabled = (state: GlobalState): boolean => {
     return getConfig(state)?.EnableCustomEmoji === 'true';

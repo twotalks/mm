@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import * as monaco from 'monaco-editor';
 import React, {useCallback, useEffect, useRef, useState, useMemo} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {AccessControlTestResult} from '@mattermost/types/access_control';
+import type {AccessControlTestResult} from '@2chats/types/access_control';
 
-import {searchUsersForExpression} from 'mattermost-redux/actions/access_control';
-import {debounce} from 'mattermost-redux/actions/helpers';
-import {Client4} from 'mattermost-redux/client';
+import {searchUsersForExpression} from '2chats-redux/actions/access_control';
+import {debounce} from '2chats-redux/actions/helpers';
+import {Client4} from '2chats-redux/client';
 
 import {MonacoLanguageProvider} from './language_provider';
 

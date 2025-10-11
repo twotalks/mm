@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {IntlShape} from 'react-intl';
 import {Provider} from 'react-redux';
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
-import {General} from 'mattermost-redux/constants';
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
+import {General} from '2chats-redux/constants';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
 
 import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 import {act} from 'tests/react_testing_utils';

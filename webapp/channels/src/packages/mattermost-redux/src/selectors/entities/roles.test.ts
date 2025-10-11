@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel} from '@mattermost/types/channels';
-import type {Group} from '@mattermost/types/groups';
-import type {TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel} from '@2chats/types/channels';
+import type {Group} from '@2chats/types/groups';
+import type {TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {General, Permissions} from 'mattermost-redux/constants';
-import * as Selectors from 'mattermost-redux/selectors/entities/roles';
-import {getMySystemPermissions, getMySystemRoles, getRoles} from 'mattermost-redux/selectors/entities/roles_helpers';
-import deepFreezeAndThrowOnMutation from 'mattermost-redux/utils/deep_freeze';
+import {General, Permissions} from '2chats-redux/constants';
+import * as Selectors from '2chats-redux/selectors/entities/roles';
+import {getMySystemPermissions, getMySystemRoles, getRoles} from '2chats-redux/selectors/entities/roles_helpers';
+import deepFreezeAndThrowOnMutation from '2chats-redux/utils/deep_freeze';
 
 import TestHelper from '../../../test/test_helper';
 

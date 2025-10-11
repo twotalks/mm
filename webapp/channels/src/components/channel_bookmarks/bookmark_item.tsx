@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnchorHTMLAttributes} from 'react';
@@ -8,12 +8,12 @@ import {useDispatch, useSelector} from 'react-redux';
 import {Link} from 'react-router-dom';
 import styled, {css} from 'styled-components';
 
-import type {ChannelBookmark} from '@mattermost/types/channel_bookmarks';
-import type {FileInfo} from '@mattermost/types/files';
-import type {Post} from '@mattermost/types/posts';
+import type {ChannelBookmark} from '@2chats/types/channel_bookmarks';
+import type {FileInfo} from '@2chats/types/files';
+import type {Post} from '@2chats/types/posts';
 
-import {getFile} from 'mattermost-redux/selectors/entities/files';
-import {getFileDownloadUrl} from 'mattermost-redux/utils/file_utils';
+import {getFile} from '2chats-redux/selectors/entities/files';
+import {getFileDownloadUrl} from '2chats-redux/utils/file_utils';
 
 import {openModal} from 'actions/views/modals';
 

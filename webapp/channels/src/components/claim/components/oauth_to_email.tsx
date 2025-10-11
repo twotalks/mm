@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React, {useRef, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import type {AuthChangeResponse} from '@mattermost/types/users';
+import type {AuthChangeResponse} from '@2chats/types/users';
 
-import type {PasswordConfig} from 'mattermost-redux/selectors/entities/general';
+import type {PasswordConfig} from '2chats-redux/selectors/entities/general';
 
 import {oauthToEmail} from 'actions/admin_actions.jsx';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -7,10 +7,10 @@ import ReactSelect from 'react-select';
 import type {OnChangeValue, StylesConfig} from 'react-select';
 import type {Timezone} from 'timezones.json';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {getTimezoneLabel} from 'mattermost-redux/utils/timezone_utils';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {getTimezoneLabel} from '2chats-redux/utils/timezone_utils';
 
 import SettingItemMax from 'components/setting_item_max';
 
@@ -175,7 +175,7 @@ export default class ManageTimezones extends React.PureComponent<Props, State> {
             previousTimezone = timeObject;
 
             // Some more context on why different 'utc' items are used can be found here.
-            // https://github.com/mattermost/mattermost/pull/29290#issuecomment-2478492626
+            // https://github.com/2chats/2chats/pull/29290#issuecomment-2478492626
             return {
                 value: timeObject.utc[index],
                 label: timeObject.text,

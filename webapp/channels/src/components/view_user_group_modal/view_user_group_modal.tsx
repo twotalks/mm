@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useRef, useState, useEffect, useCallback} from 'react';
 import {Modal} from 'react-bootstrap';
 import {defineMessage, FormattedMessage} from 'react-intl';
 
-import {useFocusTrap} from '@mattermost/components/src/hooks/useFocusTrap';
-import type {Group} from '@mattermost/types/groups';
-import {GroupSource, PluginGroupSourcePrefix} from '@mattermost/types/groups';
-import type {UserProfile} from '@mattermost/types/users';
+import {useFocusTrap} from '@2chats/components/src/hooks/useFocusTrap';
+import type {Group} from '@2chats/types/groups';
+import {GroupSource, PluginGroupSourcePrefix} from '@2chats/types/groups';
+import type {UserProfile} from '@2chats/types/users';
 
-import {debounce} from 'mattermost-redux/actions/helpers';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {debounce} from '2chats-redux/actions/helpers';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import LoadingScreen from 'components/loading_screen';
 import NoResultsIndicator from 'components/no_results_indicator';

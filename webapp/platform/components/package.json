@@ -1,5 +1,5 @@
 {
-  "name": "@mattermost/components",
+  "name": "@2chats/components",
   "version": "9.2.0",
   "private": true,
   "module": "dist/index.esm.js",
@@ -39,7 +39,7 @@
   },
   "peerDependencies": {
     "@babel/runtime-corejs3": "^7.17.8",
-    "@mattermost/compass-icons": "0.1.49",
+    "@2chats/compass-icons": "0.1.49",
     "classnames": "^2.3.1",
     "lodash": "^4.17.21",
     "react-intl": "*",
@@ -48,7 +48,7 @@
   },
   "dependencies": {
     "@tippyjs/react": "4.2.6",
-    "react-bootstrap": "github:mattermost/react-bootstrap#05559f4c61c5a314783c390d2d82906ee8c7e558",
+    "react-bootstrap": "github:2chats/react-bootstrap#05559f4c61c5a314783c390d2d82906ee8c7e558",
     "styled-components": "5.3.7"
   }
 }

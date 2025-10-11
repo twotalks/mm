@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import {UserTypes} from 'mattermost-redux/action_types';
-import * as Actions from 'mattermost-redux/actions/preferences';
-import {loadMe} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
+import {UserTypes} from '2chats-redux/action_types';
+import * as Actions from '2chats-redux/actions/preferences';
+import {loadMe} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import type {Theme} from '2chats-redux/selectors/entities/preferences';
 
 import TestHelper from '../../test/test_helper';
 import configureStore from '../../test/test_store';
@@ -199,7 +199,7 @@ describe('Actions.Preferences', () => {
                 category: 'theme',
                 name: team.id,
                 value: JSON.stringify({
-                    type: 'Mattermost',
+                    type: '2CHATS',
                 }),
             },
         ];
@@ -215,7 +215,7 @@ describe('Actions.Preferences', () => {
         await store.dispatch(Actions.getMyPreferences());
 
         const newTheme = {
-            type: 'Mattermost Dark',
+            type: '2CHATS Dark',
         } as unknown as Theme;
         nock(Client4.getUsersRoute()).
             put(`/${TestHelper.basicUser!.id}/preferences`).
@@ -239,7 +239,7 @@ describe('Actions.Preferences', () => {
         await store.dispatch(loadMe());
 
         const theme = {
-            type: 'Mattermost Dark',
+            type: '2CHATS Dark',
         };
         const existingPreferences = [
             {
@@ -253,7 +253,7 @@ describe('Actions.Preferences', () => {
                 category: 'theme',
                 name: TestHelper.generateId(),
                 value: JSON.stringify({
-                    type: 'Mattermost',
+                    type: '2CHATS',
                 }),
             },
             {
@@ -261,7 +261,7 @@ describe('Actions.Preferences', () => {
                 category: 'theme',
                 name: TestHelper.generateId(),
                 value: JSON.stringify({
-                    type: 'Mattermost',
+                    type: '2CHATS',
                 }),
             },
         ];

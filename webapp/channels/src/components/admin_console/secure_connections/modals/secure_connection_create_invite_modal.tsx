@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
-import {CheckIcon, ContentCopyIcon} from '@mattermost/compass-icons/components';
-import {GenericModal} from '@mattermost/components';
-import type {RemoteCluster} from '@mattermost/types/remote_clusters';
+import {CheckIcon, ContentCopyIcon} from '@2chats/compass-icons/components';
+import {GenericModal} from '@2chats/components';
+import type {RemoteCluster} from '@2chats/types/remote_clusters';
 
 import useCopyText, {messages as copymsg} from 'components/common/hooks/useCopyText';
 import LoadingScreen from 'components/loading_screen';

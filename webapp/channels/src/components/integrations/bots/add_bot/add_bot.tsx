@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,13 +6,13 @@ import type {ChangeEvent, FormEvent} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {Link} from 'react-router-dom';
 
-import type {Bot, BotPatch} from '@mattermost/types/bots';
-import type {Team} from '@mattermost/types/teams';
-import type {UserAccessToken, UserProfile} from '@mattermost/types/users';
+import type {Bot, BotPatch} from '@2chats/types/bots';
+import type {Team} from '@2chats/types/teams';
+import type {UserAccessToken, UserProfile} from '@2chats/types/users';
 
-import {General} from 'mattermost-redux/constants';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import * as UserUtils from 'mattermost-redux/utils/user_utils';
+import {General} from '2chats-redux/constants';
+import type {ActionResult} from '2chats-redux/types/actions';
+import * as UserUtils from '2chats-redux/utils/user_utils';
 
 import BackstageHeader from 'components/backstage/components/backstage_header';
 import ExternalLink from 'components/external_link';
@@ -669,7 +669,7 @@ export default class AddBot extends React.PureComponent<Props, State> {
                                 <div className='form__help'>
                                     <FormattedMessage
                                         id='bot.add.post_all.help'
-                                        defaultMessage='Bot will have access to post to all Mattermost channels including direct messages.'
+                                        defaultMessage='Bot will have access to post to all 2CHATS channels including direct messages.'
                                     />
                                 </div>
                             </div>
@@ -703,7 +703,7 @@ export default class AddBot extends React.PureComponent<Props, State> {
                                 <div className='form__help'>
                                     <FormattedMessage
                                         id='bot.add.post_channels.help'
-                                        defaultMessage='Bot will have access to post to all Mattermost public channels.'
+                                        defaultMessage='Bot will have access to post to all 2CHATS public channels.'
                                     />
                                 </div>
                             </div>

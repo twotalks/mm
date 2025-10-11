@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {getFirstAdminSetupComplete} from 'mattermost-redux/actions/general';
-import {getIsOnboardingFlowEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getActiveTeamsList} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUserId, isCurrentUserSystemAdmin, isFirstAdmin} from 'mattermost-redux/selectors/entities/users';
+import {getFirstAdminSetupComplete} from '2chats-redux/actions/general';
+import {getIsOnboardingFlowEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getActiveTeamsList} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUserId, isCurrentUserSystemAdmin, isFirstAdmin} from '2chats-redux/selectors/entities/users';
 
 import type {GlobalState} from 'types/store';
 

@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
 
-import {ScheduledPostTypes} from 'mattermost-redux/action_types';
-import {logError} from 'mattermost-redux/actions/errors';
-import {forceLogoutIfNecessary} from 'mattermost-redux/actions/helpers';
-import {Client4} from 'mattermost-redux/client';
-import type {DispatchFunc, GetStateFunc} from 'mattermost-redux/types/actions';
+import {ScheduledPostTypes} from '2chats-redux/action_types';
+import {logError} from '2chats-redux/actions/errors';
+import {forceLogoutIfNecessary} from '2chats-redux/actions/helpers';
+import {Client4} from '2chats-redux/client';
+import type {DispatchFunc, GetStateFunc} from '2chats-redux/types/actions';
 
 export function createSchedulePost(schedulePost: ScheduledPost, teamId: string, connectionId: string) {
     return async (dispatch: DispatchFunc) => {

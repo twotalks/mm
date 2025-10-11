@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -8,10 +8,10 @@ import type {MessageDescriptor} from 'react-intl';
 import {defineMessage, FormattedMessage, useIntl} from 'react-intl';
 import {css} from 'styled-components';
 
-import {CheckIcon, ChevronDownCircleOutlineIcon, EmailOutlineIcon, FormatListBulletedIcon, LinkVariantIcon, MenuVariantIcon, PoundIcon} from '@mattermost/compass-icons/components';
-import type IconProps from '@mattermost/compass-icons/components/props';
-import type {FieldType, FieldValueType, UserPropertyField} from '@mattermost/types/properties';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import {CheckIcon, ChevronDownCircleOutlineIcon, EmailOutlineIcon, FormatListBulletedIcon, LinkVariantIcon, MenuVariantIcon, PoundIcon} from '@2chats/compass-icons/components';
+import type IconProps from '@2chats/compass-icons/components/props';
+import type {FieldType, FieldValueType, UserPropertyField} from '@2chats/types/properties';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
 import * as Menu from 'components/menu';
 

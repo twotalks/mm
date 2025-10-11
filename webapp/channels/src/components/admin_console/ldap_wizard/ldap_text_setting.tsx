@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {MessageDescriptor} from 'react-intl';
 import {useIntl, defineMessages} from 'react-intl';
 
-import type {LdapDiagnosticResult} from '@mattermost/types/admin';
-import type {AdminConfig} from '@mattermost/types/config';
+import type {LdapDiagnosticResult} from '@2chats/types/admin';
+import type {AdminConfig} from '@2chats/types/config';
 
 import TextSetting from 'components/admin_console/text_setting';
 import FormError, {TYPE_BACKSTAGE} from 'components/form_error';

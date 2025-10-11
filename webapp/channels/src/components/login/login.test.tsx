@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {createMemoryHistory} from 'history';
 import React from 'react';
 
-import {RequestStatus} from 'mattermost-redux/constants';
+import {RequestStatus} from '2chats-redux/constants';
 
 import LocalStorageStore from 'stores/local_storage_store';
 
 import Login from 'components/login/login';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import {renderWithContext, screen, userEvent} from 'tests/react_testing_utils';
 import Constants, {WindowSizes} from 'utils/constants';
 
@@ -43,7 +43,7 @@ describe('components/login/Login', () => {
                     EnableCustomBrand: 'false',
                     CustomBrandText: '',
                     CustomDescriptionText: '',
-                    SiteName: 'Mattermost',
+                    SiteName: '2CHATS',
                     ExperimentalPrimaryTeam: '',
                     PasswordEnableForgotLink: 'true',
                 },

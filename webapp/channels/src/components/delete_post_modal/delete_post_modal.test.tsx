@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import {Modal} from 'react-bootstrap';
 
-import type {PostType, PostMetadata} from '@mattermost/types/posts';
+import type {PostType, PostMetadata} from '@2chats/types/posts';
 
 import DeletePostModal from 'components/delete_post_modal/delete_post_modal';
 

@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
+import {savePreferences} from '2chats-redux/actions/preferences';
 import {
     getSubscriptionProduct,
-} from 'mattermost-redux/selectors/entities/cloud';
-import {makeGetCategory} from 'mattermost-redux/selectors/entities/preferences';
+} from '2chats-redux/selectors/entities/cloud';
+import {makeGetCategory} from '2chats-redux/selectors/entities/preferences';
 import {
     getCurrentUser,
-} from 'mattermost-redux/selectors/entities/users';
-import {isSystemAdmin} from 'mattermost-redux/utils/user_utils';
+} from '2chats-redux/selectors/entities/users';
+import {isSystemAdmin} from '2chats-redux/utils/user_utils';
 
 import useGetLimits from 'components/common/hooks/useGetLimits';
 import useGetSubscription from 'components/common/hooks/useGetSubscription';

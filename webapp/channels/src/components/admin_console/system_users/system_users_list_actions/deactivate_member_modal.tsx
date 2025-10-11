@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {UserProfile} from '@mattermost/types/users';
+import type {ServerError} from '@2chats/types/errors';
+import type {UserProfile} from '@2chats/types/users';
 
-import {updateUserActive} from 'mattermost-redux/actions/users';
-import {getConfig} from 'mattermost-redux/selectors/entities/admin';
-import {getExternalBotAccounts} from 'mattermost-redux/selectors/entities/bots';
+import {updateUserActive} from '2chats-redux/actions/users';
+import {getConfig} from '2chats-redux/selectors/entities/admin';
+import {getExternalBotAccounts} from '2chats-redux/selectors/entities/bots';
 
 import ConfirmModalRedux from 'components/confirm_modal_redux';
 import ExternalLink from 'components/external_link';
@@ -117,7 +117,7 @@ export default function DeactivateMemberModal({user, onExited, onSuccess, onErro
                                         ),
                                         linkDocumentation: (msg: React.ReactNode) => (
                                             <ExternalLink
-                                                href='https://mattermost.com/pl/default-bot-accounts'
+                                                href='https://2chats.com/pl/default-bot-accounts'
                                                 location='system_users_dropdown'
                                             >
                                                 {msg}

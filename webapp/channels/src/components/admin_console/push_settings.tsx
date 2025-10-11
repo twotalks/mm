@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {WrappedComponentProps} from 'react-intl';
 import {FormattedMessage, defineMessage, defineMessages, injectIntl} from 'react-intl';
 
-import type {AdminConfig, ClientLicense, EmailSettings} from '@mattermost/types/config';
+import type {AdminConfig, ClientLicense, EmailSettings} from '@2chats/types/config';
 
 import ExternalLink from 'components/external_link';
 
@@ -190,11 +190,11 @@ class PushSettings extends OLDAdminSettings<Props, State> {
             pushServerHelpText = (
                 <FormattedMessage
                     id='admin.email.mhpnsHelp'
-                    defaultMessage='Download <linkIOS>Mattermost iOS app</linkIOS> from iTunes. Download <linkAndroid>Mattermost Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>Mattermost Hosted Push Notification Service</linkHPNS>.'
+                    defaultMessage='Download <linkIOS>2CHATS iOS app</linkIOS> from iTunes. Download <linkAndroid>2CHATS Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>2CHATS Hosted Push Notification Service</linkHPNS>.'
                     values={{
                         linkIOS: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/ios-app/'
+                                href='https://2chats.com/pl/ios-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -202,7 +202,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                         ),
                         linkAndroid: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/android-app/'
+                                href='https://2chats.com/pl/android-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -223,11 +223,11 @@ class PushSettings extends OLDAdminSettings<Props, State> {
             pushServerHelpText = (
                 <FormattedMessage
                     id='admin.email.mtpnsHelp'
-                    defaultMessage='Download <linkIOS>Mattermost iOS app</linkIOS> from iTunes. Download <linkAndroid>Mattermost Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>Mattermost Hosted Push Notification Service</linkHPNS>.'
+                    defaultMessage='Download <linkIOS>2CHATS iOS app</linkIOS> from iTunes. Download <linkAndroid>2CHATS Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>2CHATS Hosted Push Notification Service</linkHPNS>.'
                     values={{
                         linkIOS: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/ios-app/'
+                                href='https://2chats.com/pl/ios-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -235,7 +235,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                         ),
                         linkAndroid: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/android-app/'
+                                href='https://2chats.com/pl/android-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -260,7 +260,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                     values={{
                         link: (msg) => (
                             <ExternalLink
-                                href='https://docs.mattermost.com/'
+                                href='https://docs.2chats.com/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -285,11 +285,11 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                         />
                         <FormattedMessage
                             id='admin.email.agreeHPNS'
-                            defaultMessage=' I understand and accept the Mattermost Hosted Push Notification Service <linkTerms>Terms of Service</linkTerms> and <linkPrivacy>Privacy Policy</linkPrivacy>.'
+                            defaultMessage=' I understand and accept the 2CHATS Hosted Push Notification Service <linkTerms>Terms of Service</linkTerms> and <linkPrivacy>Privacy Policy</linkPrivacy>.'
                             values={{
                                 linkTerms: (msg) => (
                                     <ExternalLink
-                                        href='https://mattermost.com/hpns-terms/'
+                                        href='https://2chats.com/hpns-terms/'
                                         location='push_settings'
                                     >
                                         {msg}
@@ -297,7 +297,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                                 ),
                                 linkPrivacy: (msg) => (
                                     <ExternalLink
-                                        href='https://mattermost.com/data-processing-addendum/'
+                                        href='https://2chats.com/data-processing-addendum/'
                                         location='push_settings'
                                     >
                                         {msg}
@@ -352,7 +352,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                 <TextSetting
                     id='pushNotificationServer'
                     label={<FormattedMessage {...messages.pushServerTitle}/>}
-                    placeholder={defineMessage({id: 'admin.email.pushServerEx', defaultMessage: 'E.g.: "https://push-test.mattermost.com"'})}
+                    placeholder={defineMessage({id: 'admin.email.pushServerEx', defaultMessage: 'E.g.: "https://push-test.2chats.com"'})}
                     helpText={pushServerHelpText}
                     value={this.state.pushNotificationServer}
                     onChange={this.handleChange}

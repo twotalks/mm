@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -6,11 +6,11 @@ import {Modal} from 'react-bootstrap';
 import type {IntlShape} from 'react-intl';
 import {injectIntl, FormattedMessage, defineMessage} from 'react-intl';
 
-import type {ServerError} from '@mattermost/types/errors';
-import type {Group, GroupSource, SyncablePatch} from '@mattermost/types/groups';
-import {SyncableType} from '@mattermost/types/groups';
+import type {ServerError} from '@2chats/types/errors';
+import type {Group, GroupSource, SyncablePatch} from '@2chats/types/groups';
+import {SyncableType} from '@2chats/types/groups';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import MultiSelect from 'components/multiselect/multiselect';
 import type {Value} from 'components/multiselect/multiselect';

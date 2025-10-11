@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
 import React from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
-import type {StatusOK} from '@mattermost/types/client4';
-import type {ClientLicense, EnvironmentConfig} from '@mattermost/types/config';
-import type {ServerError} from '@mattermost/types/errors';
-import type {ServerLimits} from '@mattermost/types/limits';
-import type {GetFilteredUsersStatsOpts, UsersStats} from '@mattermost/types/users';
+import type {StatusOK} from '@2chats/types/client4';
+import type {ClientLicense, EnvironmentConfig} from '@2chats/types/config';
+import type {ServerError} from '@2chats/types/errors';
+import type {ServerLimits} from '@2chats/types/limits';
+import type {GetFilteredUsersStatsOpts, UsersStats} from '@2chats/types/users';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import ExternalLink from 'components/external_link';
 import AdminHeader from 'components/widgets/admin_console/admin_header';
@@ -335,7 +335,7 @@ export default class LicenseSettings extends React.PureComponent<Props, State> {
             );
         } else {
             // Note: DO NOT LOCALISE THESE STRINGS. Legally we can not since the license is in English.
-            // This is Mattermost Starter (Already downloaded the binary but no license has been set, or ended the trial period)
+            // This is 2CHATS Starter (Already downloaded the binary but no license has been set, or ended the trial period)
             leftPanel = (
                 <StarterLeftPanel
                     openEELicenseModal={this.openEELicenseModal}

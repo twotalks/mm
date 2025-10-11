@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {ServerError} from '@mattermost/types/errors';
+import type {Channel} from '@2chats/types/channels';
+import type {ServerError} from '@2chats/types/errors';
 
-import {getMorePostsForSearch, getMoreFilesForSearch} from 'mattermost-redux/actions/search';
-import {getCurrentChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getIsCrossTeamSearchEnabled} from 'mattermost-redux/selectors/entities/general';
+import {getMorePostsForSearch, getMoreFilesForSearch} from '2chats-redux/actions/search';
+import {getCurrentChannel} from '2chats-redux/selectors/entities/channels';
+import {getIsCrossTeamSearchEnabled} from '2chats-redux/selectors/entities/general';
 
 import {autocompleteChannelsForSearch} from 'actions/channel_actions';
 import {autocompleteUsersInCurrentTeam} from 'actions/user_actions';

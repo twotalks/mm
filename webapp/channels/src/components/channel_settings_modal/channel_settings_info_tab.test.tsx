@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act, screen} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import React from 'react';
 
-import type {ChannelType} from '@mattermost/types/channels';
+import type {ChannelType} from '@2chats/types/channels';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
@@ -13,7 +13,7 @@ import {TestHelper} from 'utils/test_helper';
 import ChannelSettingsInfoTab from './channel_settings_info_tab';
 
 // Mock the redux actions and selectors
-jest.mock('mattermost-redux/actions/channels', () => ({
+jest.mock('2chats-redux/actions/channels', () => ({
     patchChannel: jest.fn(),
     updateChannelPrivacy: jest.fn(),
 }));
@@ -38,7 +38,7 @@ let mockChannelPropertiesPermission = true;
 let mockConvertToPublicPermission = true;
 let mockConvertToPrivatePermission = true;
 
-jest.mock('mattermost-redux/selectors/entities/roles', () => ({
+jest.mock('2chats-redux/selectors/entities/roles', () => ({
     haveITeamPermission: jest.fn().mockReturnValue(true),
     haveIChannelPermission: jest.fn().mockImplementation((state, teamId, channelId, permission: string) => {
         if (permission === 'manage_private_channel_properties' || permission === 'manage_public_channel_properties') {
@@ -66,8 +66,8 @@ jest.mock('actions/views/textbox', () => ({
 }));
 
 // Mock the isChannelAdmin function
-jest.mock('mattermost-redux/utils/user_utils', () => {
-    const original = jest.requireActual('mattermost-redux/utils/user_utils');
+jest.mock('2chats-redux/utils/user_utils', () => {
+    const original = jest.requireActual('2chats-redux/utils/user_utils');
     return {
         ...original,
         isChannelAdmin: jest.fn().mockReturnValue(false),
@@ -98,14 +98,14 @@ const mockUser = TestHelper.getUserMock({
     roles: 'system_admin',
 });
 
-jest.mock('mattermost-redux/selectors/entities/channels', () => ({
-    ...jest.requireActual('mattermost-redux/selectors/entities/channels') as typeof import('mattermost-redux/selectors/entities/channels'),
+jest.mock('2chats-redux/selectors/entities/channels', () => ({
+    ...jest.requireActual('2chats-redux/selectors/entities/channels') as typeof import('2chats-redux/selectors/entities/channels'),
     getChannelMember: jest.fn(() => mockChannelMember),
 }));
 
-jest.mock('mattermost-redux/selectors/entities/common', () => {
+jest.mock('2chats-redux/selectors/entities/common', () => {
     return {
-        ...jest.requireActual('mattermost-redux/selectors/entities/common') as typeof import('mattermost-redux/selectors/entities/users'),
+        ...jest.requireActual('2chats-redux/selectors/entities/common') as typeof import('2chats-redux/selectors/entities/users'),
         getCurrentUser: () => mockUser,
     };
 });
@@ -172,7 +172,7 @@ describe('ChannelSettingsInfoTab', () => {
     });
 
     it('should call patchChannel with updated values when Save is clicked (non-privacy changes)', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsInfoTab {...baseProps}/>);
@@ -213,7 +213,7 @@ describe('ChannelSettingsInfoTab', () => {
     });
 
     it('should trim whitespace from channel fields when saving', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsInfoTab {...baseProps}/>);
@@ -263,7 +263,7 @@ describe('ChannelSettingsInfoTab', () => {
 
     it('should hide SaveChangesPanel after successful save', async () => {
         // Mock the patchChannel function to return a successful response
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsInfoTab {...baseProps}/>);
@@ -319,7 +319,7 @@ describe('ChannelSettingsInfoTab', () => {
     });
 
     it('should show error state when save fails', async () => {
-        const {patchChannel} = require('mattermost-redux/actions/channels');
+        const {patchChannel} = require('2chats-redux/actions/channels');
         patchChannel.mockReturnValue({type: 'MOCK_ACTION', error: {message: 'Error saving channel'}});
 
         renderWithContext(<ChannelSettingsInfoTab {...baseProps}/>);
@@ -526,7 +526,7 @@ describe('ChannelSettingsInfoTab', () => {
     it('should convert channel when confirming in ConvertConfirmModal', async () => {
         mockConvertToPrivatePermission = true;
 
-        const {updateChannelPrivacy} = require('mattermost-redux/actions/channels');
+        const {updateChannelPrivacy} = require('2chats-redux/actions/channels');
         updateChannelPrivacy.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsInfoTab {...baseProps}/>);
@@ -548,7 +548,7 @@ describe('ChannelSettingsInfoTab', () => {
     it('should not convert channel when canceling in ConvertConfirmModal', async () => {
         mockConvertToPrivatePermission = true;
 
-        const {updateChannelPrivacy} = require('mattermost-redux/actions/channels');
+        const {updateChannelPrivacy} = require('2chats-redux/actions/channels');
         updateChannelPrivacy.mockReturnValue({type: 'MOCK_ACTION', data: {}});
 
         renderWithContext(<ChannelSettingsInfoTab {...baseProps}/>);
@@ -570,7 +570,7 @@ describe('ChannelSettingsInfoTab', () => {
     it('should handle errors when converting channel privacy', async () => {
         mockConvertToPrivatePermission = true;
 
-        const {updateChannelPrivacy} = require('mattermost-redux/actions/channels');
+        const {updateChannelPrivacy} = require('2chats-redux/actions/channels');
         updateChannelPrivacy.mockReturnValue({
             type: 'MOCK_ACTION',
             error: {message: 'Error changing privacy'},

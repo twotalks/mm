@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {Team} from '@mattermost/types/teams';
+import {Team} from '@2chats/types/teams';
 
 // ***************************************************************
 // - [#] indicates a test step (e.g. # Go to a page)

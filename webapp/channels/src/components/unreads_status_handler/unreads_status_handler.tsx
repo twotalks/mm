@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {injectIntl} from 'react-intl';
 import type {IntlShape} from 'react-intl';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {Team} from '@mattermost/types/teams';
+import type {Channel} from '@2chats/types/channels';
+import type {Team} from '@2chats/types/teams';
 
-import {basicUnreadMeta} from 'mattermost-redux/selectors/entities/channels';
-import type {BasicUnreadStatus} from 'mattermost-redux/selectors/entities/channels';
-import {ensureString} from 'mattermost-redux/utils/post_utils';
+import {basicUnreadMeta} from '2chats-redux/selectors/entities/channels';
+import type {BasicUnreadStatus} from '2chats-redux/selectors/entities/channels';
+import {ensureString} from '2chats-redux/utils/post_utils';
 
 import faviconDefault16x16 from 'images/favicon/favicon-default-16x16.png';
 import faviconDefault24x24 from 'images/favicon/favicon-default-24x24.png';
@@ -138,7 +138,7 @@ export class UnreadsStatusHandlerClass extends React.PureComponent<Props> {
                 siteName: currentSiteName,
             });
         } else {
-            document.title = formatMessage({id: 'sidebar.team_select', defaultMessage: '{siteName} - Join a team'}, {siteName: currentSiteName || 'Mattermost'});
+            document.title = formatMessage({id: 'sidebar.team_select', defaultMessage: '{siteName} - Join a team'}, {siteName: currentSiteName || '2CHATS'});
         }
     };
 

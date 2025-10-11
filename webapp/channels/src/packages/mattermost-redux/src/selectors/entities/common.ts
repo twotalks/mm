@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ChannelMembership, Channel} from '@mattermost/types/channels';
-import type {GlobalState} from '@mattermost/types/store';
-import type {TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne, IDMappedObjects} from '@mattermost/types/utilities';
+import type {ChannelMembership, Channel} from '@2chats/types/channels';
+import type {GlobalState} from '@2chats/types/store';
+import type {TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne, IDMappedObjects} from '@2chats/types/utilities';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
+import {createSelector} from '2chats-redux/selectors/create_selector';
 
 // Channels
 

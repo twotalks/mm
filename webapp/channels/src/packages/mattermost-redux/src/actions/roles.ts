@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Role} from '@mattermost/types/roles';
+import type {Role} from '@2chats/types/roles';
 
-import {RoleTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {getRoles} from 'mattermost-redux/selectors/entities/roles_helpers';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {RoleTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {getRoles} from '2chats-redux/selectors/entities/roles_helpers';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {bindClientFunc} from './helpers';
 

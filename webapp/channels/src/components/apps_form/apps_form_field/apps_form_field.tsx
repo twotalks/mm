@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {AppField, AppFormValue, AppSelectOption} from '@mattermost/types/apps';
-import type {UserAutocomplete} from '@mattermost/types/autocomplete';
-import type {Channel} from '@mattermost/types/channels';
+import type {AppField, AppFormValue, AppSelectOption} from '@2chats/types/apps';
+import type {UserAutocomplete} from '@2chats/types/autocomplete';
+import type {Channel} from '@2chats/types/channels';
 
-import {AppFieldTypes} from 'mattermost-redux/constants/apps';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {AppFieldTypes} from '2chats-redux/constants/apps';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import type AutocompleteSelector from 'components/autocomplete_selector';
 import Markdown from 'components/markdown';

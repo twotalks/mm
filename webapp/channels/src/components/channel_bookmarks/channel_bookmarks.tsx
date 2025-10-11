@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ComponentProps} from 'react';
@@ -6,8 +6,8 @@ import React from 'react';
 import {DragDropContext, Draggable, Droppable} from 'react-beautiful-dnd';
 import styled from 'styled-components';
 
-import type {ChannelBookmark} from '@mattermost/types/channel_bookmarks';
-import type {IDMappedObjects} from '@mattermost/types/utilities';
+import type {ChannelBookmark} from '@2chats/types/channel_bookmarks';
+import type {IDMappedObjects} from '@2chats/types/utilities';
 
 import BookmarkItem from './bookmark_item';
 import BookmarksMenu from './channel_bookmarks_menu';

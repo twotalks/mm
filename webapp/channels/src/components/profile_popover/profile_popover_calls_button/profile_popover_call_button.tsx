@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState, useEffect, useRef} from 'react';
 import {useDispatch} from 'react-redux';
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
 
-import {createDirectChannel} from 'mattermost-redux/actions/channels';
+import {createDirectChannel} from '2chats-redux/actions/channels';
 
 import {Constants} from 'utils/constants';
 

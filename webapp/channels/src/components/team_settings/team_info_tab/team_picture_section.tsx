@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {type ChangeEvent, useRef, useState, useEffect, useCallback} from 'react';
 import {useIntl} from 'react-intl';
 
-import {TrashCanOutlineIcon} from '@mattermost/compass-icons/components';
-import type {Team} from '@mattermost/types/teams';
+import {TrashCanOutlineIcon} from '@2chats/compass-icons/components';
+import type {Team} from '@2chats/types/teams';
 
 import EditIcon from 'components/widgets/icons/fa_edit_icon';
 import BaseSettingItem from 'components/widgets/modals/components/base_setting_item';

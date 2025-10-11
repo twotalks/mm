@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {DateTime} from 'luxon';
 import React from 'react';
 
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
 
 import {renderWithContext, fireEvent, screen} from 'tests/react_testing_utils';
 import {scheduledPosts} from 'utils/constants';

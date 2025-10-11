@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
@@ -6,16 +6,16 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {updateUserActive, revokeAllSessionsForUser} from 'mattermost-redux/actions/users';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {updateUserActive, revokeAllSessionsForUser} from '2chats-redux/actions/users';
+import {getConfig} from '2chats-redux/selectors/entities/general';
 import {
     get,
     getUnreadScrollPositionPreference,
     makeGetCategory, makeGetUserCategory,
     syncedDraftsAreAllowed,
-} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import {Preferences} from 'utils/constants';
 

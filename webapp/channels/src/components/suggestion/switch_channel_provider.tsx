@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -6,17 +6,17 @@ import React from 'react';
 import {defineMessage, useIntl} from 'react-intl';
 import {connect, useSelector} from 'react-redux';
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {PreferenceType} from '@mattermost/types/preferences';
-import type {Team} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
-import type {RelationOneToOne} from '@mattermost/types/utilities';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {PreferenceType} from '@2chats/types/preferences';
+import type {Team} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
+import type {RelationOneToOne} from '@2chats/types/utilities';
 
-import {UserTypes} from 'mattermost-redux/action_types';
-import {fetchAllMyTeamsChannels, searchAllChannels} from 'mattermost-redux/actions/channels';
-import {logError} from 'mattermost-redux/actions/errors';
-import {Client4} from 'mattermost-redux/client';
-import {Preferences} from 'mattermost-redux/constants';
+import {UserTypes} from '2chats-redux/action_types';
+import {fetchAllMyTeamsChannels, searchAllChannels} from '2chats-redux/actions/channels';
+import {logError} from '2chats-redux/actions/errors';
+import {Client4} from '2chats-redux/client';
+import {Preferences} from '2chats-redux/constants';
 import {
     getDirectAndGroupChannels,
     getGroupChannels,
@@ -27,27 +27,27 @@ import {
     getChannelsInAllTeams,
     getSortedAllTeamsUnreadChannels,
     getAllTeamsUnreadChannelIds,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getMyPreferences, isGroupChannelManuallyVisible, isCollapsedThreadsEnabled} from 'mattermost-redux/selectors/entities/preferences';
+} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getMyPreferences, isGroupChannelManuallyVisible, isCollapsedThreadsEnabled} from '2chats-redux/selectors/entities/preferences';
 import {
     getActiveTeamsList,
     getCurrentTeamId,
     getMyTeams,
     getTeam,
-} from 'mattermost-redux/selectors/entities/teams';
-import {getThreadCountsInCurrentTeam} from 'mattermost-redux/selectors/entities/threads';
+} from '2chats-redux/selectors/entities/teams';
+import {getThreadCountsInCurrentTeam} from '2chats-redux/selectors/entities/threads';
 import {
     getCurrentUserId,
     getUserIdsInChannels,
     getUser,
     makeSearchProfilesMatchingWithTerm,
     getStatusForUserId,
-} from 'mattermost-redux/selectors/entities/users';
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {sortChannelsByTypeAndDisplayName, isChannelMuted} from 'mattermost-redux/utils/channel_utils';
-import {getPreferenceKey} from 'mattermost-redux/utils/preference_utils';
-import {isGuest} from 'mattermost-redux/utils/user_utils';
+} from '2chats-redux/selectors/entities/users';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {sortChannelsByTypeAndDisplayName, isChannelMuted} from '2chats-redux/utils/channel_utils';
+import {getPreferenceKey} from '2chats-redux/utils/preference_utils';
+import {isGuest} from '2chats-redux/utils/user_utils';
 
 import {getPostDraft} from 'selectors/rhs';
 import globalStore from 'stores/redux_store';

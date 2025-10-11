@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {isProductScope, type ProductScope} from './products';
@@ -437,7 +437,7 @@ function isAppSelectOption(v: unknown): v is AppSelectOption {
 
 export type AppFieldType = string;
 
-// This should go in mattermost-redux
+// This should go in 2chats-redux
 export type AppField = {
 
     // Name is the name of the JSON field to use.

@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Post} from '@mattermost/types/posts';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {GlobalState} from '@mattermost/types/store';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Post} from '@2chats/types/posts';
+import type {Reaction} from '@2chats/types/reactions';
+import type {GlobalState} from '@2chats/types/store';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Posts, Preferences} from 'mattermost-redux/constants';
-import * as Selectors from 'mattermost-redux/selectors/entities/posts';
-import {makeGetProfilesForReactions} from 'mattermost-redux/selectors/entities/users';
-import deepFreezeAndThrowOnMutation from 'mattermost-redux/utils/deep_freeze';
+import {Posts, Preferences} from '2chats-redux/constants';
+import * as Selectors from '2chats-redux/selectors/entities/posts';
+import {makeGetProfilesForReactions} from '2chats-redux/selectors/entities/users';
+import deepFreezeAndThrowOnMutation from '2chats-redux/utils/deep_freeze';
 
 import TestHelper from '../../../test/test_helper';
 

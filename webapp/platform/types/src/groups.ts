@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {UserProfile} from './users';
@@ -121,7 +121,7 @@ export type GroupSearchOpts = {
 };
 
 export type MixedUnlinkedGroup = {
-    mattermost_group_id?: string;
+    2chats_group_id?: string;
     name: string;
     primary_key: string;
     has_syncables?: boolean;

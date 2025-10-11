@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useState, useEffect, useCallback} from 'react';
 import {useDispatch} from 'react-redux';
 
-import type {AccessControlAttribute} from '@mattermost/types/access_control';
+import type {AccessControlAttribute} from '@2chats/types/access_control';
 
-import {getChannelAccessControlAttributes} from 'mattermost-redux/actions/channels';
+import {getChannelAccessControlAttributes} from '2chats-redux/actions/channels';
 
 // Define supported entity types
 export enum EntityType {

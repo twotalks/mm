@@ -1,11 +1,11 @@
 {
-  "name": "mattermost-redux",
+  "name": "2chats-redux",
   "version": "10.12.0",
-  "description": "Common code (API client, Redux stores, logic, utility functions) for building a Mattermost client",
+  "description": "Common code (API client, Redux stores, logic, utility functions) for building a 2CHATS client",
   "keywords": [
-    "mattermost"
+    "2chats"
   ],
-  "homepage": "https://github.com/mattermost/mattermost/tree/master/webapp/platform/mattermost-redux#readme",
+  "homepage": "https://github.com/2chats/2chats/tree/master/webapp/platform/2chats-redux#readme",
   "license": "MIT",
   "type": "commonjs",
   "files": [
@@ -35,12 +35,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mattermost/mattermost.git",
-    "directory": "webapp/platform/mattermost-redux"
+    "url": "git+https://github.com/2chats/2chats.git",
+    "directory": "webapp/platform/2chats-redux"
   },
   "dependencies": {
-    "@mattermost/client": "10.12.0",
-    "@mattermost/types": "10.12.0",
+    "@2chats/client": "10.12.0",
+    "@2chats/types": "10.12.0",
     "@redux-devtools/extension": "3.3.0",
     "lodash": "^4.17.21",
     "moment-timezone": "^0.5.38",
@@ -61,7 +61,7 @@
   },
   "scripts": {
     "build": "tsc --build --verbose",
-    "postbuild": "cp ../../channels/src/packages/mattermost-redux/src/selectors/create_selector/index.d.ts lib/selectors/create_selector/index.d.ts",
+    "postbuild": "cp ../../channels/src/packages/2chats-redux/src/selectors/create_selector/index.d.ts lib/selectors/create_selector/index.d.ts",
     "clean": "rm -rf lib node_modules *.tsbuildinfo"
   }
 }

@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {TeamMembership, TeamStats, GetTeamMembersOpts} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {TeamMembership, TeamStats, GetTeamMembersOpts} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 
-import {Teams} from 'mattermost-redux/constants';
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import {Teams} from '2chats-redux/constants';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import SearchableUserList from 'components/searchable_user_list/searchable_user_list_container';
 import TeamMembersDropdown from 'components/team_members_dropdown';

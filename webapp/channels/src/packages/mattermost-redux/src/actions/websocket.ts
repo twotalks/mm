@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {batchActions} from 'redux-batched-actions';
 
-import {UserTypes} from 'mattermost-redux/action_types';
-import {getCurrentUserId, getUsers} from 'mattermost-redux/selectors/entities/users';
-import type {ActionFuncAsync} from 'mattermost-redux/types/actions';
+import {UserTypes} from '2chats-redux/action_types';
+import {getCurrentUserId, getUsers} from '2chats-redux/selectors/entities/users';
+import type {ActionFuncAsync} from '2chats-redux/types/actions';
 
 import {getKnownUsers} from './users';
 

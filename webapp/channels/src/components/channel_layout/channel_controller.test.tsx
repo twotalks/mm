@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act} from '@testing-library/react';
@@ -30,8 +30,8 @@ jest.mock('actions/status_actions', () => ({
     addVisibleUsersInCurrentChannelAndSelfToStatusPoll: jest.fn().mockImplementation(() => () => {}),
 }));
 
-jest.mock('mattermost-redux/selectors/entities/general', () => ({
-    ...jest.requireActual('mattermost-redux/selectors/entities/general') as typeof import('mattermost-redux/selectors/entities/general'),
+jest.mock('2chats-redux/selectors/entities/general', () => ({
+    ...jest.requireActual('2chats-redux/selectors/entities/general') as typeof import('2chats-redux/selectors/entities/general'),
 }));
 
 jest.mock('selectors/views/browser', () => ({

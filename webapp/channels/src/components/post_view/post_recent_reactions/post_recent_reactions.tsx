@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {Emoji} from '@mattermost/types/emojis';
+import type {Emoji} from '@2chats/types/emojis';
 
-import Permissions from 'mattermost-redux/constants/permissions';
-import {getEmojiName} from 'mattermost-redux/utils/emoji_utils';
+import Permissions from '2chats-redux/constants/permissions';
+import {getEmojiName} from '2chats-redux/utils/emoji_utils';
 
 import ChannelPermissionGate from 'components/permissions_gates/channel_permission_gate';
 import WithTooltip from 'components/with_tooltip';

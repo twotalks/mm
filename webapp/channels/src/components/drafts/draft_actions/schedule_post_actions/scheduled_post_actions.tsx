@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
@@ -6,14 +6,14 @@ import React, {memo, useCallback, useEffect} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {Channel} from '@mattermost/types/channels';
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
+import type {Channel} from '@2chats/types/channels';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
 
-import {fetchMissingChannels} from 'mattermost-redux/actions/channels';
-import {isDeactivatedDirectChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getMyChannelMemberships} from 'mattermost-redux/selectors/entities/common';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {isCurrentUserSystemAdmin} from 'mattermost-redux/selectors/entities/users';
+import {fetchMissingChannels} from '2chats-redux/actions/channels';
+import {isDeactivatedDirectChannel} from '2chats-redux/selectors/entities/channels';
+import {getMyChannelMemberships} from '2chats-redux/selectors/entities/common';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {isCurrentUserSystemAdmin} from '2chats-redux/selectors/entities/users';
 
 import {openModal} from 'actions/views/modals';
 

@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-/* eslint-disable @mattermost/use-external-link */
+/* eslint-disable @2chats/use-external-link */
 
 import classNames from 'classnames';
 import React from 'react';
@@ -9,12 +9,12 @@ import type {KeyboardEvent, MouseEvent, SyntheticEvent} from 'react';
 import {FormattedMessage, injectIntl} from 'react-intl';
 import type {WrappedComponentProps} from 'react-intl';
 
-import {DownloadOutlineIcon, LinkVariantIcon, CheckIcon} from '@mattermost/compass-icons/components';
-import type {FileInfo} from '@mattermost/types/files';
-import type {PostImage} from '@mattermost/types/posts';
+import {DownloadOutlineIcon, LinkVariantIcon, CheckIcon} from '@2chats/compass-icons/components';
+import type {FileInfo} from '@2chats/types/files';
+import type {PostImage} from '@2chats/types/posts';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
-import {getFileMiniPreviewUrl} from 'mattermost-redux/utils/file_utils';
+import type {ActionResult} from '2chats-redux/types/actions';
+import {getFileMiniPreviewUrl} from '2chats-redux/utils/file_utils';
 
 import LoadingImagePreview from 'components/loading_image_preview';
 import WithTooltip from 'components/with_tooltip';

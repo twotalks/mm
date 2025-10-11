@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {MarketplaceApp, MarketplacePlugin} from '@mattermost/types/marketplace';
+import type {MarketplaceApp, MarketplacePlugin} from '@2chats/types/marketplace';
 
-import {UserTypes} from 'mattermost-redux/action_types';
+import {UserTypes} from '2chats-redux/action_types';
 
 import {ActionTypes, ModalIdentifiers} from 'utils/constants';
 

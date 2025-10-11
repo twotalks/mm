@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ShallowWrapper} from 'enzyme';
 import React from 'react';
 import type {ComponentProps} from 'react';
 
-import type {ChannelType} from '@mattermost/types/channels';
-import type {TeamType} from '@mattermost/types/teams';
+import type {ChannelType} from '@2chats/types/channels';
+import type {TeamType} from '@2chats/types/teams';
 
 import UnreadsStatusHandler from 'components/unreads_status_handler/unreads_status_handler';
 import type {UnreadsStatusHandlerClass} from 'components/unreads_status_handler/unreads_status_handler';
@@ -83,7 +83,7 @@ describe('components/UnreadsStatusHandler', () => {
             currentChannel: {} as Props['currentChannel'],
             currentTeammate: {} as Props['currentTeammate']});
         instance.updateTitle();
-        expect(document.title).toBe('Mattermost - Join a team');
+        expect(document.title).toBe('2CHATS - Join a team');
 
         wrapper.setProps({
             inDrafts: false,

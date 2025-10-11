@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 
-import type {AppBinding} from '@mattermost/types/apps';
-import type {Channel} from '@mattermost/types/channels';
+import type {AppBinding} from '@2chats/types/apps';
+import type {Channel} from '@2chats/types/channels';
 
-import {AppCallResponseTypes, AppBindingLocations} from 'mattermost-redux/constants/apps';
-import {makeAppBindingsSelector} from 'mattermost-redux/selectors/entities/apps';
-import {getMyCurrentChannelMembership} from 'mattermost-redux/selectors/entities/channels';
+import {AppCallResponseTypes, AppBindingLocations} from '2chats-redux/constants/apps';
+import {makeAppBindingsSelector} from '2chats-redux/selectors/entities/apps';
+import {getMyCurrentChannelMembership} from '2chats-redux/selectors/entities/channels';
 
 import {handleBindingClick, openAppsModal, postEphemeralCallResponseForChannel} from 'actions/apps';
 import {getChannelMobileHeaderPluginButtons} from 'selectors/plugins';

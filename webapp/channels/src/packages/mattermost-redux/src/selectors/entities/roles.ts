@@ -1,25 +1,25 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {GroupMembership, GroupPermissions} from '@mattermost/types/groups';
-import type {Role} from '@mattermost/types/roles';
-import type {GlobalState} from '@mattermost/types/store';
+import type {GroupMembership, GroupPermissions} from '@2chats/types/groups';
+import type {Role} from '@2chats/types/roles';
+import type {GlobalState} from '@2chats/types/store';
 
-import {General, Permissions} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getCurrentChannelId, getCurrentUserId} from 'mattermost-redux/selectors/entities/common';
-import type {PermissionsOptions} from 'mattermost-redux/selectors/entities/roles_helpers';
+import {General, Permissions} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getCurrentChannelId, getCurrentUserId} from '2chats-redux/selectors/entities/common';
+import type {PermissionsOptions} from '2chats-redux/selectors/entities/roles_helpers';
 import {
     getMySystemPermissions as getMySystemPermissionsInternal,
     getMySystemRoles as getMySystemRolesInternal,
     getPermissionsForRoles,
     getRoles as getRolesInternal,
     haveISystemPermission as haveISystemPermissionInternal,
-} from 'mattermost-redux/selectors/entities/roles_helpers';
-import {getTeamMemberships, getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {isSyncableSource} from 'mattermost-redux/utils/group_utils';
+} from '2chats-redux/selectors/entities/roles_helpers';
+import {getTeamMemberships, getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {isSyncableSource} from '2chats-redux/utils/group_utils';
 
-// Re-define these types to ensure that these are typed correctly when mattermost-redux is published
+// Re-define these types to ensure that these are typed correctly when 2chats-redux is published
 export const getMySystemPermissions: (state: GlobalState) => Set<string> = getMySystemPermissionsInternal;
 export const getMySystemRoles: (state: GlobalState) => Set<string> = getMySystemRolesInternal;
 export const getRoles: (state: GlobalState) => Record<string, Role> = getRolesInternal;

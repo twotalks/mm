@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const OpenIDCustomFeatureDiscovery: React.FC = () => {
             minimumSKURequiredForFeature={LicenseSkus.Professional}
             title={defineMessage({
                 id: 'admin.openid_custom_feature_discovery.title',
-                defaultMessage: 'Integrate OpenID Connect with Mattermost Professional',
+                defaultMessage: 'Integrate OpenID Connect with 2CHATS Professional',
             })}
             copy={defineMessage({
                 id: 'admin.openid_custom_feature_discovery.copy',
                 defaultMessage: 'Use OpenID Connect for authentication and single sign-on (SSO) with any service that supports the OIDC specification such as Apple, Okta, OneLogin, and more.',
             })}
-            learnMoreURL='https://docs.mattermost.com/cloud/cloud-administration/sso-openid-connect.html'
+            learnMoreURL='https://docs.2chats.com/cloud/cloud-administration/sso-openid-connect.html'
             featureDiscoveryImage={
                 <GroupsSVG
                     width={276}

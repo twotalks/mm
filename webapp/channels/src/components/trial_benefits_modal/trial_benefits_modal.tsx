@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
@@ -7,9 +7,9 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 import {matchPath, useLocation} from 'react-router-dom';
 
-import {GenericModal} from '@mattermost/components';
+import {GenericModal} from '@2chats/components';
 
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
+import {getLicense} from '2chats-redux/selectors/entities/general';
 
 import {isModalOpen} from 'selectors/views/modals';
 
@@ -135,7 +135,7 @@ const TrialBenefitsModal = ({
             <>
                 <FormattedMessage
                     id='trial_benefits.modal.trialStartedDescriptionIntro'
-                    defaultMessage='Welcome to your Mattermost Enterprise trial! It expires on {trialExpirationDate}. '
+                    defaultMessage='Welcome to your 2CHATS Enterprise trial! It expires on {trialExpirationDate}. '
                     values={{
                         trialExpirationDate: trialEndDate,
                     }}

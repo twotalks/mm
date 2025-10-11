@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ConnectedProps} from 'react-redux';
 import {connect} from 'react-redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {getCustomProfileAttributeFields} from 'mattermost-redux/actions/general';
-import {getUserPreferences} from 'mattermost-redux/actions/preferences';
-import {addUserToTeam} from 'mattermost-redux/actions/teams';
-import {updateUserActive, getUser, patchUser, updateUserMfa, getCustomProfileAttributeValues, saveCustomProfileAttribute} from 'mattermost-redux/actions/users';
-import {getConfig, getCustomProfileAttributes} from 'mattermost-redux/selectors/entities/general';
+import {getCustomProfileAttributeFields} from '2chats-redux/actions/general';
+import {getUserPreferences} from '2chats-redux/actions/preferences';
+import {addUserToTeam} from '2chats-redux/actions/teams';
+import {updateUserActive, getUser, patchUser, updateUserMfa, getCustomProfileAttributeValues, saveCustomProfileAttribute} from '2chats-redux/actions/users';
+import {getConfig, getCustomProfileAttributes} from '2chats-redux/selectors/entities/general';
 
 import {setNavigationBlocked} from 'actions/admin_actions.jsx';
 import {openModal} from 'actions/views/modals';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -6,7 +6,7 @@ import type {ComponentProps} from 'react';
 import React from 'react';
 import {Provider} from 'react-redux';
 
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
 import mockStore from 'tests/test_store';
 

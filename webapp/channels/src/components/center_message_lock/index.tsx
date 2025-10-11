@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl} from 'react-intl';
 
-import {EyeOffOutlineIcon} from '@mattermost/compass-icons/components';
+import {EyeOffOutlineIcon} from '@2chats/compass-icons/components';
 
 import useGetServerLimits from 'components/common/hooks/useGetServerLimits';
 import useOpenPricingModal from 'components/common/hooks/useOpenPricingModal';

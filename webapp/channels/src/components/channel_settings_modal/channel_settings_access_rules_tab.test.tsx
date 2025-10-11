@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import type {UserPropertyField} from '@mattermost/types/properties';
+import type {UserPropertyField} from '@2chats/types/properties';
 
 import TableEditor from 'components/admin_console/access_control/editors/table_editor/table_editor';
 
@@ -429,7 +429,7 @@ describe('components/channel_settings_modal/ChannelSettingsAccessRulesTab', () =
             );
 
             expect(screen.getByText('Auto-add members based on access rules')).toBeInTheDocument();
-            expect(screen.getByText('Auto-add is disabled because no access rules are defined. Channel will use standard Mattermost access controls.')).toBeInTheDocument();
+            expect(screen.getByText('Auto-add is disabled because no access rules are defined. Channel will use standard 2CHATS access controls.')).toBeInTheDocument();
         });
 
         test('should show system policy applied message when policies exist but not forcing auto-sync', () => {
@@ -454,7 +454,7 @@ describe('components/channel_settings_modal/ChannelSettingsAccessRulesTab', () =
             );
 
             expect(screen.getByText('Auto-add members based on access rules')).toBeInTheDocument();
-            expect(screen.getByText('Auto-add is disabled because no channel-level access rules are defined. Channel access will still be restricted by the applied system policy in addition to standard Mattermost access controls.')).toBeInTheDocument();
+            expect(screen.getByText('Auto-add is disabled because no channel-level access rules are defined. Channel access will still be restricted by the applied system policy in addition to standard 2CHATS access controls.')).toBeInTheDocument();
         });
 
         test('should show system policy forced message when policies force auto-sync', () => {
@@ -652,7 +652,7 @@ describe('components/channel_settings_modal/ChannelSettingsAccessRulesTab', () =
             expect(checkbox).toBeDisabled();
 
             // Should show empty state message
-            expect(screen.getByText('Auto-add is disabled because no access rules are defined. Channel will use standard Mattermost access controls.')).toBeInTheDocument();
+            expect(screen.getByText('Auto-add is disabled because no access rules are defined. Channel will use standard 2CHATS access controls.')).toBeInTheDocument();
 
             // Should have empty state tooltip
             const label = document.querySelector('label[for="autoSyncMembersCheckbox"]');
@@ -681,8 +681,8 @@ describe('components/channel_settings_modal/ChannelSettingsAccessRulesTab', () =
             );
 
             // Should show system policy applied message, not empty state message
-            expect(screen.queryByText('Auto-add is disabled because no access rules are defined. Channel will use standard Mattermost access controls.')).not.toBeInTheDocument();
-            expect(screen.getByText('Auto-add is disabled because no channel-level access rules are defined. Channel access will still be restricted by the applied system policy in addition to standard Mattermost access controls.')).toBeInTheDocument();
+            expect(screen.queryByText('Auto-add is disabled because no access rules are defined. Channel will use standard 2CHATS access controls.')).not.toBeInTheDocument();
+            expect(screen.getByText('Auto-add is disabled because no channel-level access rules are defined. Channel access will still be restricted by the applied system policy in addition to standard 2CHATS access controls.')).toBeInTheDocument();
         });
 
         test('should handle system policy loading state', () => {
@@ -716,7 +716,7 @@ describe('components/channel_settings_modal/ChannelSettingsAccessRulesTab', () =
             );
 
             // Should still render component and treat as empty state
-            expect(screen.getByText('Auto-add is disabled because no access rules are defined. Channel will use standard Mattermost access controls.')).toBeInTheDocument();
+            expect(screen.getByText('Auto-add is disabled because no access rules are defined. Channel will use standard 2CHATS access controls.')).toBeInTheDocument();
         });
 
         test('should auto-disable sync when entering empty state', async () => {

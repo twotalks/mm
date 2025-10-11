@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 
-import type {UsersState} from '@mattermost/types/users';
+import type {UsersState} from '@2chats/types/users';
 
-import Permissions from 'mattermost-redux/constants/permissions';
+import Permissions from '2chats-redux/constants/permissions';
 
 import {mountWithIntl} from 'tests/helpers/intl-test-helper';
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -14,7 +14,7 @@ type HeaderIconButtonProps = React.HTMLAttributes<HTMLButtonElement> & {
 };
 
 const HeaderIconButton = React.forwardRef<HTMLButtonElement, HeaderIconButtonProps>(({
-    icon = 'mattermost',
+    icon = '2chats',
     active,
     toggled,
     ...otherProps

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ChangeEvent, FormEvent} from 'react';
@@ -8,11 +8,11 @@ import type {MessageDescriptor} from 'react-intl';
 import {useDispatch} from 'react-redux';
 import {Link} from 'react-router-dom';
 
-import {AlertOutlineIcon, CheckCircleOutlineIcon} from '@mattermost/compass-icons/components';
-import type {OutgoingOAuthConnection} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
+import {AlertOutlineIcon, CheckCircleOutlineIcon} from '@2chats/compass-icons/components';
+import type {OutgoingOAuthConnection} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
 
-import {validateOutgoingOAuthConnection} from 'mattermost-redux/actions/integrations';
+import {validateOutgoingOAuthConnection} from '2chats-redux/actions/integrations';
 
 import BackstageHeader from 'components/backstage/components/backstage_header';
 import ConfirmModal from 'components/confirm_modal';
@@ -532,7 +532,7 @@ export default function AbstractOutgoingOAuthConnection(props: Props) {
                     defaultMessage={'Get help with <link>configuring outgoing OAuth connections</link>.'}
                     values={{
                         link: (text) => (
-                            <a href='https://mattermost.com/pl/outgoing-oauth-connections'>{text}</a>
+                            <a href='https://2chats.com/pl/outgoing-oauth-connections'>{text}</a>
                         ),
                     }}
                 />

@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import shallowEqual from 'shallow-equals';
 
-import type {FieldValueType} from '@mattermost/types/properties';
+import type {FieldValueType} from '@2chats/types/properties';
 
-import {createSelectorCreator, defaultMemoize} from 'mattermost-redux/selectors/create_selector';
+import {createSelectorCreator, defaultMemoize} from '2chats-redux/selectors/create_selector';
 
 // eslint-disable-next-line @typescript-eslint/ban-types
 export function memoizeResult<F extends Function>(func: F, measure: Function | undefined = undefined): F {

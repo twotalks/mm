@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect, useMemo} from 'react';
@@ -6,16 +6,16 @@ import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 import ReactSelect, {type StylesConfig} from 'react-select';
 
-import {GenericModal} from '@mattermost/components';
-import type {ServerError} from '@mattermost/types/errors';
-import type {PostPreviewMetadata} from '@mattermost/types/posts';
+import {GenericModal} from '@2chats/components';
+import type {ServerError} from '@2chats/types/errors';
+import type {PostPreviewMetadata} from '@2chats/types/posts';
 
-import {getContentFlaggingConfig} from 'mattermost-redux/actions/content_flagging';
-import {Client4} from 'mattermost-redux/client';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {contentFlaggingConfig} from 'mattermost-redux/selectors/entities/content_flagging';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
+import {getContentFlaggingConfig} from '2chats-redux/actions/content_flagging';
+import {Client4} from '2chats-redux/client';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {contentFlaggingConfig} from '2chats-redux/selectors/entities/content_flagging';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
 
 import PostMessagePreview from 'components/post_view/post_message_preview';
 import type {TextboxElement} from 'components/textbox';

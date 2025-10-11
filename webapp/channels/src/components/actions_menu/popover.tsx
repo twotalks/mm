@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {PopoverOrigin} from '@mui/material/Popover';
@@ -7,7 +7,7 @@ import classNames from 'classnames';
 import React, {useCallback} from 'react';
 import {useSelector} from 'react-redux';
 
-import {getTheme} from 'mattermost-redux/selectors/entities/preferences';
+import {getTheme} from '2chats-redux/selectors/entities/preferences';
 
 import CompassDesignProvider from 'components/compass_design_provider';
 

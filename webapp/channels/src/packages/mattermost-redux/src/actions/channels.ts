@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 
-import type {AccessControlAttributes} from '@mattermost/types/access_control';
+import type {AccessControlAttributes} from '@2chats/types/access_control';
 import type {
     Channel,
     ChannelNotifyProps,
@@ -15,24 +15,24 @@ import type {
     ServerChannel,
     ChannelStats,
     ChannelWithTeamData,
-} from '@mattermost/types/channels';
-import type {OptsSignalExt} from '@mattermost/types/client4';
-import type {ServerError} from '@mattermost/types/errors';
-import type {PreferenceType} from '@mattermost/types/preferences';
+} from '@2chats/types/channels';
+import type {OptsSignalExt} from '@2chats/types/client4';
+import type {ServerError} from '@2chats/types/errors';
+import type {PreferenceType} from '@2chats/types/preferences';
 
-import {ChannelTypes, PreferenceTypes, UserTypes} from 'mattermost-redux/action_types';
-import {Client4} from 'mattermost-redux/client';
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
-import {MarkUnread} from 'mattermost-redux/constants/channels';
-import {getCategoryInTeamByType} from 'mattermost-redux/selectors/entities/channel_categories';
+import {ChannelTypes, PreferenceTypes, UserTypes} from '2chats-redux/action_types';
+import {Client4} from '2chats-redux/client';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
+import {MarkUnread} from '2chats-redux/constants/channels';
+import {getCategoryInTeamByType} from '2chats-redux/selectors/entities/channel_categories';
 import {
     getChannel as getChannelSelector,
     getMyChannelMember as getMyChannelMemberSelector,
     isManuallyUnread,
-} from 'mattermost-redux/selectors/entities/channels';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import type {GetStateFunc, ActionFunc, ActionFuncAsync} from 'mattermost-redux/types/actions';
-import {DelayedDataLoader} from 'mattermost-redux/utils/data_loader';
+} from '2chats-redux/selectors/entities/channels';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import type {GetStateFunc, ActionFunc, ActionFuncAsync} from '2chats-redux/types/actions';
+import {DelayedDataLoader} from '2chats-redux/utils/data_loader';
 
 import {addChannelToInitialCategory, addChannelToCategory} from './channel_categories';
 import {logError} from './errors';

@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {OutgoingOAuthConnection} from '@mattermost/types/integrations';
-import type {Team} from '@mattermost/types/teams';
+import type {OutgoingOAuthConnection} from '@2chats/types/integrations';
+import type {Team} from '@2chats/types/teams';
 
-import {deleteOutgoingOAuthConnection} from 'mattermost-redux/actions/integrations';
-import {Permissions} from 'mattermost-redux/constants';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getOutgoingOAuthConnections} from 'mattermost-redux/selectors/entities/integrations';
-import {haveITeamPermission} from 'mattermost-redux/selectors/entities/roles';
+import {deleteOutgoingOAuthConnection} from '2chats-redux/actions/integrations';
+import {Permissions} from '2chats-redux/constants';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {getOutgoingOAuthConnections} from '2chats-redux/selectors/entities/integrations';
+import {haveITeamPermission} from '2chats-redux/selectors/entities/roles';
 
 import {loadOutgoingOAuthConnectionsAndProfiles} from 'actions/integration_actions';
 
@@ -106,7 +106,7 @@ const InstalledOutgoingOAuthConnections = (props: Props) => {
             helpText={
                 <FormattedMessage
                     id='installed_outgoing_oauth_connections.help'
-                    defaultMessage='Create {outgoingOauthConnections} to securely integrate bots and third-party apps with Mattermost.'
+                    defaultMessage='Create {outgoingOauthConnections} to securely integrate bots and third-party apps with 2CHATS.'
                     values={{
                         outgoingOauthConnections: (
                             <ExternalLink

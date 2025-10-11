@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
@@ -6,10 +6,10 @@ import type {RouteComponentProps} from 'react-router-dom';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {deleteScheme} from 'mattermost-redux/actions/schemes';
-import {makeGetSchemeTeams} from 'mattermost-redux/selectors/entities/schemes';
+import {deleteScheme} from '2chats-redux/actions/schemes';
+import {makeGetSchemeTeams} from '2chats-redux/selectors/entities/schemes';
 
 import PermissionsSchemeSummary from './permissions_scheme_summary';
 import type {Props} from './permissions_scheme_summary';

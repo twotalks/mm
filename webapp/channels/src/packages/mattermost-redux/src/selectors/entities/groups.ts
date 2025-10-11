@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Group} from '@mattermost/types/groups';
-import {GroupSource} from '@mattermost/types/groups';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Group} from '@2chats/types/groups';
+import {GroupSource} from '@2chats/types/groups';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getTeam} from 'mattermost-redux/selectors/entities/teams';
-import type {UserMentionKey} from 'mattermost-redux/selectors/entities/users';
-import {filterGroupsMatchingTerm, isSyncableSource, sortGroups} from 'mattermost-redux/utils/group_utils';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getTeam} from '2chats-redux/selectors/entities/teams';
+import type {UserMentionKey} from '2chats-redux/selectors/entities/users';
+import {filterGroupsMatchingTerm, isSyncableSource, sortGroups} from '2chats-redux/utils/group_utils';
 
 import {getCurrentUserLocale} from './i18n';
 

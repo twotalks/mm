@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import {Preferences} from 'mattermost-redux/constants';
-import type {Theme, ThemeKey} from 'mattermost-redux/selectors/entities/preferences';
-import {changeOpacity} from 'mattermost-redux/utils/theme_utils';
+import {Preferences} from '2chats-redux/constants';
+import type {Theme, ThemeKey} from '2chats-redux/selectors/entities/preferences';
+import {changeOpacity} from '2chats-redux/utils/theme_utils';
 
 import {toTitleCase} from 'utils/utils';
 

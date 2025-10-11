@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -15,15 +15,15 @@ import {
     DotsVerticalIcon,
     ChevronRightIcon,
     CheckIcon,
-} from '@mattermost/compass-icons/components';
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
-import {CategorySorting} from '@mattermost/types/channel_categories';
+} from '@2chats/compass-icons/components';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
+import {CategorySorting} from '@2chats/types/channel_categories';
 
-import {setCategorySorting} from 'mattermost-redux/actions/channel_categories';
-import {savePreferences} from 'mattermost-redux/actions/preferences';
-import {Preferences} from 'mattermost-redux/constants';
-import {getVisibleDmGmLimit} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUserId} from 'mattermost-redux/selectors/entities/users';
+import {setCategorySorting} from '2chats-redux/actions/channel_categories';
+import {savePreferences} from '2chats-redux/actions/preferences';
+import {Preferences} from '2chats-redux/constants';
+import {getVisibleDmGmLimit} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUserId} from '2chats-redux/selectors/entities/users';
 
 import * as Menu from 'components/menu';
 

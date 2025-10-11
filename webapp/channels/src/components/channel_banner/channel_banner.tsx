@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect, useMemo, useRef} from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {selectShowChannelBanner} from 'mattermost-redux/selectors/entities/channel_banner';
-import {getChannelBanner} from 'mattermost-redux/selectors/entities/channels';
-import {getContrastingSimpleColor} from 'mattermost-redux/utils/theme_utils';
+import {selectShowChannelBanner} from '2chats-redux/selectors/entities/channel_banner';
+import {getChannelBanner} from '2chats-redux/selectors/entities/channels';
+import {getContrastingSimpleColor} from '2chats-redux/utils/theme_utils';
 
 import Markdown from 'components/markdown';
 import WithTooltip from 'components/with_tooltip';

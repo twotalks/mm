@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen} from '@testing-library/react';
 import type {ComponentProps} from 'react';
 import React from 'react';
 
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {DeepPartial} from '@2chats/types/utilities';
 
-import mergeObjects from 'packages/mattermost-redux/test/merge_objects';
+import mergeObjects from 'packages/2chats-redux/test/merge_objects';
 import {renderWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';
 
@@ -33,9 +33,9 @@ const baseState: DeepPartial<GlobalState> = {
     },
 };
 
-jest.mock('@mattermost/client', () => ({
-    ...jest.requireActual('@mattermost/client'),
-    Client4: class MockClient4 extends jest.requireActual('@mattermost/client').Client4 {
+jest.mock('@2chats/client', () => ({
+    ...jest.requireActual('@2chats/client'),
+    Client4: class MockClient4 extends jest.requireActual('@2chats/client').Client4 {
         getUserCustomProfileAttributesValues = jest.fn();
     },
 }));
@@ -186,7 +186,7 @@ describe('plugin tabs use the correct icon', () => {
 
     it('use image when icon URL provided', () => {
         const uiName = 'plugin_a';
-        const icon = 'http://localhost:8065/plugins/com.mattermost.plugin_a/public/icon.svg';
+        const icon = 'http://localhost:8065/plugins/com.2chats.plugin_a/public/icon.svg';
         const state: DeepPartial<GlobalState> = {
             plugins: {
                 userSettings: {
@@ -209,7 +209,7 @@ describe('plugin tabs use the correct icon', () => {
 
     it('use image when icon path provided', () => {
         const uiName = 'plugin_a';
-        const icon = '/plugins/com.mattermost.plugin_a/public/icon.svg';
+        const icon = '/plugins/com.2chats.plugin_a/public/icon.svg';
         const state: DeepPartial<GlobalState> = {
             plugins: {
                 userSettings: {

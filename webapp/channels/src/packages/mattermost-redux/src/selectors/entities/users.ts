@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {Channel, ChannelMembership} from '@mattermost/types/channels';
-import type {Group} from '@mattermost/types/groups';
-import type {Reaction} from '@mattermost/types/reactions';
-import type {GlobalState} from '@mattermost/types/store';
-import type {Team, TeamMembership} from '@mattermost/types/teams';
-import type {UserProfile} from '@mattermost/types/users';
+import type {Channel, ChannelMembership} from '@2chats/types/channels';
+import type {Group} from '@2chats/types/groups';
+import type {Reaction} from '@2chats/types/reactions';
+import type {GlobalState} from '@2chats/types/store';
+import type {Team, TeamMembership} from '@2chats/types/teams';
+import type {UserProfile} from '@2chats/types/users';
 import type {
     IDMappedObjects,
     RelationOneToManyUnique,
     RelationOneToOne,
-} from '@mattermost/types/utilities';
+} from '@2chats/types/utilities';
 
-import {General} from 'mattermost-redux/constants';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
+import {General} from '2chats-redux/constants';
+import {createSelector} from '2chats-redux/selectors/create_selector';
 import {
     getCurrentChannelId,
     getCurrentUser as getCurrentUserInternal,
@@ -23,10 +23,10 @@ import {
     getUsers as getUsersInternal,
     getMembersInTeam,
     getMembersInChannel,
-} from 'mattermost-redux/selectors/entities/common';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getDirectShowPreferences, getTeammateNameDisplaySetting} from 'mattermost-redux/selectors/entities/preferences';
-import {secureGetFromRecord} from 'mattermost-redux/utils/post_utils';
+} from '2chats-redux/selectors/entities/common';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getDirectShowPreferences, getTeammateNameDisplaySetting} from '2chats-redux/selectors/entities/preferences';
+import {secureGetFromRecord} from '2chats-redux/utils/post_utils';
 import {
     displayUsername,
     filterProfilesStartingWithTerm,
@@ -37,9 +37,9 @@ import {
     sortByUsername,
     isGuest,
     applyRolesFilters,
-} from 'mattermost-redux/utils/user_utils';
+} from '2chats-redux/utils/user_utils';
 
-// Re-define these types to ensure that these are typed correctly when mattermost-redux is published
+// Re-define these types to ensure that these are typed correctly when 2chats-redux is published
 export const getCurrentUser: (state: GlobalState) => UserProfile = getCurrentUserInternal;
 export const getCurrentUserId: (state: GlobalState) => string = getCurrentUserIdInternal;
 export const getUsers: (state: GlobalState) => IDMappedObjects<UserProfile> = getUsersInternal;

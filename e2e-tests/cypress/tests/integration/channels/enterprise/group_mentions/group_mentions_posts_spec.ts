@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -9,9 +9,9 @@
 
 // Group: @channels @enterprise @system_console @group_mentions
 
-import {UserProfile} from '@mattermost/types/users';
-import {Team} from '@mattermost/types/teams';
-import {Group} from '@mattermost/types/groups';
+import {UserProfile} from '@2chats/types/users';
+import {Team} from '@2chats/types/teams';
+import {Group} from '@2chats/types/groups';
 
 import ldapUsers from '../../../../fixtures/ldap_users.json';
 import * as TIMEOUTS from '../../../../fixtures/timeouts';

@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
 import BlockableLink from 'components/admin_console/blockable_link';
 import BackIcon from 'components/widgets/icons/fa_back_icon';
@@ -27,7 +27,7 @@ const BackstageNavbar = ({team, siteName}: Props) => {
                 <span>
                     {teamExists ? (
                         <FormattedMessage
-                            id='backstage_navbar.backToMattermost'
+                            id='backstage_navbar.backTo2CHATS'
                             defaultMessage='Back to {siteName}'
                             values={{siteName: siteName ?? team?.name}}
                         />

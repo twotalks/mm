@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {searchGroups} from 'mattermost-redux/actions/groups';
-import Permissions from 'mattermost-redux/constants/permissions';
-import {searchAssociatedGroupsForReferenceLocal} from 'mattermost-redux/selectors/entities/groups';
-import {isCustomGroupsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
+import {searchGroups} from '2chats-redux/actions/groups';
+import Permissions from '2chats-redux/constants/permissions';
+import {searchAssociatedGroupsForReferenceLocal} from '2chats-redux/selectors/entities/groups';
+import {isCustomGroupsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
 
 export function searchAssociatedGroupsForReference(prefix, teamId, channelId, opts = {}) {
     return async (dispatch, getState) => {

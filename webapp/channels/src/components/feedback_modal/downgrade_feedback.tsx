@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {injectIntl} from 'react-intl';
 import type {WrappedComponentProps} from 'react-intl';
 
-import type {Feedback} from '@mattermost/types/cloud';
+import type {Feedback} from '@2chats/types/cloud';
 
 import FeedbackModal from 'components/feedback_modal/feedback';
 import type {FeedbackOption} from 'components/feedback_modal/feedback';

@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen, fireEvent} from '@testing-library/react';
 import React from 'react';
 
-import type {UserPropertyField, UserPropertyFieldGroupID, UserPropertyFieldType} from '@mattermost/types/properties';
+import type {UserPropertyField, UserPropertyFieldGroupID, UserPropertyFieldType} from '@2chats/types/properties';
 
-import {Client4} from 'mattermost-redux/client';
+import {Client4} from '2chats-redux/client';
 
 import {act, renderWithContext} from 'tests/react_testing_utils';
 
 import CustomProfileAttributes from './custom_profile_attributes';
 
-jest.mock('mattermost-redux/client');
+jest.mock('2chats-redux/client');
 
 describe('components/admin_console/custom_profile_attributes/CustomProfileAttributes', () => {
     const baseProps = {

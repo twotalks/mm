@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import {getSubscriptionProductName} from 'mattermost-redux/selectors/entities/cloud';
+import {getSubscriptionProductName} from '2chats-redux/selectors/entities/cloud';
 
 export default function CloudArchived() {
     const planName = useSelector(getSubscriptionProductName);

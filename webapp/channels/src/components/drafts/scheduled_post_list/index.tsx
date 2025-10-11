@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useEffect} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import type {ScheduledPost} from '@mattermost/types/schedule_post';
-import type {UserProfile, UserStatus} from '@mattermost/types/users';
+import type {ScheduledPost} from '@2chats/types/schedule_post';
+import type {UserProfile, UserStatus} from '@2chats/types/users';
 
-import {fetchMissingChannels} from 'mattermost-redux/actions/channels';
-import {hasScheduledPostError} from 'mattermost-redux/selectors/entities/scheduled_posts';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+import {fetchMissingChannels} from '2chats-redux/actions/channels';
+import {hasScheduledPostError} from '2chats-redux/selectors/entities/scheduled_posts';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import type {GlobalState} from 'types/store';
 

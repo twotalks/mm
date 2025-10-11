@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import {appBarEnabled, appsEnabled, getChannelHeaderAppBindings} from 'mattermost-redux/selectors/entities/apps';
-import {getTheme} from 'mattermost-redux/selectors/entities/preferences';
+import {appBarEnabled, appsEnabled, getChannelHeaderAppBindings} from '2chats-redux/selectors/entities/apps';
+import {getTheme} from '2chats-redux/selectors/entities/preferences';
 
 import {handleBindingClick, openAppsModal, postEphemeralCallResponseForChannel} from 'actions/apps';
 import {getChannelHeaderPluginComponents, shouldShowAppBar} from 'selectors/plugins';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -16,9 +16,9 @@ import {
     InformationOutlineIcon,
     SyncIcon,
     ShieldAlertOutlineIcon,
-} from '@mattermost/compass-icons/components';
-import type IconProps from '@mattermost/compass-icons/components/props';
-import type {UserPropertyField} from '@mattermost/types/properties';
+} from '@2chats/compass-icons/components';
+import type IconProps from '@2chats/compass-icons/components/props';
+import type {UserPropertyField} from '@2chats/types/properties';
 
 import * as Menu from 'components/menu';
 import WithTooltip from 'components/with_tooltip';

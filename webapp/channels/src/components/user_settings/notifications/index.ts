@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect, type ConnectedProps} from 'react-redux';
 
-import {patchUser, updateMe} from 'mattermost-redux/actions/users';
-import {getSubscriptionProduct} from 'mattermost-redux/selectors/entities/cloud';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
+import {patchUser, updateMe} from '2chats-redux/actions/users';
+import {getSubscriptionProduct} from '2chats-redux/selectors/entities/cloud';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
 import {
     isCollapsedThreadsEnabled,
     isCollapsedThreadsEnabledForUser,
-} from 'mattermost-redux/selectors/entities/preferences';
+} from '2chats-redux/selectors/entities/preferences';
 
 import {isCallsEnabled, isCallsRingingEnabledOnServer} from 'selectors/calls';
 

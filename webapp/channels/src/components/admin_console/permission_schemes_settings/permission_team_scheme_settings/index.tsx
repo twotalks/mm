@@ -1,18 +1,18 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {loadRolesIfNeeded, editRole} from 'mattermost-redux/actions/roles';
-import {getScheme as loadScheme, patchScheme, createScheme, getSchemeTeams as loadSchemeTeams} from 'mattermost-redux/actions/schemes';
-import {updateTeamScheme} from 'mattermost-redux/actions/teams';
-import {getLicense, getConfig} from 'mattermost-redux/selectors/entities/general';
-import {getRoles} from 'mattermost-redux/selectors/entities/roles';
-import {getScheme, makeGetSchemeTeams} from 'mattermost-redux/selectors/entities/schemes';
+import {loadRolesIfNeeded, editRole} from '2chats-redux/actions/roles';
+import {getScheme as loadScheme, patchScheme, createScheme, getSchemeTeams as loadSchemeTeams} from '2chats-redux/actions/schemes';
+import {updateTeamScheme} from '2chats-redux/actions/teams';
+import {getLicense, getConfig} from '2chats-redux/selectors/entities/general';
+import {getRoles} from '2chats-redux/selectors/entities/roles';
+import {getScheme, makeGetSchemeTeams} from '2chats-redux/selectors/entities/schemes';
 
 import {setNavigationBlocked} from 'actions/admin_actions';
 

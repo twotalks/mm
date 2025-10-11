@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 
-import {isAppBinding, type AppBinding} from '@mattermost/types/apps';
-import {isMessageAttachmentArray} from '@mattermost/types/message_attachments';
-import type {Post, PostEmbed} from '@mattermost/types/posts';
-import {isArrayOf} from '@mattermost/types/utilities';
+import {isAppBinding, type AppBinding} from '@2chats/types/apps';
+import {isMessageAttachmentArray} from '@2chats/types/message_attachments';
+import type {Post, PostEmbed} from '@2chats/types/posts';
+import {isArrayOf} from '@2chats/types/utilities';
 
-import {validateBindings} from 'mattermost-redux/utils/apps';
-import {getEmbedFromMetadata} from 'mattermost-redux/utils/post_utils';
+import {validateBindings} from '2chats-redux/utils/apps';
+import {getEmbedFromMetadata} from '2chats-redux/utils/post_utils';
 
 import MessageAttachmentList from 'components/post_view/message_attachments/message_attachment_list';
 import PostAttachmentOpenGraph from 'components/post_view/post_attachment_opengraph';

@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 
-import type {FileSearchResultItem} from '@mattermost/types/files';
-import type {Post} from '@mattermost/types/posts';
+import type {FileSearchResultItem} from '@2chats/types/files';
+import type {Post} from '@2chats/types/posts';
 
-import {getSearchFilesResults} from 'mattermost-redux/selectors/entities/files';
-import {getSearchMatches, getSearchResults} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentTeam} from 'mattermost-redux/selectors/entities/teams';
-import {makeAddDateSeparatorsForSearchResults} from 'mattermost-redux/utils/post_list';
+import {getSearchFilesResults} from '2chats-redux/selectors/entities/files';
+import {getSearchMatches, getSearchResults} from '2chats-redux/selectors/entities/posts';
+import {getCurrentTeam} from '2chats-redux/selectors/entities/teams';
+import {makeAddDateSeparatorsForSearchResults} from '2chats-redux/utils/post_list';
 
 import {
     getSearchResultsTerms,

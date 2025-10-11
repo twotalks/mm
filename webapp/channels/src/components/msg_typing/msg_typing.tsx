@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import type {WebSocketMessage} from '@mattermost/client';
+import type {WebSocketMessage} from '@2chats/client';
 
 import {SocketEvents} from 'utils/constants';
 import {useWebSocket} from 'utils/use_websocket';

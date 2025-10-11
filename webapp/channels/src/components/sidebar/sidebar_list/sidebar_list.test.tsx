@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import type {MovementMode, DropResult} from 'react-beautiful-dnd';
 
-import {CategorySorting} from '@mattermost/types/channel_categories';
-import type {ChannelType} from '@mattermost/types/channels';
-import type {TeamType} from '@mattermost/types/teams';
+import {CategorySorting} from '@2chats/types/channel_categories';
+import type {ChannelType} from '@2chats/types/channels';
+import type {TeamType} from '@2chats/types/teams';
 
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
 
 import {shallowWithIntl} from 'tests/helpers/intl-test-helper';
 import {DraggingStates, DraggingStateTypes} from 'utils/constants';

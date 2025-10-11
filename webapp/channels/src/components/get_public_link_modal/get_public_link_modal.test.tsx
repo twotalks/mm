@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -12,7 +12,7 @@ import {act} from 'tests/react_testing_utils';
 
 describe('components/GetPublicLinkModal', () => {
     const baseProps = {
-        link: 'http://mattermost.com/files/n5bnoaz3e7g93nyipzo1bixdwr/public?h=atw9qQHI1nUPnxo1e48tPspo1Qvwd3kHtJZjysmI5zs',
+        link: 'http://2chats.com/files/n5bnoaz3e7g93nyipzo1bixdwr/public?h=atw9qQHI1nUPnxo1e48tPspo1Qvwd3kHtJZjysmI5zs',
         fileId: 'n5bnoaz3e7g93nyipzo1bixdwr',
         onExited: jest.fn(),
         actions: {

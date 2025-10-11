@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import type {ClientConfig} from '@mattermost/types/config';
-import type {GlobalState} from '@mattermost/types/store';
+import type {ClientConfig} from '@2chats/types/config';
+import type {GlobalState} from '@2chats/types/store';
 
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getConfig} from '2chats-redux/selectors/entities/general';
 
 export const interactiveDialogAppsFormEnabled = createSelector(
     'interactiveDialogAppsFormEnabled',

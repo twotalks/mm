@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage, injectIntl} from 'react-intl';
 import type {IntlShape} from 'react-intl';
 
-import {SyncableType} from '@mattermost/types/groups';
-import type {Group, SyncablePatch} from '@mattermost/types/groups';
-import type {Team} from '@mattermost/types/teams';
+import {SyncableType} from '@2chats/types/groups';
+import type {Group, SyncablePatch} from '@2chats/types/groups';
+import type {Team} from '@2chats/types/teams';
 
-import type {ActionResult} from 'mattermost-redux/types/actions';
+import type {ActionResult} from '2chats-redux/types/actions';
 
 import AddGroupsToTeamModal from 'components/add_groups_to_team_modal';
 import ConfirmModal from 'components/confirm_modal';

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ComponentProps} from 'react';
@@ -6,20 +6,20 @@ import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {AppBinding} from '@mattermost/types/apps';
-import type {Post} from '@mattermost/types/posts';
+import type {AppBinding} from '@2chats/types/apps';
+import type {Post} from '@2chats/types/posts';
 
-import {Permissions} from 'mattermost-redux/constants';
-import {AppBindingLocations} from 'mattermost-redux/constants/apps';
-import {appsEnabled} from 'mattermost-redux/selectors/entities/apps';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {isMarketplaceEnabled, getFeatureFlagValue} from 'mattermost-redux/selectors/entities/general';
-import {haveICurrentTeamPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
-import {isCombinedUserActivityPost} from 'mattermost-redux/utils/post_list';
-import {isSystemMessage} from 'mattermost-redux/utils/post_utils';
-import {isSystemAdmin} from 'mattermost-redux/utils/user_utils';
+import {Permissions} from '2chats-redux/constants';
+import {AppBindingLocations} from '2chats-redux/constants/apps';
+import {appsEnabled} from '2chats-redux/selectors/entities/apps';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {isMarketplaceEnabled, getFeatureFlagValue} from '2chats-redux/selectors/entities/general';
+import {haveICurrentTeamPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
+import {isCombinedUserActivityPost} from '2chats-redux/utils/post_list';
+import {isSystemMessage} from '2chats-redux/utils/post_utils';
+import {isSystemAdmin} from '2chats-redux/utils/user_utils';
 
 import {makeFetchBindings, postEphemeralCallResponseForPost, handleBindingClick, openAppsModal} from 'actions/apps';
 import {openModal} from 'actions/views/modals';

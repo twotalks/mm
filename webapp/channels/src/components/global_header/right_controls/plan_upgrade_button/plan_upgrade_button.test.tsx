@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
 import React from 'react';
 import * as reactRedux from 'react-redux';
 
-import * as cloudActions from 'mattermost-redux/actions/cloud';
+import * as cloudActions from '2chats-redux/actions/cloud';
 
 import mockStore from 'tests/test_store';
 import {CloudProducts} from 'utils/constants';

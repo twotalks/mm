@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {MessageAttachment} from './message_attachments';
@@ -97,7 +97,7 @@ export type AutocompleteSuggestion = {
     type?: string;
 };
 
-export type CommandAutocompleteSuggestion = AutocompleteSuggestion; // TODO remove this alias after the mattermost-redux migration
+export type CommandAutocompleteSuggestion = AutocompleteSuggestion; // TODO remove this alias after the 2chats-redux migration
 
 export type OAuthApp = {
     'id': string;

@@ -1,7 +1,7 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import deepFreeze from 'mattermost-redux/utils/deep_freeze';
+import deepFreeze from '2chats-redux/utils/deep_freeze';
 
 export const WizardSteps = {
     Organization: 'Organization',
@@ -44,10 +44,10 @@ type PluginNameMap = {
 };
 export const PLUGIN_NAME_TO_ID_MAP: PluginNameMap = {
     github: 'github',
-    gitlab: 'com.github.manland.mattermost-plugin-gitlab',
+    gitlab: 'com.github.manland.2chats-plugin-gitlab',
     jira: 'jira',
     zoom: 'zoom',
-    servicenow: 'mattermost-plugin-servicenow',
+    servicenow: '2chats-plugin-servicenow',
 } as const;
 
 export type Form = {

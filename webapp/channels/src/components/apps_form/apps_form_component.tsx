@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment-timezone';
@@ -7,13 +7,13 @@ import {Modal, Fade} from 'react-bootstrap';
 import {defineMessage, FormattedMessage, injectIntl} from 'react-intl';
 import type {WrappedComponentProps} from 'react-intl';
 
-import type {AppCallResponse, AppField, AppForm, AppFormValues, AppSelectOption, FormResponseData, AppLookupResponse, AppFormValue} from '@mattermost/types/apps';
-import type {DialogElement} from '@mattermost/types/integrations';
+import type {AppCallResponse, AppField, AppForm, AppFormValues, AppSelectOption, FormResponseData, AppLookupResponse, AppFormValue} from '@2chats/types/apps';
+import type {DialogElement} from '@2chats/types/integrations';
 
-import {AppCallResponseTypes, AppFieldTypes} from 'mattermost-redux/constants/apps';
+import {AppCallResponseTypes, AppFieldTypes} from '2chats-redux/constants/apps';
 import {
     checkDialogElementForError, checkIfErrorsMatchElements,
-} from 'mattermost-redux/utils/integration_utils';
+} from '2chats-redux/utils/integration_utils';
 
 import Markdown from 'components/markdown';
 import SpinnerButton from 'components/spinner_button';

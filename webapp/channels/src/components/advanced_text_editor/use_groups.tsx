@@ -1,19 +1,19 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useCallback, useEffect} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {GroupSource} from '@mattermost/types/groups';
+import {GroupSource} from '@2chats/types/groups';
 
-import {getChannelMemberCountsByGroup} from 'mattermost-redux/actions/channels';
-import {Permissions} from 'mattermost-redux/constants';
-import {getChannel, getChannelMemberCountsByGroup as selectChannelMemberCountsByGroup} from 'mattermost-redux/selectors/entities/channels';
-import {getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getAssociatedGroupsForReferenceByMention} from 'mattermost-redux/selectors/entities/groups';
-import {isCustomGroupsEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {haveIChannelPermission} from 'mattermost-redux/selectors/entities/roles';
-import {getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
+import {getChannelMemberCountsByGroup} from '2chats-redux/actions/channels';
+import {Permissions} from '2chats-redux/constants';
+import {getChannel, getChannelMemberCountsByGroup as selectChannelMemberCountsByGroup} from '2chats-redux/selectors/entities/channels';
+import {getLicense} from '2chats-redux/selectors/entities/general';
+import {getAssociatedGroupsForReferenceByMention} from '2chats-redux/selectors/entities/groups';
+import {isCustomGroupsEnabled} from '2chats-redux/selectors/entities/preferences';
+import {haveIChannelPermission} from '2chats-redux/selectors/entities/roles';
+import {getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
 
 import {searchAssociatedGroupsForReference} from 'actions/views/group';
 

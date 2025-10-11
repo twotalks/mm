@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
 import React from 'react';
 import * as redux from 'react-redux';
 
-import {CategorySorting} from '@mattermost/types/channel_categories';
+import {CategorySorting} from '@2chats/types/channel_categories';
 
-import {CategoryTypes} from 'mattermost-redux/constants/channel_categories';
+import {CategoryTypes} from '2chats-redux/constants/channel_categories';
 
 import CreateNewCategoryMenuItem from './create_new_category_menu_item';
 

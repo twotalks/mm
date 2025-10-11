@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
-import {CheckIcon, ExclamationThickIcon} from '@mattermost/compass-icons/components';
+import {CheckIcon, ExclamationThickIcon} from '@2chats/compass-icons/components';
 
 import CircularChart from 'components/common/circular_chart/circular_chart';
 
@@ -32,7 +32,7 @@ const OverallScore = ({
     const contentDescription = description || (
         <FormattedMessage
             id='admin.reporting.workspace_optimization.overall_workspace_score_description'
-            defaultMessage='Stay on top of optimizing your Mattermost workspace by reviewing your overall score below based on our recommended indicators of health and growth. Ensure your workspace is running smoothly so your users can get the most out of Mattermost.'
+            defaultMessage='Stay on top of optimizing your 2CHATS workspace by reviewing your overall score below based on our recommended indicators of health and growth. Ensure your workspace is running smoothly so your users can get the most out of 2CHATS.'
         />
     );
 

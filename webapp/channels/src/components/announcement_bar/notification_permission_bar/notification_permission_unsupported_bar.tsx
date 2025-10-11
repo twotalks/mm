@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState} from 'react';
@@ -14,7 +14,7 @@ export default function UnsupportedNotificationAnnouncementBar() {
     const [show, setShow] = useState(!BrowserStore.getHideNotificationPermissionRequestBanner());
 
     const handleClick = useCallback(async () => {
-        window.open('https://mattermost.com/pl/pc-web-requirements', '_blank', 'noopener,noreferrer');
+        window.open('https://2chats.com/pl/pc-web-requirements', '_blank', 'noopener,noreferrer');
     }, []);
 
     const handleClose = useCallback(() => {
@@ -35,13 +35,13 @@ export default function UnsupportedNotificationAnnouncementBar() {
             handleClose={handleClose}
             message={
                 <FormattedMessage
-                    id='announcementBar.notification.unsupportedBar.message'
+                    id='announcementBar.notification.Bar.message'
                     defaultMessage='Your browser does not support browser notifications.'
                 />
             }
             ctaText={
                 <FormattedMessage
-                    id='announcementBar.notification.unsupportedBar.cta'
+                    id='announcementBar.notification.Bar.cta'
                     defaultMessage='Update your browser'
                 />
             }

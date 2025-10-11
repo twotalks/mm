@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
 import React from 'react';
 
-import * as ChannelSelectors from 'mattermost-redux/selectors/entities/channels';
+import * as ChannelSelectors from '2chats-redux/selectors/entities/channels';
 
 import {mockStore} from 'tests/test_store';
 

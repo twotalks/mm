@@ -1,7 +1,7 @@
 {
   "root": true,
   "extends": [
-    "plugin:@mattermost/react"
+    "plugin:@2chats/react"
   ],
   "plugins": [
     "formatjs",
@@ -44,13 +44,13 @@
     },
     {
       "files": ["*"],
-      "excludedFiles": ["src/packages/mattermost-redux/**"],
+      "excludedFiles": ["src/packages/2chats-redux/**"],
       "rules": {
         "@typescript-eslint/no-restricted-imports": [
           "error",
           {
             "paths": [{
-              "name": "mattermost-redux/types/actions",
+              "name": "2chats-redux/types/actions",
               "importNames": ["DispatchFunc", "GetStateFunc", "ActionFunc", "ActionFuncAsync", "ThunkActionFunc"],
               "message": "Use the web app version of it from types/store"
             }]

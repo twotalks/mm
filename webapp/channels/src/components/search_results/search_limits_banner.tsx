@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useSelector} from 'react-redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {isSearchTruncated} from 'mattermost-redux/selectors/entities/search';
+import {isSearchTruncated} from '2chats-redux/selectors/entities/search';
 
 import {getRhsState} from 'selectors/rhs';
 

@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useEffect, useMemo, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {getCurrentChannelId, getCurrentUserId} from 'mattermost-redux/selectors/entities/common';
-import {getLicense, getFeatureFlagValue} from 'mattermost-redux/selectors/entities/general';
-import {getCurrentRelativeTeamUrl, getCurrentTeamId} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentTimezone} from 'mattermost-redux/selectors/entities/timezone';
-import {getStatusForUserId, getUser} from 'mattermost-redux/selectors/entities/users';
+import {getCurrentChannelId, getCurrentUserId} from '2chats-redux/selectors/entities/common';
+import {getLicense, getFeatureFlagValue} from '2chats-redux/selectors/entities/general';
+import {getCurrentRelativeTeamUrl, getCurrentTeamId} from '2chats-redux/selectors/entities/teams';
+import {getCurrentTimezone} from '2chats-redux/selectors/entities/timezone';
+import {getStatusForUserId, getUser} from '2chats-redux/selectors/entities/users';
 
 import {openDirectChannelToUserId} from 'actions/channel_actions';
 import * as GlobalActions from 'actions/global_actions';

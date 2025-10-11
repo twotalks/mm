@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import type {ConnectedProps} from 'react-redux';
 
-import type {PostAction} from '@mattermost/types/integration_actions';
+import type {PostAction} from '@2chats/types/integration_actions';
 
-import {secureGetFromRecord} from 'mattermost-redux/utils/post_utils';
+import {secureGetFromRecord} from '2chats-redux/utils/post_utils';
 
 import {autocompleteChannels} from 'actions/channel_actions';
 import {autocompleteUsers} from 'actions/user_actions';

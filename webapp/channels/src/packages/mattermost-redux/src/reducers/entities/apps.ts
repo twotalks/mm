@@ -1,13 +1,13 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {AppBinding, AppCommandFormMap} from '@mattermost/types/apps';
+import type {AppBinding, AppCommandFormMap} from '@2chats/types/apps';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {AppsTypes} from 'mattermost-redux/action_types';
-import {validateBindings} from 'mattermost-redux/utils/apps';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {AppsTypes} from '2chats-redux/action_types';
+import {validateBindings} from '2chats-redux/utils/apps';
 
 export function mainBindings(state: AppBinding[] = [], action: MMReduxAction): AppBinding[] {
     switch (action.type) {

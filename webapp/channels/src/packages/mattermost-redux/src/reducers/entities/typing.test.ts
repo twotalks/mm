@@ -1,8 +1,8 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
-import {WebsocketEvents} from 'mattermost-redux/constants';
-import typingReducer from 'mattermost-redux/reducers/entities/typing';
+import {WebsocketEvents} from '2chats-redux/constants';
+import typingReducer from '2chats-redux/reducers/entities/typing';
 
 import TestHelper from '../../../test/test_helper';
 

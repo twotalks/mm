@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import AutoSizer from 'react-virtualized-auto-sizer';
 
-import EventEmitter from 'mattermost-redux/utils/event_emitter';
-import {getNewMessagesIndex, isDateLine, isStartOfNewMessages} from 'mattermost-redux/utils/post_list';
+import EventEmitter from '2chats-redux/utils/event_emitter';
+import {getNewMessagesIndex, isDateLine, isStartOfNewMessages} from '2chats-redux/utils/post_list';
 
 import type {updateNewMessagesAtInChannel} from 'actions/global_actions';
 import type {CanLoadMorePosts} from 'actions/views/channel';

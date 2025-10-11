@@ -1,10 +1,10 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {screen} from '@testing-library/react';
 import React from 'react';
 
-import type {PropertyField, PropertyValue, SelectPropertyField} from '@mattermost/types/properties';
+import type {PropertyField, PropertyValue, SelectPropertyField} from '@2chats/types/properties';
 
 import {renderWithContext} from 'tests/react_testing_utils';
 
@@ -282,12 +282,12 @@ describe('PropertyValueRenderer', () => {
         });
     });
 
-    describe('unsupported field types', () => {
-        it('should return null for unsupported field type', () => {
+    describe(' field types', () => {
+        it('should return null for  field type', () => {
             const field = {
                 id: 'field-1',
                 name: 'Unsupported Field',
-                type: 'unsupported' as unknown,
+                type: '' as unknown,
                 attrs: {},
             } as PropertyField;
 

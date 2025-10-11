@@ -1,16 +1,16 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {combineReducers} from 'redux';
 
-import type {ChannelCategory} from '@mattermost/types/channel_categories';
-import type {Channel} from '@mattermost/types/channels';
-import type {Team} from '@mattermost/types/teams';
-import type {IDMappedObjects, RelationOneToOne} from '@mattermost/types/utilities';
+import type {ChannelCategory} from '@2chats/types/channel_categories';
+import type {Channel} from '@2chats/types/channels';
+import type {Team} from '@2chats/types/teams';
+import type {IDMappedObjects, RelationOneToOne} from '@2chats/types/utilities';
 
-import type {MMReduxAction} from 'mattermost-redux/action_types';
-import {ChannelCategoryTypes, TeamTypes, UserTypes, ChannelTypes} from 'mattermost-redux/action_types';
-import {removeItem} from 'mattermost-redux/utils/array_utils';
+import type {MMReduxAction} from '2chats-redux/action_types';
+import {ChannelCategoryTypes, TeamTypes, UserTypes, ChannelTypes} from '2chats-redux/action_types';
+import {removeItem} from '2chats-redux/utils/array_utils';
 
 export function byId(state: IDMappedObjects<ChannelCategory> = {}, action: MMReduxAction) {
     switch (action.type) {

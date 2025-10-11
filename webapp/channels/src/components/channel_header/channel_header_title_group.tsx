@@ -1,15 +1,15 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {memo} from 'react';
 import {useSelector} from 'react-redux';
 
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getCurrentChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getTeammateNameDisplaySetting} from 'mattermost-redux/selectors/entities/preferences';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
-import {displayUsername, isGuest} from 'mattermost-redux/utils/user_utils';
+import {getCurrentChannel} from '2chats-redux/selectors/entities/channels';
+import {getTeammateNameDisplaySetting} from '2chats-redux/selectors/entities/preferences';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
+import {displayUsername, isGuest} from '2chats-redux/utils/user_utils';
 
 import GuestTag from 'components/widgets/tag/guest_tag';
 

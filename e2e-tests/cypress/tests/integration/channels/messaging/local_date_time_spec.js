@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 // ***************************************************************
@@ -65,7 +65,7 @@ describe('Messaging', () => {
                 ],
             },
             {
-                name: 'in react-intl unsupported timezone',
+                name: 'in react-intl  timezone',
                 publicChannel: 'CHANNELS',
                 locale: 'en',
                 manualTimezone: 'NZ-CHAT',

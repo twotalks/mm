@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -7,10 +7,10 @@ import React from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 
-import {PulsatingDot} from '@mattermost/components';
-import {type UserCustomStatus, CustomStatusDuration} from '@mattermost/types/users';
+import {PulsatingDot} from '@2chats/components';
+import {type UserCustomStatus, CustomStatusDuration} from '@2chats/types/users';
 
-import {unsetCustomStatus} from 'mattermost-redux/actions/users';
+import {unsetCustomStatus} from '2chats-redux/actions/users';
 
 import {showStatusDropdownPulsatingDot} from 'selectors/views/custom_status';
 

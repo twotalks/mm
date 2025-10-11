@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const AttributeBasedAccessControlFeatureDiscovery: React.FC = () => {
             minimumSKURequiredForFeature={LicenseSkus.EnterpriseAdvanced}
             title={defineMessage({
                 id: 'admin.attribute_based_access_control_feature_discovery.title',
-                defaultMessage: 'Use attribute based access policies to control channel access with Mattermost Enterprise Advanced',
+                defaultMessage: 'Use attribute based access policies to control channel access with 2CHATS Enterprise Advanced',
             })}
             copy={defineMessage({
                 id: 'admin.attribute_based_access_control_feature_discovery.desc',
-                defaultMessage: 'Create policies containing access rules based on user attributes and apply them to channels and other resources within Mattermost.',
+                defaultMessage: 'Create policies containing access rules based on user attributes and apply them to channels and other resources within 2CHATS.',
             })}
-            learnMoreURL='https://docs.mattermost.com/deployment/'
+            learnMoreURL='https://docs.2chats.com/deployment/'
             featureDiscoveryImage={
                 <SystemRolesSVG
                     width={294}

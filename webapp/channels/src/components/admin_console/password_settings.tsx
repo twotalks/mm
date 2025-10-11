@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import type {MessageDescriptor} from 'react-intl';
 import {FormattedMessage, defineMessage, defineMessages} from 'react-intl';
 
-import type {AdminConfig} from '@mattermost/types/config';
-import type {DeepPartial} from '@mattermost/types/utilities';
+import type {AdminConfig} from '@2chats/types/config';
+import type {DeepPartial} from '@2chats/types/utilities';
 
 import Constants from 'utils/constants';
 import {passwordErrors} from 'utils/password';
@@ -290,7 +290,7 @@ export default class PasswordSettings extends OLDAdminSettings<Props, State> {
                     helpText={
                         <FormattedMessage
                             id='admin.password.enableForgotLink.description'
-                            defaultMessage='When true, “Forgot password” link appears on the Mattermost login page, which allows users to reset their password. When false, the link is hidden from users. This link can be customized to redirect to a URL of your choice from <a>Site Configuration > Customization.</a>'
+                            defaultMessage='When true, “Forgot password” link appears on the 2CHATS login page, which allows users to reset their password. When false, the link is hidden from users. This link can be customized to redirect to a URL of your choice from <a>Site Configuration > Customization.</a>'
                             values={{
                                 a: (chunks) => (
                                     <BlockableLink to='/admin_console/site_config/customization'>

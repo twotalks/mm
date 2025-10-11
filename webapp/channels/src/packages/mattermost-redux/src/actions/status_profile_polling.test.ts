@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
 
-import type {PostMetadata} from '@mattermost/types/posts';
+import type {PostMetadata} from '@2chats/types/posts';
 
-import * as Actions from 'mattermost-redux/actions/status_profile_polling';
-import {Client4} from 'mattermost-redux/client';
+import * as Actions from '2chats-redux/actions/status_profile_polling';
+import {Client4} from '2chats-redux/client';
 
 import {waitFor} from 'tests/react_testing_utils';
 

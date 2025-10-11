@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import moment from 'moment';
 import React from 'react';
 import {FormattedMessage, injectIntl, type WrappedComponentProps} from 'react-intl';
 
-import {GenericModal} from '@mattermost/components';
-import type {UserStatus} from '@mattermost/types/users';
+import {GenericModal} from '@2chats/components';
+import type {UserStatus} from '@2chats/types/users';
 
 import DateTimeInput from 'components/datetime_input/datetime_input';
 

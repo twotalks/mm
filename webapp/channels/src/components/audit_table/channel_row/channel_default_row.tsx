@@ -1,14 +1,14 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
-import type {Audit} from '@mattermost/types/audits';
-import type {GlobalState} from '@mattermost/types/store';
+import type {Audit} from '@2chats/types/audits';
+import type {GlobalState} from '@2chats/types/store';
 
-import {getUser} from 'mattermost-redux/selectors/entities/users';
+import {getUser} from '2chats-redux/selectors/entities/users';
 
 import AuditRow from '../audit_row/audit_row';
 import holders from '../holders';

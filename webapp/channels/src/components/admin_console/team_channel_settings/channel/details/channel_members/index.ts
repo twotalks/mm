@@ -1,20 +1,20 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {ChannelStats} from '@mattermost/types/channels';
-import type {UserProfile} from '@mattermost/types/users';
+import type {ChannelStats} from '@2chats/types/channels';
+import type {UserProfile} from '@2chats/types/users';
 
-import {getChannelStats} from 'mattermost-redux/actions/channels';
-import {getFilteredUsersStats} from 'mattermost-redux/actions/users';
-import {createSelector} from 'mattermost-redux/selectors/create_selector';
-import {getChannelMembersInChannels, getAllChannelStats, getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getConfig} from 'mattermost-redux/selectors/entities/general';
-import {makeGetProfilesInChannel, makeSearchProfilesInChannel, filterProfiles, getFilteredUsersStats as selectFilteredUsersStats} from 'mattermost-redux/selectors/entities/users';
-import {filterProfilesStartingWithTerm, profileListToMap} from 'mattermost-redux/utils/user_utils';
+import {getChannelStats} from '2chats-redux/actions/channels';
+import {getFilteredUsersStats} from '2chats-redux/actions/users';
+import {createSelector} from '2chats-redux/selectors/create_selector';
+import {getChannelMembersInChannels, getAllChannelStats, getChannel} from '2chats-redux/selectors/entities/channels';
+import {getConfig} from '2chats-redux/selectors/entities/general';
+import {makeGetProfilesInChannel, makeSearchProfilesInChannel, filterProfiles, getFilteredUsersStats as selectFilteredUsersStats} from '2chats-redux/selectors/entities/users';
+import {filterProfilesStartingWithTerm, profileListToMap} from '2chats-redux/utils/user_utils';
 
 import {loadProfilesAndReloadChannelMembers, searchProfilesAndChannelMembers} from 'actions/user_actions';
 import {setUserGridSearch, setUserGridFilters} from 'actions/views/search';

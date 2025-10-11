@@ -1,17 +1,17 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';
 
-import type {GlobalState} from '@mattermost/types/store';
+import type {GlobalState} from '@2chats/types/store';
 
-import {addChannelMember} from 'mattermost-redux/actions/channels';
-import {removePost} from 'mattermost-redux/actions/posts';
-import {getChannel} from 'mattermost-redux/selectors/entities/channels';
-import {getPost} from 'mattermost-redux/selectors/entities/posts';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {addChannelMember} from '2chats-redux/actions/channels';
+import {removePost} from '2chats-redux/actions/posts';
+import {getChannel} from '2chats-redux/selectors/entities/channels';
+import {getPost} from '2chats-redux/selectors/entities/posts';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import PostAddChannelMember from './post_add_channel_member';
 

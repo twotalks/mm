@@ -1,9 +1,9 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {IntlShape, MessageDescriptor} from 'react-intl';
 
-import type {PluginRedux, PluginSetting} from '@mattermost/types/plugins';
+import type {PluginRedux, PluginSetting} from '@2chats/types/plugins';
 
 import getEnablePluginSetting from 'components/admin_console/custom_plugin_settings/enable_plugin_setting';
 import type {AdminDefinitionSetting} from 'components/admin_console/types';

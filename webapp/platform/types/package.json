@@ -1,11 +1,11 @@
 {
-  "name": "@mattermost/types",
+  "name": "@2chats/types",
   "version": "10.12.0",
-  "description": "Shared type definitions used by the Mattermost web app",
+  "description": "Shared type definitions used by the 2CHATS web app",
   "keywords": [
-    "mattermost"
+    "2chats"
   ],
-  "homepage": "https://github.com/mattermost/mattermost/tree/master/webapp/platform/types#readme",
+  "homepage": "https://github.com/2chats/2chats/tree/master/webapp/platform/types#readme",
   "license": "MIT",
   "type": "commonjs",
   "files": [
@@ -24,7 +24,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "github:mattermost/mattermost",
+    "url": "github:2chats/2chats",
     "directory": "webapp/platform/types"
   },
   "devDependencies": {

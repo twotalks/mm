@@ -1,12 +1,12 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {act, fireEvent, waitFor} from '@testing-library/react';
 import React from 'react';
 import {Provider} from 'react-redux';
 
-import type {UserPropertyField} from '@mattermost/types/properties';
-import type {UserProfile} from '@mattermost/types/users';
+import type {UserPropertyField} from '@2chats/types/properties';
+import type {UserProfile} from '@2chats/types/users';
 
 import configureStore from 'store';
 
@@ -17,9 +17,9 @@ import {TestHelper} from 'utils/test_helper';
 import UserSettingsGeneral from './user_settings_general';
 import type {UserSettingsGeneralTab} from './user_settings_general';
 
-jest.mock('@mattermost/client', () => ({
-    ...jest.requireActual('@mattermost/client'),
-    Client4: class MockClient4 extends jest.requireActual('@mattermost/client').Client4 {
+jest.mock('@2chats/client', () => ({
+    ...jest.requireActual('@2chats/client'),
+    Client4: class MockClient4 extends jest.requireActual('@2chats/client').Client4 {
         getUserCustomProfileAttributesValues = jest.fn();
     },
 }));

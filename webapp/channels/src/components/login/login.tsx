@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present 2CHATS, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -9,15 +9,15 @@ import {useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 import {Link, useLocation, useHistory, Route} from 'react-router-dom';
 
-import type {Team} from '@mattermost/types/teams';
+import type {Team} from '@2chats/types/teams';
 
-import {loadMe} from 'mattermost-redux/actions/users';
-import {Client4} from 'mattermost-redux/client';
-import {RequestStatus} from 'mattermost-redux/constants';
-import {getConfig, getLicense} from 'mattermost-redux/selectors/entities/general';
-import {getIsOnboardingFlowEnabled} from 'mattermost-redux/selectors/entities/preferences';
-import {getTeamByName, getMyTeamMember} from 'mattermost-redux/selectors/entities/teams';
-import {getCurrentUser} from 'mattermost-redux/selectors/entities/users';
+import {loadMe} from '2chats-redux/actions/users';
+import {Client4} from '2chats-redux/client';
+import {RequestStatus} from '2chats-redux/constants';
+import {getConfig, getLicense} from '2chats-redux/selectors/entities/general';
+import {getIsOnboardingFlowEnabled} from '2chats-redux/selectors/entities/preferences';
+import {getTeamByName, getMyTeamMember} from '2chats-redux/selectors/entities/teams';
+import {getCurrentUser} from '2chats-redux/selectors/entities/users';
 
 import {redirectUserToDefaultTeam} from 'actions/global_actions';
 import {addUserToTeamFromInvite} from 'actions/team_actions';
@@ -241,7 +241,7 @@ const Login = ({onCustomizeHeader}: LoginProps) => {
                             return;
                         }
 
-                        if (event.data && event.data.type === 'mattermost_external_auth_login' && event.data.ack === true) {
+                        if (event.data && event.data.type === '2chats_external_auth_login' && event.data.ack === true) {
                             window.removeEventListener('message', messageHandler);
                             resolve(true);
                         }
@@ -258,7 +258,7 @@ const Login = ({onCustomizeHeader}: LoginProps) => {
 
                 // Notify the parent
                 window.parent.postMessage({
-                    type: 'mattermost_external_auth_login',
+                    type: '2chats_external_auth_login',
                     provider,
                     href,
                 }, window.location.origin);
