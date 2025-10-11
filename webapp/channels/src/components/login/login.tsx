@@ -788,7 +788,7 @@ const Login = ({onCustomizeHeader}: LoginProps) => {
 
         return (
             <p className='login-body-message-subtitle'>
-                {formatMessage({id: 'login.subtitle', defaultMessage: 'Collaborate with your team in real-time'})}
+                {formatMessage({id: 'login.subtitle', defaultMessage: 'Benvenuto in 2CHATS - La tua comunità'})}
             </p>
         );
     };
@@ -879,7 +879,8 @@ const Login = ({onCustomizeHeader}: LoginProps) => {
                             onError={handleBrandImageError}
                         />
                     ) : (
-                        <h1 className='login-body-message-title'>
+                        <img src="/images/Logo-compact.png" alt="2CHATS" style={{width: "80px", marginBottom: "16px"}} />
+                        <h1 className="login-body-message-title">
                             {formatMessage({id: 'login.title', defaultMessage: 'Log in to your account'})}
                         </h1>
                     )}
