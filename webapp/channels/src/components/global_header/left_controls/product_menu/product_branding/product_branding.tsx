@@ -4,13 +4,17 @@
 import React from 'react';
 import styled from 'styled-components';
 
-import glyphMap, {ProductChannelsIcon} from '@2chats/compass-icons/components';
-
 import {useCurrentProduct} from 'utils/products';
 
 const ProductBrandingContainer = styled.span`
     display: flex;
     align-items: center;
+`;
+
+const ProductBrandingLogo = styled.img`
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
 `;
 
 const ProductBrandingHeading = styled.span`
@@ -27,19 +31,20 @@ const ProductBrandingHeading = styled.span`
 const ProductBranding = (): JSX.Element => {
     const currentProduct = useCurrentProduct();
 
-    const Icon = currentProduct?.switcherIcon ? glyphMap[currentProduct.switcherIcon] : ProductChannelsIcon;
-
     return (
         <ProductBrandingContainer tabIndex={-1}>
-            <Icon size={24}/>
+            <ProductBrandingLogo 
+                src='/images/Logo-compact.png' 
+                alt='2CHATS Logo'
+            />
             <h1 className='sr-only'>
-                {currentProduct ? currentProduct.switcherText : 'Channels'}
+                {currentProduct ? currentProduct.switcherText : '2CHATS'}
             </h1>
             <ProductBrandingHeading>
-                {currentProduct ? currentProduct.switcherText : 'Channels'}
+                {currentProduct ? currentProduct.switcherText : '2CHATS'}
             </ProductBrandingHeading>
         </ProductBrandingContainer>
     );
 };
 
-export default ProductBranding;
+export default ProductBranding
